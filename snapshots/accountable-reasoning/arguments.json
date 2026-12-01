@@ -1,0 +1,75 @@
+[
+  {
+    "conclusion": "f49706b1701574ad4f6f2baed80895f52917cae6e509214ba0356fe56c4e44db",
+    "premises": [
+      "d3662a966ef619680f4f3bb0e1b9ec3e16f49e52baaa2acba0b2e5f405372650",
+      "b9506adb78b434ab11a2a15f289094710555b37a48b6a62b3a79afe374a39d44",
+      "a4ce2a0737faa2f7c56833f84fe9309e6ae36a32b5984a4c737416ebc4e6bfc9"
+    ],
+    "pattern": "abduction",
+    "label": "Diagnosis: failure despite abundant information is best explained by missing speaker and rationale accountability",
+    "confidence": {
+      "level": 0.6,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "undercutting",
+        "description": "\"Mainly\" overclaims: discourse failure has several co-causes (engagement-optimized attention markets, tribal identity, real conflicts of interest). The evidence supports unaccountability as a necessary condition or contributing cause, not the primary one.",
+        "status": "active",
+        "response": null
+      }
+    ],
+    "support_mode": "conjunctive",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1796159015.1040196,
+    "id": "8f8bd5d1d6dc686cd1f275a396d9e543c8639b33d848728319eee8afd77f1cdf"
+  },
+  {
+    "conclusion": "f49706b1701574ad4f6f2baed80895f52917cae6e509214ba0356fe56c4e44db",
+    "premises": [
+      "ba267c0d261823c3ab85bf38c30810f581061f89c3871dbd5a854d7e472a2b60",
+      "00adde48bee961199e4bc166bf36c0286bad5b7f7df3a4f444bfe350000183af"
+    ],
+    "pattern": "modus_ponens",
+    "label": "Mechanism: accountable-but-private identity plus a contestable record flips the incentive from soldier to scout",
+    "confidence": {
+      "level": 0.55,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "conjunctive",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1796159015.6667027,
+    "id": "695e8eea89bd536661bb62b39b480d27475bd5069e217dee96295740d245f051"
+  },
+  {
+    "conclusion": "f49706b1701574ad4f6f2baed80895f52917cae6e509214ba0356fe56c4e44db",
+    "premises": [
+      "0773424e8fe1cc2ffb1c8a5525543a13c77290c540f92bae8260b40f8a6c2908"
+    ],
+    "pattern": "modus_ponens",
+    "label": "Payoff: reliable reasoning is what decentralized coordination runs on",
+    "confidence": {
+      "level": 0.6,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "conjunctive",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1796159016.414666,
+    "id": "5cff68ae0d88d68311eefd44df60f43605e5c9ccb735c89283edfd9a72db06bf"
+  }
+]

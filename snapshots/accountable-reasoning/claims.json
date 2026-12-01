@@ -1,0 +1,272 @@
+[
+  {
+    "subject": "Public reasoning fails at scale mainly because our infrastructure makes reasoning unaccountable \u2014 you can't tell who is speaking, and you can't see why they hold what they claim. Making both cheap to attach and cheap to check (persistent identity without forced exposure, plus a public, contestable argument record) makes scouting the paying strategy and soldiering costly, which is the precondition for coordination at scale without central control.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.6,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": true,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "thesis",
+    "status": null,
+    "killed_by": null,
+    "notes": "Public reasoning fails at scale mainly because our infrastructure makes reasoning unaccountable \u2014 you can't tell who is speaking, and you can't see why they hold what they claim. Making both cheap to attach and cheap to check (persistent identity without forced exposure, plus a public, contestable argument record) makes scouting the paying strategy and soldiering costly, which is the precondition for coordination at scale without central control.",
+    "created_at": 1796159006.085011,
+    "id": "f49706b1701574ad4f6f2baed80895f52917cae6e509214ba0356fe56c4e44db"
+  },
+  {
+    "subject": "Public discourse at scale routinely fails to converge on justified conclusions even when relevant information is abundant and cheap to access.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.8,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Public discourse at scale routinely fails to converge on justified conclusions even when relevant information is abundant and cheap to access.",
+    "created_at": 1796159006.5185866,
+    "id": "d3662a966ef619680f4f3bb0e1b9ec3e16f49e52baaa2acba0b2e5f405372650"
+  },
+  {
+    "subject": "High-reach claims usually arrive without a persistent, accountable speaker: throwaway accounts, bots, and unlinked pseudonyms bear no lasting cost for being wrong.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.7,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "High-reach claims usually arrive without a persistent, accountable speaker: throwaway accounts, bots, and unlinked pseudonyms bear no lasting cost for being wrong.",
+    "created_at": 1796159006.8905716,
+    "id": "b9506adb78b434ab11a2a15f289094710555b37a48b6a62b3a79afe374a39d44"
+  },
+  {
+    "subject": "Claims typically travel detached from their rationale: audiences see the conclusion and its emotional framing, not the premises and evidence it rests on, so they cannot contest the reasoning, only the speaker.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.75,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Claims typically travel detached from their rationale: audiences see the conclusion and its emotional framing, not the premises and evidence it rests on, so they cannot contest the reasoning, only the speaker.",
+    "created_at": 1796159007.2985106,
+    "id": "a4ce2a0737faa2f7c56833f84fe9309e6ae36a32b5984a4c737416ebc4e6bfc9"
+  },
+  {
+    "subject": "When a speaker's identity persists across claims and their reasoning sits in a public, contestable record, the reputational cost of being wrong and refusing to update rises, so updating on evidence (scouting) outperforms defending a side regardless (soldiering).",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.55,
+      "decomposition": null
+    },
+    "modality": "predictive",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "When a speaker's identity persists across claims and their reasoning sits in a public, contestable record, the reputational cost of being wrong and refusing to update rises, so updating on evidence (scouting) outperforms defending a side regardless (soldiering).",
+    "created_at": 1796159007.7422538,
+    "id": "ba267c0d261823c3ab85bf38c30810f581061f89c3871dbd5a854d7e472a2b60"
+  },
+  {
+    "subject": "Identity can be made persistent and accountable without forcing exposure of the person: self-certifying identifiers and pseudonyms bound to a uniqueness guarantee let a track record accumulate without revealing who holds it.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.65,
+      "decomposition": null
+    },
+    "modality": "analytic",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Identity can be made persistent and accountable without forcing exposure of the person: self-certifying identifiers and pseudonyms bound to a uniqueness guarantee let a track record accumulate without revealing who holds it.",
+    "created_at": 1796159008.138397,
+    "id": "00adde48bee961199e4bc166bf36c0286bad5b7f7df3a4f444bfe350000183af"
+  },
+  {
+    "subject": "Coordination at scale without a central controller requires that participants can rely on each other's stated reasons; where reasoning cannot be relied on, groups fall back on central authority or on tribal loyalty.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.6,
+      "decomposition": null
+    },
+    "modality": "analytic",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Coordination at scale without a central controller requires that participants can rely on each other's stated reasons; where reasoning cannot be relied on, groups fall back on central authority or on tribal loyalty.",
+    "created_at": 1796159008.5065436,
+    "id": "0773424e8fe1cc2ffb1c8a5525543a13c77290c540f92bae8260b40f8a6c2908"
+  },
+  {
+    "subject": "Motivated reasoning persists under full visibility: partisans shown identical evidence polarize further, and named, high-reputation public figures routinely refuse to update at little cost. Within a tribe, loyalty is often what earns reputation, so a persistent record can reward soldiering rather than punish it.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.6,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "objection",
+    "status": null,
+    "killed_by": null,
+    "notes": "Motivated reasoning persists under full visibility: partisans shown identical evidence polarize further, and named, high-reputation public figures routinely refuse to update at little cost. Within a tribe, loyalty is often what earns reputation, so a persistent record can reward soldiering rather than punish it.",
+    "created_at": 1796159031.408396,
+    "id": "3c6e2802da16f1a60b933528e0c5a8004da0806893ee66f1d4f20ef6d680d7f7"
+  },
+  {
+    "subject": "Persistent identity chills dissent: a durable track record can be correlated, de-anonymized, or used by one's own group to punish defection. If privacy fails in practice, the system penalizes exactly the scouts who break ranks.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "objection",
+    "status": null,
+    "killed_by": null,
+    "notes": "Persistent identity chills dissent: a durable track record can be correlated, de-anonymized, or used by one's own group to punish defection. If privacy fails in practice, the system penalizes exactly the scouts who break ranks.",
+    "created_at": 1796159031.699104,
+    "id": "971e9c1527ee1715c68c6a31366d44b2fc9646d436dccee853bdeda11b11d48c"
+  }
+]
