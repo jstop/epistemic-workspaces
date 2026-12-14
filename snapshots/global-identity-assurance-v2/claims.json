@@ -1,0 +1,32 @@
+[
+  {
+    "subject": "did-identity-assurance",
+    "predicate": "should-be",
+    "object": "globally-legible-not-globally-issued",
+    "confidence": {
+      "level": 0.7,
+      "decomposition": null
+    },
+    "modality": "normative",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": true,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Identity assurance for DID-based systems should be globally legible but not globally issued: shared global standards for expressing and verifying assurance claims, no global issuing authority or global uniqueness registry. Uniqueness is enforced only per context, accepting that contexts relying on multiple issuers need cross-issuer deduplication within that context. Relying parties delegate issuer trust to curated trust lists, and the system must keep those curators plural, replaceable and auditable so issuance and curation cannot consolidate into a de facto global authority.",
+    "created_at": 1797210903.1717496,
+    "id": "222e191055670d89c314e1f42c468170776e1e6fc5a706eb7f586623e442dd6f"
+  }
+]

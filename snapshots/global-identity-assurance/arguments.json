@@ -1,0 +1,149 @@
+[
+  {
+    "conclusion": "d864a8fef8706af1c2c421e6eb19e59d6f3abb521d7127b698c67ad75a8c59c4",
+    "premises": [
+      "0d46d85cf89a27546b980788bc3b7d40ce2bbb3628d4cdbc17b46cdd8b27afd0",
+      "768477e8f043b51099721064768b86e9359a4cff8f1642826896043e94746c96"
+    ],
+    "pattern": "induction",
+    "label": "Existing shared-vocabulary frameworks demonstrate cross-issuer interoperability",
+    "confidence": {
+      "level": 0.78,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797210813.054285,
+    "id": "e6406c13e60c21ede7d1bb8a814f61c4c1117bbf419fe8ad0a84756646db528a"
+  },
+  {
+    "conclusion": "d4d145afd7aa702cd9cbb89b72c330b2e930859f4fd10ba7289b538f4c027b5e",
+    "premises": [
+      "9619cf1caa459777df83a716aa4969a4181f1bd0567b671923abc662976c423e"
+    ],
+    "pattern": "induction",
+    "label": "Centralized ID system failures generalize to a global authority",
+    "confidence": {
+      "level": 0.7,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797210815.501695,
+    "id": "16d2ff7925ca0dc1a1ae9e61020f71a5e18002a45ab369e19f499bd6ac6ca7a3"
+  },
+  {
+    "conclusion": "860841f40daa701498aa6ae8cdab29f169b3f189f12b55f11600d49f9c7d56f7",
+    "premises": [
+      "c237ac0291527651e625e4ae946aad8538eca204d9f6ac863c08d3f5fc94e67d",
+      "0d46d85cf89a27546b980788bc3b7d40ce2bbb3628d4cdbc17b46cdd8b27afd0"
+    ],
+    "pattern": "analogy",
+    "label": "Web PKI and eIDAS analogies show plural issuance can work at scale",
+    "confidence": {
+      "level": 0.6,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "undercutting",
+        "description": "The Web PKI analogy is weak. CAs vouch for domain control, not persons, and the system has had repeated CA compromises and mis-issuance. Its trust decisions are really made by a few browser vendors, not by each relying party. That suggests plural-issuer models end up with oligopolistic trust curation rather than real relying-party choice.",
+        "status": "conceded",
+        "response": "Conceded. In Web PKI, trust is chosen by a handful of browser root programs, not by each relying party, and CAs vouch for domain control rather than for persons. Realistic plural issuance means relying parties delegate to trust-list curators. The thesis should say \"relying parties pick curators, and curators must be plural, replaceable and auditable,\" not \"each relying party evaluates issuers itself.\""
+      }
+    ],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797210818.7043555,
+    "id": "c8d6432ab17b19d07488b8aa3e4ff98f6a1f692be4b1e13a7f3fc42f0bd9370b"
+  },
+  {
+    "conclusion": "5811471a91b0288c1f322e762dfbff10be0361d1813fdd59334da395f916849a",
+    "premises": [
+      "768477e8f043b51099721064768b86e9359a4cff8f1642826896043e94746c96",
+      "9619cf1caa459777df83a716aa4969a4181f1bd0567b671923abc662976c423e"
+    ],
+    "pattern": "causal",
+    "label": "Global uniqueness requires a correlatable index, conflicting with DID unlinkability goals",
+    "confidence": {
+      "level": 0.68,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797210821.3494208,
+    "id": "3470668fb5bd13aaaab43b70578dcf6346bd2b3fd72094208c78cc1dd05ee011"
+  },
+  {
+    "conclusion": "5df0586d5f6f6f33ee001e21d1ec73d325991e8072f65a777615867cc25c5cd9",
+    "premises": [
+      "c237ac0291527651e625e4ae946aad8538eca204d9f6ac863c08d3f5fc94e67d"
+    ],
+    "pattern": "analogy",
+    "label": "Root programs show relying parties can curate issuer trust per purpose",
+    "confidence": {
+      "level": 0.65,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797210825.127362,
+    "id": "dd83e9d967bcd98a973f6261daddbd5c3d69f1d9f70e468bee4bd094d5ff9a8d"
+  },
+  {
+    "conclusion": "aa84a44afddca0d206c95f4340552128d017a3ce584a82e3870d65c29ede068b",
+    "premises": [
+      "d864a8fef8706af1c2c421e6eb19e59d6f3abb521d7127b698c67ad75a8c59c4",
+      "d4d145afd7aa702cd9cbb89b72c330b2e930859f4fd10ba7289b538f4c027b5e",
+      "5811471a91b0288c1f322e762dfbff10be0361d1813fdd59334da395f916849a",
+      "5df0586d5f6f6f33ee001e21d1ec73d325991e8072f65a777615867cc25c5cd9",
+      "860841f40daa701498aa6ae8cdab29f169b3f189f12b55f11600d49f9c7d56f7"
+    ],
+    "pattern": "abduction",
+    "label": "Legible-not-issued best balances interoperability against centralization and privacy risks",
+    "confidence": {
+      "level": 0.7,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "rebutting",
+        "description": "Without global uniqueness, a person can collect credentials from many independent issuers and present as multiple people. This Sybil attack breaks use cases like one-person-one-vote governance, fair airdrops, or global aid distribution. Plural issuance may also drift into de facto centralization, with a few dominant issuers (big platforms or a handful of states) trusted by everyone and no real accountability.",
+        "status": "conceded",
+        "response": "Partly conceded. Sybil half: context-scoped uniqueness (one deduplicating issuer per context, or per-context nullifiers derived from a high-assurance credential) handles one-person-one-vote within a single program without a global registry. But once a context accepts several independent issuers, a person can hold credentials from each, and stopping that needs cross-issuer deduplication, which is a partial uniqueness registry by another name. The drift-to-oligopoly half is unanswered: nothing in the thesis prevents a few issuers from becoming the de facto global authority. Thesis must narrow: global uniqueness is rejected, but cross-issuer dedup is a real cost for multi-issuer contexts, and the design needs an explicit anti-concentration mechanism."
+      }
+    ],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797210830.5150664,
+    "id": "a33cb69e8d5b0b98e40b96dd0b12d1879ac7084d93546f722df4ee336f0a9f17"
+  }
+]

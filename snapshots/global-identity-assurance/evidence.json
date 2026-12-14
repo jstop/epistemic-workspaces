@@ -1,0 +1,70 @@
+[
+  {
+    "title": "Federated assurance frameworks already work across issuers",
+    "description": "Existing frameworks such as NIST-style identity assurance levels and the EU eIDAS cross-border recognition model define shared assurance vocabularies while leaving issuance to many national/private providers, and relying parties accept credentials across borders.",
+    "evidence_type": "document",
+    "source": "General description of NIST digital identity guidelines and EU eIDAS framework (not verified against specific text)",
+    "reliability": 0.8,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797210803.0739965,
+    "id": "0d46d85cf89a27546b980788bc3b7d40ce2bbb3628d4cdbc17b46cdd8b27afd0"
+  },
+  {
+    "title": "Large centralized identity databases have suffered major breaches and exclusion problems",
+    "description": "Reported incidents involving large national ID/biometric databases include data leaks and documented cases of people denied services due to enrollment or authentication failures.",
+    "evidence_type": "observation",
+    "source": "Aggregate of public reporting on centralized national ID systems (e.g., large biometric ID programs); no specific citation verified",
+    "reliability": 0.72,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797210804.9267373,
+    "id": "9619cf1caa459777df83a716aa4969a4181f1bd0567b671923abc662976c423e"
+  },
+  {
+    "title": "Web PKI as multi-issuer, relying-party-chosen trust model",
+    "description": "The web PKI has hundreds of certificate authorities under shared standards (X.509, baseline requirements, audit disclosure), with browsers/OSes choosing which CAs to trust and distrusting misbehaving ones\u2014showing the 'legible not issued' pattern is operational at global scale.",
+    "evidence_type": "observation",
+    "source": "General knowledge of web PKI governance and root program practices",
+    "reliability": 0.78,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797210807.273789,
+    "id": "c237ac0291527651e625e4ae946aad8538eca204d9f6ac863c08d3f5fc94e67d"
+  },
+  {
+    "title": "W3C Verifiable Credentials / DID standards designed for issuer plurality",
+    "description": "The W3C DID and Verifiable Credentials specifications define issuer-holder-verifier roles with any party able to issue, and verifiers deciding which issuers to trust; selective disclosure and pairwise DIDs aim at unlinkability.",
+    "evidence_type": "document",
+    "source": "W3C DID Core and Verifiable Credentials Data Model specifications (described generally)",
+    "reliability": 0.85,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797210809.4301825,
+    "id": "768477e8f043b51099721064768b86e9359a4cff8f1642826896043e94746c96"
+  }
+]

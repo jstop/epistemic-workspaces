@@ -1,0 +1,276 @@
+[
+  {
+    "subject": "did-identity-assurance",
+    "predicate": "should-be",
+    "object": "globally-legible-not-globally-issued",
+    "confidence": {
+      "level": 0.72,
+      "decomposition": null
+    },
+    "modality": "normative",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [
+      "36f80c19352c84d8e44e577070d2bedc504c386321897819a461db5dbf058313",
+      "0496a89fc0ba533497863a670621950fb871dfefe4e694abc60b47bec58404de",
+      "1bd4a74f0233117f8259f7b890bd821d1c0e329d08e1198f14040570dc3cb220"
+    ],
+    "is_root": true,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Identity assurance for DID-based systems should be globally legible but not globally issued: there should be shared global standards for expressing and verifying assurance claims (levels, credential formats, issuer vetting disclosure), but no single global issuing authority or global one-person-one-identity registry; instead many independent issuers vouch for identities and each relying party chooses which issuers it trusts for which purposes.",
+    "created_at": 1797210789.9322543,
+    "id": "aa84a44afddca0d206c95f4340552128d017a3ce584a82e3870d65c29ede068b"
+  },
+  {
+    "subject": "shared-assurance-standards",
+    "predicate": "enable",
+    "object": "cross-issuer-interoperability",
+    "confidence": {
+      "level": 0.82,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Common vocabularies for assurance levels, credential formats, and issuer-vetting disclosures let relying parties interpret and verify credentials from issuers they have never directly integrated with.",
+    "created_at": 1797210792.639751,
+    "id": "d864a8fef8706af1c2c421e6eb19e59d6f3abb521d7127b698c67ad75a8c59c4"
+  },
+  {
+    "subject": "global-issuing-authority",
+    "predicate": "creates",
+    "object": "single-point-of-failure-and-capture",
+    "confidence": {
+      "level": 0.8,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "A single global issuer or registry concentrates breach risk, political capture risk, exclusion risk (denial of identity), and censorship leverage.",
+    "created_at": 1797210794.4414215,
+    "id": "d4d145afd7aa702cd9cbb89b72c330b2e930859f4fd10ba7289b538f4c027b5e"
+  },
+  {
+    "subject": "global-one-person-one-identity-registry",
+    "predicate": "threatens",
+    "object": "privacy-and-unlinkability",
+    "confidence": {
+      "level": 0.75,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "A global uniqueness registry requires a global correlatable identifier or biometric index, enabling cross-context tracking and undermining the pairwise/selective-disclosure privacy goals of DID systems.",
+    "created_at": 1797210796.3426993,
+    "id": "5811471a91b0288c1f322e762dfbff10be0361d1813fdd59334da395f916849a"
+  },
+  {
+    "subject": "relying-party-trust-selection",
+    "predicate": "better-matches",
+    "object": "context-specific-risk-needs",
+    "confidence": {
+      "level": 0.73,
+      "decomposition": null
+    },
+    "modality": "normative",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Different purposes (banking KYC, forum moderation, age checks, voting) need different assurance; letting each relying party choose trusted issuers per purpose fits risk better than one-size-fits-all global issuance.",
+    "created_at": 1797210798.4385557,
+    "id": "5df0586d5f6f6f33ee001e21d1ec73d325991e8072f65a777615867cc25c5cd9"
+  },
+  {
+    "subject": "plural-issuer-ecosystem",
+    "predicate": "is-feasible-and-sufficient-for",
+    "object": "most-assurance-needs",
+    "confidence": {
+      "level": 0.62,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Many independent issuers (governments, banks, employers, universities, communities) can collectively provide adequate assurance without central coordination of issuance.",
+    "created_at": 1797210800.1392233,
+    "id": "860841f40daa701498aa6ae8cdab29f169b3f189f12b55f11600d49f9c7d56f7"
+  },
+  {
+    "subject": "relying-parties",
+    "predicate": "have-capacity-to",
+    "object": "evaluate-issuer-trustworthiness",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumes relying parties (or trust-list aggregators they delegate to) can meaningfully assess issuer vetting disclosures rather than defaulting to the largest issuer.",
+    "created_at": 1797210832.325573,
+    "id": "36f80c19352c84d8e44e577070d2bedc504c386321897819a461db5dbf058313"
+  },
+  {
+    "subject": "sybil-resistance-needs",
+    "predicate": "can-be-met-without",
+    "object": "global-uniqueness-registry",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumes use cases needing one-person-one-vote (e.g., global UBI, global governance) can be handled by scoped uniqueness, per-issuer dedup, or privacy-preserving proofs rather than a global registry.",
+    "created_at": 1797210834.2823744,
+    "id": "0496a89fc0ba533497863a670621950fb871dfefe4e694abc60b47bec58404de"
+  },
+  {
+    "subject": "global-standards-bodies",
+    "predicate": "remain",
+    "object": "neutral-and-not-de-facto-issuers",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumes standard-setting for issuer vetting disclosure does not itself become a centralized gatekeeping chokepoint.",
+    "created_at": 1797210835.9850786,
+    "id": "1bd4a74f0233117f8259f7b890bd821d1c0e329d08e1198f14040570dc3cb220"
+  }
+]
