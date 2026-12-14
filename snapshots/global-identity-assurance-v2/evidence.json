@@ -1,1 +1,145 @@
-[]
+[
+  {
+    "title": "Federated assurance frameworks interoperate via shared level definitions",
+    "description": "Government and industry identity frameworks (e.g., published levels-of-assurance schemes and cross-border eID recognition arrangements) let relying parties accept credentials from many issuers by mapping to shared assurance levels, without a single issuer.",
+    "evidence_type": "document",
+    "source": "General description of existing national/regional digital identity assurance frameworks; specific documents not verified",
+    "reliability": 0.75,
+    "provenance": {
+      "kind": "recorded",
+      "evidence_id": "evd_937188acf7064d4097179b9ffa3bec18",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/eu-trusted-lists",
+      "quote": "Article 22 of the eIDAS Regulation obliges EU countries to establish, maintain and publish trusted lists.",
+      "retrieved_at": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797210917.2912087,
+    "id": "cf65f9dac80ae275413d2afdf334730ec10fec1207bb0cfa0c37afdce5b7e7f0"
+  },
+  {
+    "title": "Web PKI root store concentration",
+    "description": "In the Web PKI, many CAs issue certificates but a small number of browser/OS root programs effectively curate trust for nearly all users; this shows both that delegated curation works at scale and that curation tends to concentrate. Certificate Transparency logs added auditability after CA misissuance incidents.",
+    "evidence_type": "observation",
+    "source": "General observation of Web PKI governance and Certificate Transparency practice; not a verified citation",
+    "reliability": 0.8,
+    "provenance": {
+      "kind": "recorded",
+      "evidence_id": "evd_637b3371790f4a4094a050283176a3b0",
+      "url": "https://zakird.com/papers/roots.pdf",
+      "quote": "the TLS root store ecosystem is an inverted pyramid, where hundreds of user agents rely on about ... independent root programs\u2014Apple, Microsoft, Mozilla/NSS, and Java",
+      "retrieved_at": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797210919.5951078,
+    "id": "8651986b26d9d539afae04f16a44434756522eb08bb1d7e09e607c906259ed44"
+  },
+  {
+    "title": "Context-scoped nullifiers in anonymous credential systems",
+    "description": "Zero-knowledge credential and proof-of-personhood designs use per-application nullifiers so a holder can prove at-most-once participation in a given context without revealing a linkable global identifier.",
+    "evidence_type": "document",
+    "source": "General description of anonymous credential / ZK nullifier designs in cryptographic literature and deployed systems; not a verified citation",
+    "reliability": 0.7,
+    "provenance": {
+      "kind": "recorded",
+      "evidence_id": "evd_c06599c648f7464d8603e5c8d79be41f",
+      "url": "https://eprint.iacr.org/2026/1725",
+      "quote": "a threshold verifiable oblivious pseudorandom function (vOPRF) ... binds the resulting global nullifier to a wallet",
+      "retrieved_at": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797210921.696022,
+    "id": "db6e49f6a99a0b6efd60a298614d920a527aff8b9777a83ba66af667685b61cd"
+  },
+  {
+    "title": "Harms from centralized national ID registries",
+    "description": "Reports on large centralized biometric ID systems document exclusion errors, data breaches, function creep and use for surveillance.",
+    "evidence_type": "testimony",
+    "source": "Civil-society and journalistic reporting on centralized biometric ID programs; specific reports not verified",
+    "reliability": 0.7,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797210923.2996325,
+    "id": "cae730e7be19c941ae420e93c0a605d5616036fa499522ed0bd0e31daf176dc0"
+  },
+  {
+    "title": "eIDAS mandates plural, state-run trusted lists; the EU only aggregates",
+    "description": "Each EU member state is legally required to maintain and publish its own signed trusted list of qualified providers. The Commission only publishes a List of Trusted Lists pointing to them and disclaims responsibility for their content. This is a working example of curator plurality enforced by law rather than left to market dynamics.",
+    "evidence_type": "document",
+    "source": "https://ec.europa.eu/tools/lotl/eu-lotl-legalnotice.html ; https://digital-strategy.ec.europa.eu/en/policies/eu-trusted-lists",
+    "reliability": 0.85,
+    "provenance": {
+      "kind": "recorded",
+      "evidence_id": "evd_8e69c58016854df38471bda4d02d373d",
+      "url": "https://ec.europa.eu/tools/lotl/eu-lotl-legalnotice.html",
+      "quote": "the Commission accepts no responsibility or liability whatsoever with regard to the content of national Trusted Lists",
+      "retrieved_at": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797211355.5575268,
+    "id": "8c59faa9127fe54a770d9a799dd079646e0bc931a89fbf374cceb0b4d6d4882b"
+  },
+  {
+    "title": "CanDID: cross-provider dedup via secret-shared registry",
+    "description": "CanDID achieves Sybil resistance without explicit provider support by deduplicating on a secret-shared unique attribute held by a committee. A dedup table still exists, but no single party can read it. This confirms the defeater (a registry is needed) while showing that the registry need not be a readable surveillance database.",
+    "evidence_type": "document",
+    "source": "https://eprint.iacr.org/2024/1024.pdf (describing Maram et al., CanDID, IEEE S&P 2021)",
+    "reliability": 0.75,
+    "provenance": {
+      "kind": "recorded",
+      "evidence_id": "evd_fb6d07a2012546dd90bba8d76932b369",
+      "url": "https://eprint.iacr.org/2024/1024.pdf",
+      "quote": "unique value on a secret-shared deduplication attribute to achieve Sybil-resistance",
+      "retrieved_at": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797211355.7346883,
+    "id": "d248725c4e228742b57ce8dc0bde1b0755c492387516a91a4943128937436df8"
+  },
+  {
+    "title": "Certificate Transparency already enforces operator diversity in client code",
+    "description": "Chrome, Apple, Android and Firefox reject a TLS certificate unless it carries timestamps from at least two distinct CT log operators. This shows a working, internet-scale precedent for k-of-n independent-operator rules enforced in verifier software without any legal mandate.",
+    "evidence_type": "document",
+    "source": "https://googlechrome.github.io/CertificateTransparency/ct_policy.html ; https://bugzilla.mozilla.org/show_bug.cgi?id=1912120",
+    "reliability": 0.85,
+    "provenance": {
+      "kind": "recorded",
+      "evidence_id": "evd_cd9ca90b500e4d69aea30696eb8536ab",
+      "url": "https://googlechrome.github.io/CertificateTransparency/ct_policy.html",
+      "quote": "at least two SCTs must be issued from distinct CT log operators as recognized by Chrome",
+      "retrieved_at": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797211675.366996,
+    "id": "caf6f9e41eb52a0e727b9834980b82d260d2affbdfdda4d0a4a8ff70fc5488fb"
+  }
+]

@@ -1,0 +1,133 @@
+[
+  {
+    "conclusion": "ff1f71ed34b4bf6a4dacec721319ad53327f547a647f13391950e3aeb098c0ca",
+    "premises": [
+      "c9b332ba2b6b28a1794eaf2808e0b44decc9465e1e21f92a1294e031f33677a7"
+    ],
+    "pattern": "analogy",
+    "label": "Participatory grantmaking shows a single funder can run allocation processes unilaterally",
+    "confidence": {
+      "level": 0.8,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797219552.9647765,
+    "id": "50cf62450cb7169561123f4d8b3a1c81ce5c1f932bc7954c73e1c1f3fee1ba9a"
+  },
+  {
+    "conclusion": "fc545566c43907f73f0c348e5e46e38d75d13667fba37ab72bd8017f0a351f3c",
+    "premises": [
+      "2d1accc469b2c9e3cf60590405f5d2c23cfaf559f42e06596e06c7dd186598b1"
+    ],
+    "pattern": "modus_ponens",
+    "label": "KYC applies to financial services; advisory grant direction without payouts is not one",
+    "confidence": {
+      "level": 0.65,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "rebutting",
+        "description": "Avoiding KYC doesn't mean avoiding regulation. Collecting the biometric or uniqueness data needed for deduplication can trigger data-protection rules (e.g., rules on biometric or special-category data). Grantmakers may also face sanctions-screening or charity-law duties over who directs their funds.",
+        "status": "answered",
+        "response": "Both are avoidable by design at pilot scale. Biometric data: uniqueness doesn't need a biometric database here. With one jurisdiction and a handful of registrars who meet people in person, duplicates are caught by registrar observation, and only signed attestations are stored, not face or fingerprint templates. That keeps the pilot clear of special-category data rules. It does conceded-ly limit scale, since registrars can only cross-check so many people without a matching basis. Charity law and sanctions: an individual directing personal gifts, keeping final say and paying recipients directly, is ordinary personal giving, not a charity delegating fiduciary control. Screening applies to recipients, which the funder checks the same way as for any gift."
+      }
+    ],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797219555.764054,
+    "id": "a4510979d759ab85eae201f0397040c2afce2f30985e8429886bc54820372f7d"
+  },
+  {
+    "conclusion": "c3abf1a3644ad4588deafe524879aaa4e724ba6438b3d2971a6e67741c14d873",
+    "premises": [
+      "338d52da38de5ba5ee55f5fecd2eec4701ac76a693c044b61d04921fc59cbbe4"
+    ],
+    "pattern": "induction",
+    "label": "Past real-money funding rounds attracted Sybil attacks, so this one will too",
+    "confidence": {
+      "level": 0.75,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "undermining",
+        "description": "If each person gets one voice over a modest philanthropic pot, the payoff per fake identity can be small. Bribery or coercion of real verified people may be cheaper than forging identities, so the attack that actually happens may not test uniqueness at all.",
+        "status": "conceded",
+        "response": "Conceded, and it teaches something. With a small pot, buying or pressuring real people's votes is cheaper than forging identities, so the attack most likely to appear is vote-buying, which personhood credentials do nothing to stop. Uniqueness guarantees one person, one voice; it doesn't guarantee that the voice is independent. The pilot tests uniqueness only weakly unless stakes grow, but it directly tests whether uniqueness is the right thing to protect at all, or whether independence (secret ballots, no vote-proof receipts) matters more."
+      }
+    ],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797219558.3617578,
+    "id": "be50665d51364e191621bf8b275d00a5c0bcc31b581a7566db6701458e64cb27"
+  },
+  {
+    "conclusion": "7bdf700afdc155c97836b526aca4a972c36f0a09904ef45bd9d98dab0a48539e",
+    "premises": [
+      "6e5dbfb2c3834284028c6b732d5c34038ab1a0a03d2ea206bff648dd9a6b02d7",
+      "c3abf1a3644ad4588deafe524879aaa4e724ba6438b3d2971a6e67741c14d873"
+    ],
+    "pattern": "analogy",
+    "label": "Adversarial pressure yields disputes; audited dispute handling is how trust frameworks earn adoption",
+    "confidence": {
+      "level": 0.6,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797219561.910608,
+    "id": "0efe0df409727f587e1583c22a6945491664ab8f13eafb53e83f08f295f39b10"
+  },
+  {
+    "conclusion": "e0b3933a5c470a014e4559194a66a5c289ad1a9e15981e46d3053a03896a1e59",
+    "premises": [
+      "ff1f71ed34b4bf6a4dacec721319ad53327f547a647f13391950e3aeb098c0ca",
+      "fc545566c43907f73f0c348e5e46e38d75d13667fba37ab72bd8017f0a351f3c",
+      "c3abf1a3644ad4588deafe524879aaa4e724ba6438b3d2971a6e67741c14d873",
+      "7bdf700afdc155c97836b526aca4a972c36f0a09904ef45bd9d98dab0a48539e",
+      "fb070021189d378da57b10f499411c696d7ebbfaf0723e122be1401bcd176554"
+    ],
+    "pattern": "abduction",
+    "label": "Funder deliberation uniquely satisfies (a)-(d), and alternatives do not, so it is the best first use",
+    "confidence": {
+      "level": 0.6,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "undercutting",
+        "description": "Self-dealing / circularity: when the funder is the only relying party, it is also the issuer, operator and judge of disputes. A clean track record it produces itself is weak evidence to outsiders, so (a) partly undercuts (d) unless there is independent third-party auditing.",
+        "status": "conceded",
+        "response": "Conceded. A pilot where one person issues, operates, relies on and judges cannot produce credible outside evidence. Publishing every record lets anyone audit afterward without permission, but that only helps if someone bothers to look. So claim (d) comes out of this stage. The pilot's value is learning: whether enrollment, recovery and disputes work and what attacks actually show up. Outside credibility comes later, from a second jurisdiction or auditor that has no stake in the outcome."
+      }
+    ],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797219566.9106812,
+    "id": "6de12967c78df2a80bcd851e315c4c72efb9349be2dbf1ce5c6c00cd8140f0f7"
+  }
+]

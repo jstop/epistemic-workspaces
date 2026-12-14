@@ -1,0 +1,152 @@
+[
+  {
+    "conclusion": "272227528fd33cddef7152b307a816d90c87976ac791c0c80f1462aa62069e2f",
+    "premises": [
+      "212e0e1012227b27b554257b08cc2fabbabc358285a959fe936f536001c85da4"
+    ],
+    "pattern": "induction",
+    "label": "Deployed self-certifying schemes show control continuity needs no vouching party",
+    "confidence": {
+      "level": 0.85,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797213337.4452734,
+    "id": "a3a8ae6c7727a3bedabca00922428d48816a9353dbfa72ed735226e506d8fcb0"
+  },
+  {
+    "conclusion": "7df9e05e8994a0e2d19e303111950e2880390ba432595c1425085f817ebf3655",
+    "premises": [
+      "a23d6ec698bb02690a84bc6b7e7a79ef6974789c15e2451dfd498dcc1b722f27"
+    ],
+    "pattern": "abduction",
+    "label": "Repeated fallback to observers in uniqueness systems is best explained by assurance needing a believed observer",
+    "confidence": {
+      "level": 0.75,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797213339.9905586,
+    "id": "0a92335a6b3e0b88dfa86792e5dd2a4f9a7204c2d9353049b5246c3e31cd0750"
+  },
+  {
+    "conclusion": "e88a387e6beb842f60eff2e99b3a4f79194672f5cb08b34ba1afd2bcd4b65bd0",
+    "premises": [
+      "7df9e05e8994a0e2d19e303111950e2880390ba432595c1425085f817ebf3655"
+    ],
+    "pattern": "modus_ponens",
+    "label": "If assurance requires a believed observer, the observer's authority is ineliminable; only its scope and accountability can vary",
+    "confidence": {
+      "level": 0.75,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "undercutting",
+        "description": "Some assurance may not need a single believed observer. Examples: aggregated social-graph vouching, costly signals that build up over time (stake, account age), and zero-knowledge proofs over physical documents. These spread \"belief\" so widely that no identifiable authority is left. That would make \"ineliminable\" too strong, and the authority would effectively dissolve rather than be minimized.",
+        "status": "answered",
+        "response": "None of the three examples removes the observer. (1) Social-graph vouching: each voucher is an observer who is believed, so this is fragmentation, the thesis's own prescription, not dissolution. (2) Costly signals such as stake or account age prove that something was spent or that time passed. They don't bind a key to any fact about a person, so they aren't assurance in this sense. They resist Sybils economically without saying who anyone is. (3) Zero-knowledge proofs over physical documents (e.g., proving facts from a passport chip) still rest on the state's signature on that document. The authority stays fully present; it just goes offline and private. ZK improves privacy, not the trust structure."
+      }
+    ],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797213342.5915935,
+    "id": "24d438c938267692b44d8b7009719a0e038939e75c5e9f67e6d954f7a6db07b3"
+  },
+  {
+    "conclusion": "5276c862c6415667343bb8213e1856280da218feedc9fce52922d1213e045727",
+    "premises": [
+      "a73665c969c738abb6fc36d4d19e0f0b3b56daf786bade330af26bd05fad1326"
+    ],
+    "pattern": "causal",
+    "label": "Concentration causes breach/creep harms, so fragmentation reduces them",
+    "confidence": {
+      "level": 0.65,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "rebutting",
+        "description": "Splitting assurance across many issuers can backfire. It adds many weak points (low-quality issuers that are easy to compromise). It can also let users shop for the most lenient issuer, and it makes uniqueness much harder to guarantee, because spotting duplicates across separate issuers needs some shared registry and so pulls back toward centralization.",
+        "status": "answered",
+        "response": "Each failure mode has a known counter that keeps fragmentation net-positive. Weak issuers: a compromised narrow issuer can only forge the narrow facts it attests, which bounds the damage, whereas a compromised central registry exposes everyone. Shopping for lenient issuers: relying parties set floors (minimum assurance level plus curated issuer lists), so lenient issuers simply don't count where it matters. Uniqueness: a cross-issuer dedup registry is needed, but it can be threshold-operated and hold only per-context nullifiers that no single party can read (CanDID, threshold-vOPRF designs). That is a bounded, accountable concentration, which is exactly what the thesis permits."
+      }
+    ],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797213345.1371133,
+    "id": "5a2a479a8a001283aedadf00abbae6c15973d39ec5cef4e1936a368c36eaef69"
+  },
+  {
+    "conclusion": "8dd8d056c59c29eb63e862e30ec1991675e76a3ece95a77b46babd29ed8cbb8e",
+    "premises": [
+      "2ef6d5b1d7de0735ae9ebcce959a1ecee7d0d13f01de71f3e161830c005d75af"
+    ],
+    "pattern": "analogy",
+    "label": "Web PKI transparency and CA distrust show recorded, challengeable authority can be disciplined",
+    "confidence": {
+      "level": 0.62,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "rebutting",
+        "description": "The web PKI analogy may not carry over. Browsers can distrust a CA cheaply because CAs are interchangeable for domain validation. Identity issuers such as governments, and holders of biometric uniqueness registries, are not interchangeable: no one can credibly 'distrust' a state passport authority, and exiting a uniqueness registry can mean losing one's personhood credential. So the cheap exit and real consequences the thesis calls for may be unavailable exactly where concentration is greatest.",
+        "status": "conceded",
+        "response": "Conceded, and it is the most important finding. Accountability tools work on interchangeable issuers, but the largest concentrations of assurance authority are states and uniqueness registries, which are not interchangeable. A relying party can discount or reject a state's credentials, but a holder cannot exit their state, and leaving a personhood registry can mean losing personhood. So \"cheap exit and real consequences\" holds for private and voluntary issuers, and fails exactly where concentration is greatest. The thesis must say so. For sovereign issuers, the remaining levers are minimization (selective disclosure, so the state sees less) and relying-party discounting, not exit."
+      }
+    ],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797213348.430887,
+    "id": "46c7be75f59ad71c2102367a149fe04aa4aac2dcbeaac86c6f32aeb78f69c218"
+  },
+  {
+    "conclusion": "4db1f58822f6141e9c2d3f16beacf449e5586ccf1a404d23159314919303758c",
+    "premises": [
+      "272227528fd33cddef7152b307a816d90c87976ac791c0c80f1462aa62069e2f",
+      "e88a387e6beb842f60eff2e99b3a4f79194672f5cb08b34ba1afd2bcd4b65bd0",
+      "5276c862c6415667343bb8213e1856280da218feedc9fce52922d1213e045727",
+      "8dd8d056c59c29eb63e862e30ec1991675e76a3ece95a77b46babd29ed8cbb8e"
+    ],
+    "pattern": "modus_ponens",
+    "label": "Identifiers can be authority-free; assurance authority is ineliminable but can be fragmented and disciplined; therefore design should do exactly that",
+    "confidence": {
+      "level": 0.7,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797213353.989842,
+    "id": "f67a60f6b58f0a09c23101620c5a29b2259cd93d70229ed423880120cabc42be"
+  }
+]

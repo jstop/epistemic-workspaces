@@ -1,0 +1,276 @@
+[
+  {
+    "subject": "decentralized-identity-design",
+    "predicate": "should-adopt",
+    "object": "authority-free-identifiers-with-minimized-accountable-assurance",
+    "confidence": {
+      "level": 0.72,
+      "decomposition": null
+    },
+    "modality": "normative",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [
+      "fa888f3934470edf5d23e4933bb6f2d6be9191ca3ec86680c3887c5ad9ba2725",
+      "ec36b12e381dab0046940bb1a2d393088333f7eb9f98ad379db980f6ecebb9b0",
+      "305053299106a8b51c03e29d009fd96e34fb934b759b893082f1f2849d23e39a"
+    ],
+    "is_root": true,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Identifiers can be authority-free (self-certifying keys prove continuity of control with no one vouching), but identity assurance \u2014 binding an identifier to real-world facts such as personhood, uniqueness or attributes \u2014 always requires a party who observed those facts and is believed. That assurance authority cannot be eliminated, only minimized and made accountable. So decentralized identity design should keep identifiers authority-free, minimize and fragment assurance authority, and make whatever concentration remains recorded, challengeable with real consequences, and cheap to exit.",
+    "created_at": 1797213314.972065,
+    "id": "4db1f58822f6141e9c2d3f16beacf449e5586ccf1a404d23159314919303758c"
+  },
+  {
+    "subject": "self-certifying-identifiers",
+    "predicate": "prove",
+    "object": "continuity-of-control-without-authority",
+    "confidence": {
+      "level": 0.88,
+      "decomposition": null
+    },
+    "modality": "analytic",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "An identifier derived from a public key (or key-event log inception) can be verified by anyone via signatures alone; no third party needs to vouch that the current controller is the same as the original controller.",
+    "created_at": 1797213317.5130866,
+    "id": "272227528fd33cddef7152b307a816d90c87976ac791c0c80f1462aa62069e2f"
+  },
+  {
+    "subject": "identity-assurance",
+    "predicate": "requires",
+    "object": "trusted-observer-of-real-world-facts",
+    "confidence": {
+      "level": 0.8,
+      "decomposition": null
+    },
+    "modality": "analytic",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Binding a key to personhood, uniqueness, or attributes (age, citizenship, credentials) is a claim about the physical/social world that cryptography alone cannot establish; some party must have observed the facts and must be believed by the relying party.",
+    "created_at": 1797213319.5631008,
+    "id": "7df9e05e8994a0e2d19e303111950e2880390ba432595c1425085f817ebf3655"
+  },
+  {
+    "subject": "assurance-authority",
+    "predicate": "cannot-be-eliminated-only",
+    "object": "minimized-and-made-accountable",
+    "confidence": {
+      "level": 0.72,
+      "decomposition": null
+    },
+    "modality": "analytic",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Since assurance needs a believed observer, the design space is over how much authority each observer holds, how it is distributed, and how it is held to account \u2014 not over whether it exists.",
+    "created_at": 1797213321.5137334,
+    "id": "e88a387e6beb842f60eff2e99b3a4f79194672f5cb08b34ba1afd2bcd4b65bd0"
+  },
+  {
+    "subject": "fragmented-assurance-authority",
+    "predicate": "reduces",
+    "object": "capture-surveillance-and-single-point-failure-risk",
+    "confidence": {
+      "level": 0.7,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Splitting assurance across many issuers, each attesting only narrow facts (selective disclosure), limits the damage any one compromised or coercive authority can do and limits correlation.",
+    "created_at": 1797213323.4626453,
+    "id": "5276c862c6415667343bb8213e1856280da218feedc9fce52922d1213e045727"
+  },
+  {
+    "subject": "recorded-challengeable-exitable-authority",
+    "predicate": "constrains",
+    "object": "abuse-of-residual-assurance-concentration",
+    "confidence": {
+      "level": 0.65,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Transparency logs make misissuance detectable; challenge mechanisms with real consequences (distrust, slashing, liability) deter it; cheap exit (portable identifiers, issuer substitution) keeps authorities disciplined by competition.",
+    "created_at": 1797213325.4150174,
+    "id": "8dd8d056c59c29eb63e862e30ec1991675e76a3ece95a77b46babd29ed8cbb8e"
+  },
+  {
+    "subject": "key-control",
+    "predicate": "is-adequate-proxy-for",
+    "object": "identifier-continuity",
+    "confidence": {
+      "level": 0.55,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumes users can manage keys and rotate/recover them without needing a custodian; if recovery requires authorities, identifier authority-freedom erodes in practice.",
+    "created_at": 1797213356.0448153,
+    "id": "fa888f3934470edf5d23e4933bb6f2d6be9191ca3ec86680c3887c5ad9ba2725"
+  },
+  {
+    "subject": "relying-parties",
+    "predicate": "will-accept",
+    "object": "fragmented-multi-issuer-assurance",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumes verifiers and regulators will accept many narrow attestations from diverse issuers rather than demanding a single high-assurance source, which would recentralize authority.",
+    "created_at": 1797213357.9025645,
+    "id": "ec36b12e381dab0046940bb1a2d393088333f7eb9f98ad379db980f6ecebb9b0"
+  },
+  {
+    "subject": "accountability-mechanisms",
+    "predicate": "can-impose",
+    "object": "real-consequences-on-powerful-issuers",
+    "confidence": {
+      "level": 0.48,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumes challenge and exit can actually bite against issuers such as states, which may be too big or too legally entrenched to distrust or replace.",
+    "created_at": 1797213359.6519828,
+    "id": "305053299106a8b51c03e29d009fd96e34fb934b759b893082f1f2849d23e39a"
+  }
+]

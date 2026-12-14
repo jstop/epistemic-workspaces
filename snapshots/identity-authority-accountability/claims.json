@@ -1,0 +1,276 @@
+[
+  {
+    "subject": "decentralized-identity-design",
+    "predicate": "should-target",
+    "object": "contestable-exitable-authority",
+    "confidence": {
+      "level": 0.7,
+      "decomposition": null
+    },
+    "modality": "normative",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [
+      "d3a6a984e892d26820f9ce65260daa831ae60fb6ec8175f88d24e530d877c9a8",
+      "997513cd03864b0ca85d59a99692954748e030d558d1202a7ddf82a4b1824b5d",
+      "55c38ddfc983324c78a26937d0abf6e5b32707916e5d78de4e0870269f235a6e"
+    ],
+    "is_root": true,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Identity authority cannot be eliminated, only made accountable: every decentralized identity design relocates the power to vouch for identity (to issuers, curators, curator-set governance, or default software) rather than removing it, so the design goal for decentralized identity should be contestable, exit-able authority \u2014 decisions recorded, challengeable, and cheap to leave \u2014 not the absence of authority.",
+    "created_at": 1797213198.5220418,
+    "id": "22cbdd2e41f2a0206c2f264c3d199567af20c05f4180bd46832450ebf615240c"
+  },
+  {
+    "subject": "identity-vouching",
+    "predicate": "requires",
+    "object": "some-trusted-authority",
+    "confidence": {
+      "level": 0.8,
+      "decomposition": null
+    },
+    "modality": "analytic",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Binding a key or identifier to a real-world person or attribute is a claim someone must make and others must accept; cryptography proves key control, not who holds the key. So some party's attestation is inescapable for meaningful identity claims.",
+    "created_at": 1797213201.5151465,
+    "id": "dab06d8353f40fb8241d05cc78f66450c54c1f7aec15d40b94333b227589f96b"
+  },
+  {
+    "subject": "decentralized-identity-systems",
+    "predicate": "relocate",
+    "object": "vouching-power",
+    "confidence": {
+      "level": 0.75,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Existing designs (SSI/verifiable credentials, web-of-trust, PKI alternatives, proof-of-personhood, handle systems) shift vouching power to issuers, curated registries/trust lists, governance bodies, or wallet/client defaults rather than abolishing it.",
+    "created_at": 1797213203.767202,
+    "id": "c67eb3d87cb7819289ccd37eef24e175e6f672b0f3bccbcc612ee0788dd307cb"
+  },
+  {
+    "subject": "authority-free-identity-goal",
+    "predicate": "produces",
+    "object": "hidden-unaccountable-authority",
+    "confidence": {
+      "level": 0.65,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "When designers claim to have eliminated authority, the relocated authority (e.g., default software choices, foundation governance) is less visible and therefore less subject to scrutiny or challenge.",
+    "created_at": 1797213205.7688568,
+    "id": "d11865ee69769d03fcef9740a6912238b9f369a77ddb690ff1d6e0dbb779303a"
+  },
+  {
+    "subject": "recorded-challengeable-exitable-authority",
+    "predicate": "mitigates",
+    "object": "abuse-of-vouching-power",
+    "confidence": {
+      "level": 0.7,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Transparency logs (recorded decisions), dispute/appeal processes (challengeable), and portability/low switching costs (exit) constrain authorities' ability to abuse vouching power, analogous to voice and exit mechanisms in institutions.",
+    "created_at": 1797213208.2646303,
+    "id": "663a707b15b1420d40c0f5c574a24a0034d89d9e1a3fa9093db1f0ce07262480"
+  },
+  {
+    "subject": "identity-authority",
+    "predicate": "cannot-be",
+    "object": "eliminated",
+    "confidence": {
+      "level": 0.72,
+      "decomposition": null
+    },
+    "modality": "analytic",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Intermediate conclusion: because vouching requires authority and every design relocates it, identity authority is ineliminable in practice and in principle.",
+    "created_at": 1797213209.8160324,
+    "id": "c844536a9f32af15db4c779f241d9281129a11de28167a51ff2c084e2fd5d0fe"
+  },
+  {
+    "subject": "exit-costs",
+    "predicate": "can-be-made",
+    "object": "low-in-practice",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumption: network effects and reputation lock-in around identity can be reduced enough (portable identifiers, credential portability) that leaving an authority is actually cheap.",
+    "created_at": 1797213240.5135708,
+    "id": "d3a6a984e892d26820f9ce65260daa831ae60fb6ec8175f88d24e530d877c9a8"
+  },
+  {
+    "subject": "challenge-mechanisms",
+    "predicate": "are-usable-by",
+    "object": "ordinary-users",
+    "confidence": {
+      "level": 0.45,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumption: recorded decisions and challenge procedures will be accessible to affected individuals, not only to sophisticated auditors or well-resourced parties.",
+    "created_at": 1797213242.307436,
+    "id": "997513cd03864b0ca85d59a99692954748e030d558d1202a7ddf82a4b1824b5d"
+  },
+  {
+    "subject": "identity-design-goals",
+    "predicate": "should-prioritize",
+    "object": "accountability-over-minimization",
+    "confidence": {
+      "level": 0.55,
+      "decomposition": null
+    },
+    "modality": "normative",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumption: accountability of authority is a better primary design target than minimizing or fragmenting authority; the two goals can trade off.",
+    "created_at": 1797213243.981103,
+    "id": "55c38ddfc983324c78a26937d0abf6e5b32707916e5d78de4e0870269f235a6e"
+  }
+]

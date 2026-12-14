@@ -1,0 +1,276 @@
+[
+  {
+    "subject": "voluntary-digital-jurisdiction-identity-assurance",
+    "predicate": "is-determined-by",
+    "object": "relying-party-acceptance",
+    "confidence": {
+      "level": 0.62,
+      "decomposition": null
+    },
+    "modality": "analytic",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [
+      "83daad427edaea43f7ec25cb154215a72176df6c363fa03ff007aa08e4544a61",
+      "c791ca2e2ea9c90eb1dfd61aedc04589cdf7478c704993eead11103a3fe40f1a",
+      "7b3339c67e38250b20454b1e42accdc97569a3e4b184aa89886809ee6b176399"
+    ],
+    "is_root": true,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "A voluntary digital jurisdiction's identity-assurance strength is determined by its acceptance, not by its liability or adjudication mechanisms: states get acceptance by legal mandate, while a voluntary jurisdiction must earn it. Acceptance must be bootstrapped first inside the jurisdiction, with members acting as each other's relying parties so acceptance comes from membership itself, and then earned from outside relying parties through a public track record of liability and fair dispute resolution built inside that closed loop. Because acceptance is the bottleneck, pooling acceptance across compatible networks is worth more than any single network improving its assurance.",
+    "created_at": 1797218176.8288493,
+    "id": "d90799d2c72f9cbc2770a21ed5af4940e53e2cf920212a8dcf2ae32a4b7d6b59"
+  },
+  {
+    "subject": "state-identity-credentials",
+    "predicate": "obtain-acceptance-via",
+    "object": "legal-mandate",
+    "confidence": {
+      "level": 0.85,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "States secure acceptance of their identity credentials largely by legal mandate (KYC rules, statutes requiring acceptance of national IDs), whereas a voluntary jurisdiction has no such lever and must earn acceptance.",
+    "created_at": 1797218179.90621,
+    "id": "8e55d783e969c296321c7291b30af45e46b42681eb373cd3ad837f3db2147548"
+  },
+  {
+    "subject": "practical-assurance-value",
+    "predicate": "is-bounded-by",
+    "object": "relying-party-acceptance-not-liability-or-adjudication",
+    "confidence": {
+      "level": 0.6,
+      "decomposition": null
+    },
+    "modality": "analytic",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "A credential with strong liability and adjudication backing but no relying parties delivers no usable assurance; liability/adjudication matter only insofar as they induce acceptance.",
+    "created_at": 1797218181.8061676,
+    "id": "adbf945b013ec6d710b20ad1f0c34c04150832292cec49b8071a1583ed307702"
+  },
+  {
+    "subject": "internal-mutual-reliance",
+    "predicate": "can-bootstrap",
+    "object": "initial-acceptance",
+    "confidence": {
+      "level": 0.6,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Members acting as each other's relying parties create a closed loop where acceptance comes from membership itself, solving the cold-start problem.",
+    "created_at": 1797218183.411033,
+    "id": "d5423cad9ec2895806601313a4b8dc20b7560f0eb6c66bc9ec50a2c0da1c935d"
+  },
+  {
+    "subject": "public-track-record-of-liability-and-fair-disputes",
+    "predicate": "earns",
+    "object": "external-relying-party-acceptance",
+    "confidence": {
+      "level": 0.55,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Outside relying parties will accept credentials once a visible history of honored liability and fair dispute resolution, generated within the closed loop, demonstrates reliability.",
+    "created_at": 1797218185.4580216,
+    "id": "f61b3c3763129705be7d055268a7ddf0c688385050eb0335b2d69dfac90f1996"
+  },
+  {
+    "subject": "pooling-acceptance-across-compatible-networks",
+    "predicate": "yields-more-value-than",
+    "object": "single-network-assurance-improvement",
+    "confidence": {
+      "level": 0.55,
+      "decomposition": null
+    },
+    "modality": "normative",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "If acceptance is the binding constraint, federating/mutual recognition across compatible networks increases usable assurance more than raising one network's technical or procedural assurance level.",
+    "created_at": 1797218187.2084768,
+    "id": "f787be77ba094da1eb6ece9cf0ae9e3cb8d7e756d1f90f39e5319d451b23a503"
+  },
+  {
+    "subject": "relying-parties",
+    "predicate": "make-acceptance-decisions-based-on",
+    "object": "observable-track-record-and-recourse",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumes outside relying parties respond to reputational evidence rather than only to legal compulsion or regulatory safe harbors.",
+    "created_at": 1797218221.3328433,
+    "id": "83daad427edaea43f7ec25cb154215a72176df6c363fa03ff007aa08e4544a61"
+  },
+  {
+    "subject": "compatible-voluntary-networks",
+    "predicate": "have-sufficiently-aligned",
+    "object": "assurance-standards-for-mutual-recognition",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumes enough comparable networks exist that pooling does not dilute assurance to the weakest member.",
+    "created_at": 1797218223.0721219,
+    "id": "c791ca2e2ea9c90eb1dfd61aedc04589cdf7478c704993eead11103a3fe40f1a"
+  },
+  {
+    "subject": "internal-membership",
+    "predicate": "is-large-and-diverse-enough-to",
+    "object": "generate-meaningful-track-record",
+    "confidence": {
+      "level": 0.45,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumes the closed loop has enough transactions and disputes, of stakes comparable to outside use, for its record to be informative to outsiders.",
+    "created_at": 1797218224.7692645,
+    "id": "7b3339c67e38250b20454b1e42accdc97569a3e4b184aa89886809ee6b176399"
+  }
+]

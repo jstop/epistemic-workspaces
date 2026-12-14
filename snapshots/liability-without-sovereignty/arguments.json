@@ -1,0 +1,155 @@
+[
+  {
+    "conclusion": "6d48ff0ac0870a5dc7cf162b56084abbc98081250fb30b8a7d1895517d14a1fd",
+    "premises": [
+      "d2ce92acc102bf56a1adabe9d310f302a931af2694c90953dd38d0ab788f86aa"
+    ],
+    "pattern": "analogy",
+    "label": "Slashing in staking systems shows escrowed collateral forfeits without courts",
+    "confidence": {
+      "level": 0.7,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "undercutting",
+        "description": "The slashing analogy doesn't carry over. Double-signing can be proven from cryptographic evidence alone, but a failed identity vouch is a disputed real-world fact that needs human judgment. So forfeiture is only \"automatic\" after a contestable adjudication, and the escrow is only safe if states don't intervene.",
+        "status": "conceded",
+        "response": "Conceded. Staking slashing is automatic because double-signing proves itself cryptographically. A failed identity vouch is a disputed real-world fact, so forfeiture can only be automatic after a human judgment, and the escrow sits within reach of some state. The weight of the design moves from collateral to adjudication: who decides a vouch failed, and why their decision is trusted."
+      }
+    ],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797215610.67576,
+    "id": "506ce6a5e1d9ef43caeb28523e11b7cadba288ade9f552429c8f5a5e03294efc"
+  },
+  {
+    "conclusion": "35196ddfef72995653d43867e996433206abb4345e223c6aeb05380e6d4cf27a",
+    "premises": [
+      "ef0d396712dd91dc4795ae6dd4ab2c81faadff935bcb3738e94dcaf543c5adc5"
+    ],
+    "pattern": "induction",
+    "label": "Private arbitration in trade communities adjudicates disputes with high compliance",
+    "confidence": {
+      "level": 0.6,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "undermining",
+        "description": "Merchant private ordering worked in small, close-knit, repeat-play communities where members knew each other. A large open digital jurisdiction with pseudonymous registrars lacks that density. Its dispute process may also be captured by the registrars who fund it.",
+        "status": "answered",
+        "response": "The density that private ordering needs is among the parties being judged, not among all members. In this design registrars are not pseudonymous: they are named, bonded, verified in person, and few relative to members, so they do form a small repeat-play community even if the jurisdiction is large. That matches the merchant-court condition. The capture risk is real but structural, not fatal: fund adjudicators from member and relying-party fees rather than registrar dues, publish every ruling, and let relying parties compare jurisdictions by their dispute record, so a captured court shows up as a worse track record."
+      }
+    ],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797215613.1712046,
+    "id": "2e09a691b094f2681e1eb04420495076e3dca29db7b08aebcb277f9186db6ff1"
+  },
+  {
+    "conclusion": "acd73d73ad1ed79e63dbd9d50b9e67a793051334592a6d7fd774bc7d1afbd351",
+    "premises": [
+      "76a9c81b037eaba4893ddd73e3fe01c2d6ee5b2f2041526bfafaab2d16e575c9",
+      "ef0d396712dd91dc4795ae6dd4ab2c81faadff935bcb3738e94dcaf543c5adc5"
+    ],
+    "pattern": "induction",
+    "label": "CA distrust and merchant exclusion show membership loss is a potent sanction",
+    "confidence": {
+      "level": 0.7,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797215616.8157103,
+    "id": "6730a486a64de6d4348224db3d9765916d0ad76c9eab5414ad01941ddb25e0d6"
+  },
+  {
+    "conclusion": "69e4c90da039e5d183987fa82a58ea88f9b6a89b9d181f959c0af298ff92d625",
+    "premises": [
+      "8c3b47b164b88c79adcf5ed1c171afedded95b71954929ae4f98bc971c463524"
+    ],
+    "pattern": "induction",
+    "label": "Most bonded losses fall within bond limits, leaving a small tail for the state",
+    "confidence": {
+      "level": 0.55,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797215619.3222392,
+    "id": "4e7ad720bb4be0619182a4be120290b91e821bf2dcc29448244ee9b910009bf9"
+  },
+  {
+    "conclusion": "aff95a1c8fd5129db31c30574edca1bc73b01e106f72e3c003574200aa59d6a0",
+    "premises": [
+      "6d48ff0ac0870a5dc7cf162b56084abbc98081250fb30b8a7d1895517d14a1fd",
+      "acd73d73ad1ed79e63dbd9d50b9e67a793051334592a6d7fd774bc7d1afbd351"
+    ],
+    "pattern": "modus_ponens",
+    "label": "If sanctions are collateral plus membership loss, credible liability is bounded by those, not sovereign power",
+    "confidence": {
+      "level": 0.65,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797215624.8223207,
+    "id": "407234ec7c1ea3d91fc229fb9662f49e05a82aecdf33a59ec17f8a89f09ae754"
+  },
+  {
+    "conclusion": "b80f8f80f606b6d5719fc5e64314c49580480d8bb6a5079f1e73d6aa7f475e37",
+    "premises": [
+      "6d48ff0ac0870a5dc7cf162b56084abbc98081250fb30b8a7d1895517d14a1fd",
+      "35196ddfef72995653d43867e996433206abb4345e223c6aeb05380e6d4cf27a",
+      "acd73d73ad1ed79e63dbd9d50b9e67a793051334592a6d7fd774bc7d1afbd351",
+      "69e4c90da039e5d183987fa82a58ea88f9b6a89b9d181f959c0af298ff92d625",
+      "aff95a1c8fd5129db31c30574edca1bc73b01e106f72e3c003574200aa59d6a0"
+    ],
+    "pattern": "causal",
+    "label": "Automatic forfeiture + credible adjudication + reputational exclusion + narrow backstop yield sovereignty-light enforcement",
+    "confidence": {
+      "level": 0.6,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "rebutting",
+        "description": "Identity fraud is adversarial and its losses are heavy-tailed. The most serious failures (synthetic identities used for large frauds) are exactly the criminal or over-collateral cases sent to the state. If the state handles the cases that matter most, assurance strength still depends on sovereign power at the margin. On top of that, a registrar that fails can exit and rebrand, which weakens the reputational sanction.",
+        "status": "conceded",
+        "response": "Conceded on the heavy tail, which matches the prediction made before the test: the biggest identity frauds land in the criminal or over-collateral zone, so at the margin, assurance strength still depends on the state. The rebranding half is answerable by the design itself: registrars are high-assurance members verified in person by the jurisdiction, so a failed registrar can't cheaply reappear under a new name. The thesis narrows: voluntary jurisdictions can enforce liability on their own for routine and mid-sized failures; catastrophic fraud stays a state matter."
+      }
+    ],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797215629.9727278,
+    "id": "327bfdc0ef5fead8c79b291f9ffbfa4a8f2dc8104bd275108420ba169929dcb4"
+  }
+]

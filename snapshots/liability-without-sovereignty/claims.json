@@ -1,0 +1,276 @@
+[
+  {
+    "subject": "voluntary-digital-jurisdiction",
+    "predicate": "can-enforce-without-sovereignty",
+    "object": "identity-assurance-liability",
+    "confidence": {
+      "level": 0.6,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [
+      "f3481c48d0dfdf07a929eebc020a162ea86c7a217b578e22e4ee4f218650977e",
+      "6fa8adffe8b98f21d58330c083bf57183135cf72150a220b61eb208350bcc034",
+      "3069c4de4f101448dc02067d00a7407dc56f4ffc916bb7aeb623cd130e9335b3"
+    ],
+    "is_root": true,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "A voluntary digital jurisdiction can make its identity-assurance liability enforceable without relying on state sovereignty for routine cases: registrars post collateral that is forfeited automatically when a private dispute process finds a failed vouch, failures are recorded publicly and cost registrars their standing and membership, and the state serves only as a last-resort backstop for criminal fraud and losses exceeding posted collateral \u2014 so the jurisdiction's assurance strength scales with collateral and reputation, not with sovereign power.",
+    "created_at": 1797215588.4763138,
+    "id": "b80f8f80f606b6d5719fc5e64314c49580480d8bb6a5079f1e73d6aa7f475e37"
+  },
+  {
+    "subject": "pre-posted-collateral",
+    "predicate": "enables",
+    "object": "self-executing-compensation",
+    "confidence": {
+      "level": 0.75,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Because collateral is held in escrow (or smart contract) before any failure, forfeiture on an adverse finding needs no court order or asset seizure \u2014 the jurisdiction already controls the funds.",
+    "created_at": 1797215591.4137135,
+    "id": "6d48ff0ac0870a5dc7cf162b56084abbc98081250fb30b8a7d1895517d14a1fd"
+  },
+  {
+    "subject": "private-dispute-process",
+    "predicate": "can-reliably-adjudicate",
+    "object": "failed-vouch-claims",
+    "confidence": {
+      "level": 0.6,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "A private arbitration/dispute process can determine with acceptable accuracy and legitimacy whether a registrar's identity vouch failed, without being captured by registrars.",
+    "created_at": 1797215593.3666463,
+    "id": "35196ddfef72995653d43867e996433206abb4345e223c6aeb05380e6d4cf27a"
+  },
+  {
+    "subject": "public-failure-records",
+    "predicate": "impose-meaningful-cost-on",
+    "object": "registrars",
+    "confidence": {
+      "level": 0.65,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Publicly recorded failures, loss of standing, and expulsion from membership impose a reputational and business cost that deters negligent vouching beyond the collateral loss itself.",
+    "created_at": 1797215595.1198225,
+    "id": "acd73d73ad1ed79e63dbd9d50b9e67a793051334592a6d7fd774bc7d1afbd351"
+  },
+  {
+    "subject": "state-backstop",
+    "predicate": "is-needed-only-for",
+    "object": "criminal-fraud-and-excess-losses",
+    "confidence": {
+      "level": 0.6,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "The residual cases requiring state power (criminal fraud, losses exceeding collateral) are a small tail, so routine enforcement remains sovereignty-free.",
+    "created_at": 1797215597.017927,
+    "id": "69e4c90da039e5d183987fa82a58ea88f9b6a89b9d181f959c0af298ff92d625"
+  },
+  {
+    "subject": "assurance-strength",
+    "predicate": "scales-with",
+    "object": "collateral-and-reputation",
+    "confidence": {
+      "level": 0.55,
+      "decomposition": null
+    },
+    "modality": "analytic",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "If routine enforcement is collateral-and-reputation based, the credible liability per vouch is bounded by posted collateral plus the present value of lost membership, rather than by sovereign coercive power.",
+    "created_at": 1797215598.7698197,
+    "id": "aff95a1c8fd5129db31c30574edca1bc73b01e106f72e3c003574200aa59d6a0"
+  },
+  {
+    "subject": "registrars",
+    "predicate": "value-continued",
+    "object": "jurisdiction-membership",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumption: membership is valuable enough (repeat game, no easy exit to a rival jurisdiction or rebrand) that expulsion is a real deterrent.",
+    "created_at": 1797215631.8766072,
+    "id": "f3481c48d0dfdf07a929eebc020a162ea86c7a217b578e22e4ee4f218650977e"
+  },
+  {
+    "subject": "vouch-failures",
+    "predicate": "are-determinable-by",
+    "object": "non-coercive-evidence-gathering",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumption: whether a vouch failed can be established without subpoena or compelled discovery, which only states provide.",
+    "created_at": 1797215633.627481,
+    "id": "6fa8adffe8b98f21d58330c083bf57183135cf72150a220b61eb208350bcc034"
+  },
+  {
+    "subject": "states",
+    "predicate": "tolerate-and-recognize",
+    "object": "private-collateral-forfeiture",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumption: host states will not void forfeitures, restrain escrow, or let registrars relitigate in state courts \u2014 i.e., the regime relies on background state permission (e.g., enforcement of contracts and arbitration awards).",
+    "created_at": 1797215635.6311526,
+    "id": "3069c4de4f101448dc02067d00a7407dc56f4ffc916bb7aeb623cd130e9335b3"
+  }
+]

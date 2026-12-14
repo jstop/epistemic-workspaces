@@ -1,0 +1,276 @@
+[
+  {
+    "subject": "personhood-gated-funder-deliberation",
+    "predicate": "is-best-first-use-of",
+    "object": "osmio-style-personhood-credential",
+    "confidence": {
+      "level": 0.6,
+      "decomposition": null
+    },
+    "modality": "normative",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [
+      "c473f9bbfe491787ad62af0c549cd29d0480324291895d1c384efd4552628e52",
+      "ed3ac128a4b149184381d596521613b2883d9fa4f6f3e97823fc6a6b17983423",
+      "be77ee5b675f4ba1d585261de246a7669c2c78b5b5a9e24a193c9bcbe9271b4a"
+    ],
+    "is_root": true,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "The right first use for an Osmio-style personhood credential is a personhood-gated deliberation that allocates real money from a funder's own giving: each verified, unique person gets one voice in deciding where the funds go, and every claim, vote and crux is attributed to an accountable person. This tests the thesis better than any alternative because (a) the funder is the sole relying party, so acceptance needs no outside adoption; (b) it uses only personhood and uniqueness, not legal identity, so it avoids regulated KYC; (c) real allocation creates a real incentive to fake identities, so uniqueness is actually tested rather than demonstrated; and (d) disputes over participants and attributions produce the audited track record needed to earn outside acceptance later.",
+    "created_at": 1797219528.7273588,
+    "id": "e0b3933a5c470a014e4559194a66a5c289ad1a9e15981e46d3053a03896a1e59"
+  },
+  {
+    "subject": "funder-as-sole-relying-party",
+    "predicate": "removes-need-for",
+    "object": "outside-adoption",
+    "confidence": {
+      "level": 0.85,
+      "decomposition": null
+    },
+    "modality": "analytic",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "(a) Because the funder both issues the gate and accepts the credential for its own money, no third party must agree to trust the credential for the pilot to run \u2014 solving the cold-start/chicken-and-egg problem.",
+    "created_at": 1797219531.5500107,
+    "id": "ff1f71ed34b4bf6a4dacec721319ad53327f547a647f13391950e3aeb098c0ca"
+  },
+  {
+    "subject": "personhood-only-credential",
+    "predicate": "avoids",
+    "object": "regulated-kyc-obligations",
+    "confidence": {
+      "level": 0.65,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "(b) Using only personhood and uniqueness (no legal name, ID document, or financial account linkage) keeps the system outside KYC/AML regimes that apply to financial institutions, since participants direct grants but receive no funds.",
+    "created_at": 1797219533.8012505,
+    "id": "fc545566c43907f73f0c348e5e46e38d75d13667fba37ab72bd8017f0a351f3c"
+  },
+  {
+    "subject": "real-money-allocation",
+    "predicate": "creates-adversarial-test-of",
+    "object": "uniqueness-guarantee",
+    "confidence": {
+      "level": 0.7,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "(c) Real stakes give attackers a motive to create duplicate identities (Sybils), so the uniqueness property is tested under genuine adversarial pressure rather than shown in a low-stakes demo.",
+    "created_at": 1797219535.8466754,
+    "id": "c3abf1a3644ad4588deafe524879aaa4e724ba6438b3d2971a6e67741c14d873"
+  },
+  {
+    "subject": "attributed-deliberation-disputes",
+    "predicate": "produce",
+    "object": "audited-track-record-for-outside-acceptance",
+    "confidence": {
+      "level": 0.55,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "(d) Resolved challenges over who participated and who said/voted what generate an auditable record of the credential's reliability that later relying parties can inspect before adopting it.",
+    "created_at": 1797219537.797407,
+    "id": "7bdf700afdc155c97836b526aca4a972c36f0a09904ef45bd9d98dab0a48539e"
+  },
+  {
+    "subject": "alternative-first-uses",
+    "predicate": "fail-to-combine",
+    "object": "self-reliance-low-regulation-and-real-stakes",
+    "confidence": {
+      "level": 0.55,
+      "decomposition": null
+    },
+    "modality": "analytic",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Comparative claim: alternatives (bot-filtering for social platforms, airdrops/UBI distribution, civic petitions, KYC replacement) each lack at least one of properties (a)-(d): they require outside adoption, trigger regulation, lack stakes, or don't generate attributable dispute records.",
+    "created_at": 1797219540.1666136,
+    "id": "fb070021189d378da57b10f499411c696d7ebbfaf0723e122be1401bcd176554"
+  },
+  {
+    "subject": "funder-stakes",
+    "predicate": "are-large-enough-to-attract",
+    "object": "serious-sybil-attackers",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumption: the amount at stake is big enough that capable adversaries try to fake identities. If the pot is small, the uniqueness test is weak.",
+    "created_at": 1797219570.383984,
+    "id": "c473f9bbfe491787ad62af0c549cd29d0480324291895d1c384efd4552628e52"
+  },
+  {
+    "subject": "sybil-attempts",
+    "predicate": "are-detectable-and-surface-as",
+    "object": "disputes",
+    "confidence": {
+      "level": 0.45,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumption: successful identity fraud actually shows up as disputes or audit findings. Undetected Sybils would make the track record look better than reality, so the test would mislead.",
+    "created_at": 1797219572.4332998,
+    "id": "ed3ac128a4b149184381d596521613b2883d9fa4f6f3e97823fc6a6b17983423"
+  },
+  {
+    "subject": "outside-relying-parties",
+    "predicate": "will-treat-as-transferable",
+    "object": "funder-pilot-track-record",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumption: evidence from a philanthropic deliberation will be seen as relevant by relying parties in other domains, which may have different threat models.",
+    "created_at": 1797219574.1838222,
+    "id": "be77ee5b675f4ba1d585261de246a7669c2c78b5b5a9e24a193c9bcbe9271b4a"
+  }
+]

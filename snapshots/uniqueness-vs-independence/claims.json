@@ -1,0 +1,306 @@
+[
+  {
+    "subject": "personhood-gated-deliberation",
+    "predicate": "should-combine",
+    "object": "open-argument-attribution-with-secret-receipt-free-votes",
+    "confidence": {
+      "level": 0.72,
+      "decomposition": null
+    },
+    "modality": "normative",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [
+      "967e270224176b03c2fbf1501727a72e32f0e574530134d59b12b1c0ddb048ee",
+      "d8aed9bd5342195a30c3b28bebd127f96fa028516f0425e775116cc1dd704801",
+      "883218296e9283bf42c99f0260ab5277a08718277b39820d2f6d00474e9c4050"
+    ],
+    "is_root": true,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Personhood credentials secure uniqueness (one person, one voice) but not independence (that the voice is not bought or coerced), so they are necessary but not sufficient for fair collective decisions. Because attribution and secrecy pull in opposite directions, a personhood-gated deliberation should attribute arguments and cruxes openly to verified persons while keeping allocation votes secret and receipt-free, so that no participant can prove to a buyer or coercer how they voted.",
+    "created_at": 1797219941.7271998,
+    "id": "e8f552c49f4d55acb06cfc223e8dfde05cf25320dffc8e7f4a4ffb71037a635b"
+  },
+  {
+    "subject": "personhood-credentials",
+    "predicate": "secure",
+    "object": "uniqueness-one-person-one-voice",
+    "confidence": {
+      "level": 0.75,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Well-designed personhood credentials (with nullifiers or deduplication) prevent Sybil attacks, so each verified human gets at most one voice per context.",
+    "created_at": 1797219944.5126016,
+    "id": "7dbe9fea6a79839a0262f60adf597e55405e535c91e9be16ccc00146d726f7cb"
+  },
+  {
+    "subject": "personhood-credentials",
+    "predicate": "do-not-secure",
+    "object": "independence-from-vote-buying-and-coercion",
+    "confidence": {
+      "level": 0.88,
+      "decomposition": null
+    },
+    "modality": "analytic",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "A credential proves that a unique human is acting, not that the human is acting on their own judgment; a bought or coerced unique human still passes the credential check.",
+    "created_at": 1797219946.3132448,
+    "id": "f6fd25dde130425b3afa5d5c25f302c29711c71585eead1ef9c6242172213c16"
+  },
+  {
+    "subject": "personhood-credentials",
+    "predicate": "are-necessary-but-not-sufficient-for",
+    "object": "fair-collective-decisions",
+    "confidence": {
+      "level": 0.7,
+      "decomposition": null
+    },
+    "modality": "analytic",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Fairness requires both uniqueness and independence; credentials supply the first only. Necessity is the weaker half: other Sybil-resistance mechanisms might substitute.",
+    "created_at": 1797219948.116794,
+    "id": "dda914957aabe3585851e6bf199a2f796a17abb7d60bfcc9a32e2c87f3a4d0be"
+  },
+  {
+    "subject": "attribution-and-ballot-secrecy",
+    "predicate": "pull-in-opposite-directions",
+    "object": "within-a-single-decision-channel",
+    "confidence": {
+      "level": 0.78,
+      "decomposition": null
+    },
+    "modality": "analytic",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Attribution creates accountability and lets others weigh arguments by source; secrecy removes the verifiable link a buyer or coercer needs. Any channel that is attributable is also verifiable by a buyer.",
+    "created_at": 1797219950.3620675,
+    "id": "4bdecb005b8eddf0f9fb708b1ecbde1ffd69018caa31fe24bc9f4fc7b2f6e317"
+  },
+  {
+    "subject": "receipt-free-secret-voting",
+    "predicate": "neutralizes",
+    "object": "enforceable-vote-buying-and-coercion",
+    "confidence": {
+      "level": 0.7,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "If a voter cannot prove how they voted, a buyer cannot verify delivery, so vote-buying contracts become unenforceable and coercion loses its verification step.",
+    "created_at": 1797219952.1612606,
+    "id": "956a7e5cc59d33c2387a518e8944e7a65c805752a6273cd651e69062248901f5"
+  },
+  {
+    "subject": "open-attribution-of-arguments-and-cruxes",
+    "predicate": "improves",
+    "object": "deliberation-quality-and-accountability",
+    "confidence": {
+      "level": 0.65,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Attributing arguments to verified unique persons prevents bot-amplified astroturfing, allows reputation and crux-tracking, and does little harm to independence because arguments, unlike votes, are not the thing a buyer pays for.",
+    "created_at": 1797219954.0685165,
+    "id": "a045f9fd59bc9a9c5b175d2ef0e48f1d785ccd51385b46bd17c04d24e4ca0f3a"
+  },
+  {
+    "subject": "argument-channel",
+    "predicate": "can-be-decoupled-from",
+    "object": "vote-channel-without-leaking-votes",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumes a participant's public arguments and cruxes do not reliably reveal their secret vote. Otherwise a buyer could pay for a public stance as a stand-in for the vote.",
+    "created_at": 1797219989.4405544,
+    "id": "967e270224176b03c2fbf1501727a72e32f0e574530134d59b12b1c0ddb048ee"
+  },
+  {
+    "subject": "receipt-freeness",
+    "predicate": "is-practically-achievable-in",
+    "object": "remote-online-personhood-gated-voting",
+    "confidence": {
+      "level": 0.45,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumes voters cannot simply hand over their credentials or vote while being watched or screen-recorded. In unsupervised remote settings this is hard to guarantee.",
+    "created_at": 1797219991.3972917,
+    "id": "d8aed9bd5342195a30c3b28bebd127f96fa028516f0425e775116cc1dd704801"
+  },
+  {
+    "subject": "openly-attributed-speech",
+    "predicate": "is-not-substantially-chilled-by",
+    "object": "social-or-coercive-pressure",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumes the pressures that secrecy guards against in voting do not equally distort attributed arguments, for example through self-censorship by minorities or employees.",
+    "created_at": 1797219993.4509435,
+    "id": "883218296e9283bf42c99f0260ab5277a08718277b39820d2f6d00474e9c4050"
+  }
+]

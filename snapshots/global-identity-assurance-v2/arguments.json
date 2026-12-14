@@ -1,1 +1,236 @@
-[]
+[
+  {
+    "conclusion": "081771865b0109fb9e94585a1d644defd7c42e7cf8a19d80846cbe9464ba655a",
+    "premises": [
+      "cf65f9dac80ae275413d2afdf334730ec10fec1207bb0cfa0c37afdce5b7e7f0"
+    ],
+    "pattern": "induction",
+    "label": "Existing federated frameworks show shared standards enable multi-issuer verification",
+    "confidence": {
+      "level": 0.75,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797210926.1220777,
+    "id": "6ec769d2b2c77a17f526674e515332a31cbdc2f654739d4b48cbba1ba317dded"
+  },
+  {
+    "conclusion": "8e23590f5c5edfcca6fa3f838aa1cfa90955c0bfac20bdee88d8578d98d866bd",
+    "premises": [
+      "cae730e7be19c941ae420e93c0a605d5616036fa499522ed0bd0e31daf176dc0"
+    ],
+    "pattern": "analogy",
+    "label": "Centralized national ID harms generalize to a global registry",
+    "confidence": {
+      "level": 0.7,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797210928.6178062,
+    "id": "9808ad3d85b03c0e20ed5fcb20319d0fd01588c4d66c3973d2fba3bcfdd72a84"
+  },
+  {
+    "conclusion": "f6bd66fcd2c18cf0a98d893efb049d32797544b2f511aa0b06465f53d83a6b31",
+    "premises": [
+      "db6e49f6a99a0b6efd60a298614d920a527aff8b9777a83ba66af667685b61cd"
+    ],
+    "pattern": "abduction",
+    "label": "Nullifier designs show privacy-preserving context dedup is feasible",
+    "confidence": {
+      "level": 0.6,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797210931.5554423,
+    "id": "5aca8b4040d48427a33eac3ba723c1e65c52d9054aa6c5bf44aba0a61aa73b2d"
+  },
+  {
+    "conclusion": "2157520b38923c9ad8a3601158a193b966c4b96168f7b02187ad56c0b7670eeb",
+    "premises": [
+      "8651986b26d9d539afae04f16a44434756522eb08bb1d7e09e607c906259ed44"
+    ],
+    "pattern": "analogy",
+    "label": "Web PKI shows curation concentrates unless actively kept plural and auditable",
+    "confidence": {
+      "level": 0.55,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "rebutting",
+        "description": "The Web PKI analogy cuts both ways: despite many CAs and transparency logs, trust curation consolidated into a few root programs due to network effects and defaults. \"Must keep curators plural\" states a goal with no enforcement mechanism; market dynamics likely produce a de facto dominant curator anyway.",
+        "status": "answered",
+        "response": "The claim that there is no enforcement mechanism is false. eIDAS enforces curator plurality by law: each member state must run its own signed trusted list, and the Commission only aggregates them and disclaims their content. Even in the market-driven Web PKI, concentration stopped at about four independent root programs. Their decisions visibly diverge (Microsoft trusts government super-CAs the others reject), and Mozilla's process is public. That is an oligopoly, but a contestable one, not a single authority. Residual cost conceded: legal mandates need a sovereign to impose them. A non-state system has to build plurality into its protocol, for example by requiring that relying-party software accept several curators. Otherwise the market tends toward a few."
+      }
+    ],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797210934.1026342,
+    "id": "84ff7d932455771f799c10c0ae6004b407654f7ac4ee456caed7c33e79dbc239"
+  },
+  {
+    "conclusion": "8a6d165d7a9a88f484ee99897de809eadc634ee866af58ed246993fb0a467643",
+    "premises": [
+      "f6bd66fcd2c18cf0a98d893efb049d32797544b2f511aa0b06465f53d83a6b31"
+    ],
+    "pattern": "modus_ponens",
+    "label": "If within-context cross-issuer dedup is feasible, per-context uniqueness meets sybil needs",
+    "confidence": {
+      "level": 0.6,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "undercutting",
+        "description": "Nullifiers only deduplicate within a single issuer's credential space. Cross-issuer deduplication requires a shared matching basis (e.g., biometrics or a common identifier), which recreates a context-level uniqueness registry and the linkability risks the thesis seeks to avoid; across many contexts this may converge on a global registry in practice.",
+        "status": "answered",
+        "response": "Partly right, but the harm it names doesn't follow. Cross-issuer dedup does need a shared matching basis: issuers must certify a common canonical attribute, and a dedup table must exist. That registry need not be readable or linkable, though. CanDID keeps the dedup attribute secret-shared across a committee. The 2026 Proof-of-Uniqueness design runs a threshold vOPRF over the issuer-certified identifier, so the registry holds only nullifiers no single operator can reverse. Deriving nullifiers per scope means even a registry spanning many contexts can't link one person's activity across them. Residual cost conceded: the committee or threshold operators are a concentration point, and the scheme needs issuers to agree on a canonical identifier."
+      }
+    ],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797210936.9507618,
+    "id": "6d1e248883edfa7311ebd8f4dbffc4e259680c4af0deffc9ca66b1cdc89e6df0"
+  },
+  {
+    "conclusion": "222e191055670d89c314e1f42c468170776e1e6fc5a706eb7f586623e442dd6f",
+    "premises": [
+      "081771865b0109fb9e94585a1d644defd7c42e7cf8a19d80846cbe9464ba655a",
+      "8e23590f5c5edfcca6fa3f838aa1cfa90955c0bfac20bdee88d8578d98d866bd",
+      "8a6d165d7a9a88f484ee99897de809eadc634ee866af58ed246993fb0a467643",
+      "2157520b38923c9ad8a3601158a193b966c4b96168f7b02187ad56c0b7670eeb"
+    ],
+    "pattern": "abduction",
+    "label": "Legible-not-issued design gets interoperability while avoiding central authority risks",
+    "confidence": {
+      "level": 0.65,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797210942.8411279,
+    "id": "934c4678bde2b90e88a4a371ade63b49ca08746b214c3ba32c6d7085fb82937b"
+  },
+  {
+    "conclusion": "2157520b38923c9ad8a3601158a193b966c4b96168f7b02187ad56c0b7670eeb",
+    "premises": [
+      "8c59faa9127fe54a770d9a799dd079646e0bc931a89fbf374cceb0b4d6d4882b"
+    ],
+    "pattern": "induction",
+    "label": "Evidence: eIDAS mandates plural, state-run trusted lists; the EU only aggregates",
+    "confidence": {
+      "level": 0.85,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797211355.5599015,
+    "id": "11fbbcaa1f2cf9ca060ab5c90955251b9ac3336d8442c6769fa9ce002ef78e1c"
+  },
+  {
+    "conclusion": "f6bd66fcd2c18cf0a98d893efb049d32797544b2f511aa0b06465f53d83a6b31",
+    "premises": [
+      "d248725c4e228742b57ce8dc0bde1b0755c492387516a91a4943128937436df8"
+    ],
+    "pattern": "induction",
+    "label": "Evidence: CanDID: cross-provider dedup via secret-shared registry",
+    "confidence": {
+      "level": 0.75,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797211355.7371855,
+    "id": "d45c3f73fda987362cb14a42fe290b053f96e1c9199606b52233c79c7d685318"
+  },
+  {
+    "conclusion": "76036e500bed776df035e9c45814a001aeaf586f75b3b5f2a676bafa6d4a381d",
+    "premises": [
+      "caf6f9e41eb52a0e727b9834980b82d260d2affbdfdda4d0a4a8ff70fc5488fb"
+    ],
+    "pattern": "induction",
+    "label": "Evidence: Certificate Transparency already enforces operator diversity in client code",
+    "confidence": {
+      "level": 0.85,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "undercutting",
+        "description": "Regress: whoever decides which curators count among the n becomes the real authority. In CT, Chrome itself decides which log operators are \"recognized,\" so operator diversity is enforced, but membership in the set is centrally controlled by the software vendor. The k-of-n rule moves the concentration up one level; it doesn't remove it.",
+        "status": "answered",
+        "response": "Correct about CT, where the browser vendor both enforces the rule and keeps the operator list. The regress can be broken by separating those roles. (1) Self-governed membership: curators are admitted or removed only by a k-of-n vote of existing curators, recorded in the same append-only log, so no single party controls the set. (2) Forkability: the curator set is just a signed, published list, and issuers don't depend on it, so any verifier vendor or community can ship a different set without credentials becoming invalid. That makes exit cheap and capture contestable. Residual cost conceded: the initial curator set has to be chosen by someone, and whoever ships the default verifier software keeps soft power through defaults. This mechanism is an untested design, unlike CT, which is deployed."
+      }
+    ],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797211675.369695,
+    "id": "317037b19be78ed9475af7c525d86e18ba5ab70c48fd4bb222f16adb8bb27f14"
+  },
+  {
+    "conclusion": "2157520b38923c9ad8a3601158a193b966c4b96168f7b02187ad56c0b7670eeb",
+    "premises": [
+      "76036e500bed776df035e9c45814a001aeaf586f75b3b5f2a676bafa6d4a381d"
+    ],
+    "pattern": "modus_ponens",
+    "label": "supports: Curator plurality can be enforced by protocol rather than la",
+    "confidence": {
+      "level": 0.65,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797211675.5280015,
+    "id": "efca233d2ccb21583921c04f0f5a2fd46cd035a837210c461fac9495e5a50a28"
+  }
+]

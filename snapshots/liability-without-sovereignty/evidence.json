@@ -1,0 +1,70 @@
+[
+  {
+    "title": "Proof-of-stake slashing operates without courts",
+    "description": "Blockchain validator networks automatically slash staked collateral for provable misbehavior (e.g., double-signing) with no state involvement, showing self-executing collateral forfeiture is technically workable \u2014 though only for objectively verifiable faults.",
+    "evidence_type": "observation",
+    "source": "General observation of proof-of-stake network design and operation (unverified description)",
+    "reliability": 0.8,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797215601.7481537,
+    "id": "d2ce92acc102bf56a1adabe9d310f302a931af2694c90953dd38d0ab788f86aa"
+  },
+  {
+    "title": "Private arbitration and merchant law compliance",
+    "description": "Historical and contemporary private ordering (medieval merchant courts, diamond-trade bourses, commodity exchange arbitration) achieve high compliance through bonds and exclusion threats, with state courts rarely invoked.",
+    "evidence_type": "document",
+    "source": "Law-and-economics literature on private ordering in close-knit trade communities (described, not a specific citation)",
+    "reliability": 0.7,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797215603.8467097,
+    "id": "ef0d396712dd91dc4795ae6dd4ab2c81faadff935bcb3738e94dcaf543c5adc5"
+  },
+  {
+    "title": "Certificate authority distrust events",
+    "description": "Web PKI root programs have removed misbehaving certificate authorities after publicly documented mis-issuance, effectively ending their business \u2014 reputational/membership exclusion enforced by a private consortium without state action.",
+    "evidence_type": "observation",
+    "source": "Publicly reported browser root-program removals of certificate authorities (general description)",
+    "reliability": 0.8,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797215605.6997983,
+    "id": "76a9c81b037eaba4893ddd73e3fe01c2d6ee5b2f2041526bfafaab2d16e575c9"
+  },
+  {
+    "title": "Surety bonds and loss distributions",
+    "description": "Surety and fidelity bonding markets show that most claims fall within bonded amounts, with tail losses exceeding bonds being a minority but non-trivial fraction \u2014 and identity fraud losses can be heavy-tailed.",
+    "evidence_type": "statistical",
+    "source": "General characteristics of surety/insurance loss distributions (plausible, unverified)",
+    "reliability": 0.55,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797215607.7563307,
+    "id": "8c3b47b164b88c79adcf5ed1c171afedded95b71954929ae4f98bc971c463524"
+  }
+]

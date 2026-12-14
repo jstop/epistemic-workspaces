@@ -18,7 +18,11 @@
       "author": "local",
       "signed": false
     },
-    "assumes": [],
+    "assumes": [
+      "117fe8425fb73a739b1884d08e7bfe145809518d147dfca0ada3660cb715f60b",
+      "fb9532094ba0e904b8127b93be88022943a50dee471a4aafea313d1b60df68c4",
+      "e4bb8130e740a381354e2306b716f7bfb299486d51467ae6de350ea1dfa4f821"
+    ],
     "is_root": true,
     "previous_version": null,
     "version_meta": null,
@@ -28,5 +32,275 @@
     "notes": "Identity assurance for DID-based systems should be globally legible but not globally issued: shared global standards for expressing and verifying assurance claims, no global issuing authority or global uniqueness registry. Uniqueness is enforced only per context, accepting that contexts relying on multiple issuers need cross-issuer deduplication within that context. Relying parties delegate issuer trust to curated trust lists, and the system must keep those curators plural, replaceable and auditable so issuance and curation cannot consolidate into a de facto global authority.",
     "created_at": 1797210903.1717496,
     "id": "222e191055670d89c314e1f42c468170776e1e6fc5a706eb7f586623e442dd6f"
+  },
+  {
+    "subject": "shared-assurance-standards",
+    "predicate": "enable",
+    "object": "cross-issuer-interoperable-verification",
+    "confidence": {
+      "level": 0.8,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Common vocabularies for assurance levels, credential formats and verification procedures let any relying party interpret and verify claims from any conformant issuer without bilateral agreements.",
+    "created_at": 1797210906.224926,
+    "id": "081771865b0109fb9e94585a1d644defd7c42e7cf8a19d80846cbe9464ba655a"
+  },
+  {
+    "subject": "global-issuer-or-uniqueness-registry",
+    "predicate": "creates",
+    "object": "unacceptable-concentration-and-surveillance-risk",
+    "confidence": {
+      "level": 0.75,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "A single global issuer or uniqueness registry is a single point of failure, coercion, exclusion and cross-context correlation, undermining the self-sovereign goals of DIDs.",
+    "created_at": 1797210908.1256545,
+    "id": "8e23590f5c5edfcca6fa3f838aa1cfa90955c0bfac20bdee88d8578d98d866bd"
+  },
+  {
+    "subject": "per-context-uniqueness",
+    "predicate": "suffices-for",
+    "object": "most-sybil-resistance-needs",
+    "confidence": {
+      "level": 0.65,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Most uniqueness requirements (one vote per election, one benefit claim per program) are context-scoped; enforcing uniqueness per context, with within-context cross-issuer deduplication, meets those needs while limiting cross-context linkability.",
+    "created_at": 1797210910.0804682,
+    "id": "8a6d165d7a9a88f484ee99897de809eadc634ee866af58ed246993fb0a467643"
+  },
+  {
+    "subject": "cross-issuer-deduplication-within-context",
+    "predicate": "is",
+    "object": "technically-feasible-with-privacy-preservation",
+    "confidence": {
+      "level": 0.6,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Techniques like context-scoped pseudonyms / nullifiers, or privacy-preserving matching across issuers, can detect the same person enrolled via multiple issuers within one context without global identifiers.",
+    "created_at": 1797210912.274684,
+    "id": "f6bd66fcd2c18cf0a98d893efb049d32797544b2f511aa0b06465f53d83a6b31"
+  },
+  {
+    "subject": "plural-replaceable-auditable-trust-list-curators",
+    "predicate": "prevent",
+    "object": "de-facto-global-authority",
+    "confidence": {
+      "level": 0.55,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "If relying parties can choose among and switch between multiple trust list curators, and curator decisions are transparent and auditable, curation power stays contestable rather than consolidating.",
+    "created_at": 1797210914.126821,
+    "id": "2157520b38923c9ad8a3601158a193b966c4b96168f7b02187ad56c0b7670eeb"
+  },
+  {
+    "subject": "relying-parties",
+    "predicate": "will-actually-exercise",
+    "object": "choice-among-trust-list-curators",
+    "confidence": {
+      "level": 0.45,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumes relying parties have the incentive and competence to evaluate and switch curators rather than defaulting to the largest one.",
+    "created_at": 1797210944.4969652,
+    "id": "117fe8425fb73a739b1884d08e7bfe145809518d147dfca0ada3660cb715f60b"
+  },
+  {
+    "subject": "global-standards-bodies",
+    "predicate": "remain-neutral-and-not",
+    "object": "become-de-facto-gatekeepers",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumes the standards layer itself (who defines assurance levels and conformance) does not become a chokepoint equivalent to a global authority.",
+    "created_at": 1797210946.4982712,
+    "id": "fb9532094ba0e904b8127b93be88022943a50dee471a4aafea313d1b60df68c4"
+  },
+  {
+    "subject": "applications-needing-global-uniqueness",
+    "predicate": "are",
+    "object": "rare-or-addressable-by-context-federation",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumes few important use cases (e.g., global UBI, global governance votes) truly require global one-person-one-account guarantees.",
+    "created_at": 1797210948.1501377,
+    "id": "e4bb8130e740a381354e2306b716f7bfb299486d51467ae6de350ea1dfa4f821"
+  },
+  {
+    "subject": "Curator plurality can be enforced by protocol rather than law: verifier software accepts an issuer only when at least k of n independent curators (distinct operators) list it, so no single curator can unilaterally admit an issuer, and with n > k none can unilaterally exclude one; every curator decision is published to an append-only log.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.65,
+      "decomposition": null
+    },
+    "modality": "normative",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Curator plurality can be enforced by protocol rather than law: verifier software accepts an issuer only when at least k of n independent curators (distinct operators) list it, so no single curator can unilaterally admit an issuer, and with n > k none can unilaterally exclude one; every curator decision is published to an append-only log.",
+    "created_at": 1797211670.6562817,
+    "id": "76036e500bed776df035e9c45814a001aeaf586f75b3b5f2a676bafa6d4a381d"
   }
 ]

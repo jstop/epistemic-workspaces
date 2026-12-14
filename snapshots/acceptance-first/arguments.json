@@ -1,0 +1,155 @@
+[
+  {
+    "conclusion": "8e55d783e969c296321c7291b30af45e46b42681eb373cd3ad837f3db2147548",
+    "premises": [
+      "fefdc15553de479ee64a9ecf0b2c01d34e3db0ef172b226df441697afc53202c"
+    ],
+    "pattern": "induction",
+    "label": "Regulatory mandates show states obtain acceptance by law",
+    "confidence": {
+      "level": 0.82,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797218200.1148403,
+    "id": "b2ee7eddf2b71a0eebd333f225358a38a1c113dca3d5e72eeee3c597060dbeec"
+  },
+  {
+    "conclusion": "adbf945b013ec6d710b20ad1f0c34c04150832292cec49b8071a1583ed307702",
+    "premises": [
+      "a47e2a2c8f9d97fd445f4173232e6415149e5d7bbaae86b58f9efd7abb0bf401"
+    ],
+    "pattern": "abduction",
+    "label": "Strong-but-unaccepted schemes failing suggests acceptance bounds assurance",
+    "confidence": {
+      "level": 0.6,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797218202.567527,
+    "id": "529f4b15a4c37434b6760501de7f8a16b85f98796b994e568f1fb0a786383df5"
+  },
+  {
+    "conclusion": "d5423cad9ec2895806601313a4b8dc20b7560f0eb6c66bc9ec50a2c0da1c935d",
+    "premises": [
+      "6da235e24486eca89893197a0b105ed5f126d4c8baef044e759c72537e546975"
+    ],
+    "pattern": "analogy",
+    "label": "Marketplace/web-of-trust analogy for internal bootstrapping",
+    "confidence": {
+      "level": 0.58,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797218205.3672824,
+    "id": "aa6f1d8a80b2400fb533e2c6e19930b746b8b693369ff53d20c1a0e3fc214399"
+  },
+  {
+    "conclusion": "f61b3c3763129705be7d055268a7ddf0c688385050eb0335b2d69dfac90f1996",
+    "premises": [
+      "d5423cad9ec2895806601313a4b8dc20b7560f0eb6c66bc9ec50a2c0da1c935d",
+      "6da235e24486eca89893197a0b105ed5f126d4c8baef044e759c72537e546975"
+    ],
+    "pattern": "causal",
+    "label": "Closed-loop activity generates a public record that outsiders can rely on",
+    "confidence": {
+      "level": 0.52,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "undermining",
+        "description": "A closed-loop track record may not be credible to outsiders. Members have aligned incentives, low stakes and possible collusion, so outsiders may discount self-generated dispute records unless an independent party audits them.",
+        "status": "answered",
+        "response": "Answerable by adding independent audit, which doesn't require a state. Jurisdictions in a pool can audit each other's dispute records and registrar vouches, the way CAs undergo third-party audits as a condition of root-program inclusion. A jurisdiction with no incentive to flatter another supplies the independence. Collusion and low stakes are reduced further if the closed loop carries real transactions (contracts, access, payments between members) rather than token activity. Conceded within this: an unaudited internal record should be discounted, so audit is a requirement for external acceptance, not an option."
+      }
+    ],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797218209.1573539,
+    "id": "9866eaa3b07ff66f45c3ed0c14185829f9b5ee1c5bb9cff998badfc2c696e9f2"
+  },
+  {
+    "conclusion": "f787be77ba094da1eb6ece9cf0ae9e3cb8d7e756d1f90f39e5319d451b23a503",
+    "premises": [
+      "adbf945b013ec6d710b20ad1f0c34c04150832292cec49b8071a1583ed307702",
+      "47c106e859bda64bf0b6d05d1cbc21bcf0036effa634a716387355e5897aa2ea"
+    ],
+    "pattern": "modus_ponens",
+    "label": "If acceptance is the bottleneck, pooling acceptance beats assurance upgrades",
+    "confidence": {
+      "level": 0.55,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "undercutting",
+        "description": "Pooling can cause a race to the bottom. Under mutual recognition, relying parties inherit the weakest member's assurance, and one network's failure can damage the reputation of the whole pool. Payment-network analogies hold only because there are strong central rule-setters and chargeback systems, and those are exactly the liability and adjudication mechanisms the thesis plays down.",
+        "status": "conceded",
+        "response": "Conceded. Pooling without a floor hands relying parties the weakest member's assurance, and payment networks pool successfully only because of shared rules and chargeback-style recourse, which are the liability and adjudication layer. So pooling and assurance aren't alternatives; pooling only works on top of an agreed floor. The corrected claim: pooling acceptance is the highest-value move, but its entry price is (1) a shared minimum assurance standard, (2) a shared dispute and recourse mechanism, and (3) mutual audit, with members who fall below the floor expelled from the pool."
+      }
+    ],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797218212.907752,
+    "id": "e6bc6e26d21e83871f4d93a87ee3f414e0df487c42e05ab3556db0a99b79dbf2"
+  },
+  {
+    "conclusion": "d90799d2c72f9cbc2770a21ed5af4940e53e2cf920212a8dcf2ae32a4b7d6b59",
+    "premises": [
+      "8e55d783e969c296321c7291b30af45e46b42681eb373cd3ad837f3db2147548",
+      "adbf945b013ec6d710b20ad1f0c34c04150832292cec49b8071a1583ed307702",
+      "d5423cad9ec2895806601313a4b8dc20b7560f0eb6c66bc9ec50a2c0da1c935d",
+      "f61b3c3763129705be7d055268a7ddf0c688385050eb0335b2d69dfac90f1996",
+      "f787be77ba094da1eb6ece9cf0ae9e3cb8d7e756d1f90f39e5319d451b23a503"
+    ],
+    "pattern": "abduction",
+    "label": "Acceptance-first account best explains voluntary jurisdiction assurance and strategy",
+    "confidence": {
+      "level": 0.58,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "rebutting",
+        "description": "This conflates assurance strength (how confident one can be that an identity binding is correct) with assurance utility (how widely it can be used). A credential can be highly reliable but rarely accepted. Also, liability and adjudication are what the thesis says earns acceptance, so they are not separate from acceptance. They are part of what produces it, which undercuts the \"not by liability\" framing.",
+        "status": "conceded",
+        "response": "Conceded. The thesis wording overreached. Reliability (how likely an identity binding is correct) is produced by vetting, liability and adjudication; usefulness (how widely the credential can be used) is produced by acceptance. They form one loop, not rivals: liability and fair disputes earn acceptance, and acceptance gives liability something to protect. The surviving insight is about order and constraint: acceptance is the binding constraint on a voluntary jurisdiction's value and has to be designed for first, but it is earned through the liability layer, not instead of it."
+      }
+    ],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797218219.4467518,
+    "id": "25ef5aac002c743175586e89ff37426b9d943625ddfbe1266f761956d9b2fac1"
+  }
+]

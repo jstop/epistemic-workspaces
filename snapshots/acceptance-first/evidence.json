@@ -1,0 +1,70 @@
+[
+  {
+    "title": "Mandated acceptance of government IDs",
+    "description": "Financial KYC/AML regimes and frameworks like eIDAS require regulated entities or public bodies to accept state-issued or notified identity means, so acceptance exists irrespective of issuer reputation.",
+    "evidence_type": "document",
+    "source": "General description of KYC regulation and EU cross-border eID recognition rules (not a verified citation)",
+    "reliability": 0.85,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797218190.3681617,
+    "id": "fefdc15553de479ee64a9ecf0b2c01d34e3db0ef172b226df441697afc53202c"
+  },
+  {
+    "title": "Low uptake of technically strong but unaccepted identity schemes",
+    "description": "Several high-assurance federated/decentralized identity schemes (e.g., early PKI-based citizen certificates, some self-sovereign identity pilots) saw low usage because few relying parties accepted them, despite strong technical assurance.",
+    "evidence_type": "observation",
+    "source": "Commonly reported pattern in digital identity industry commentary; specific sources not verified",
+    "reliability": 0.65,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797218192.474643,
+    "id": "a47e2a2c8f9d97fd445f4173232e6415149e5d7bbaae86b58f9efd7abb0bf401"
+  },
+  {
+    "title": "Closed-loop trust bootstrapping in marketplaces and webs of trust",
+    "description": "Online marketplaces (e.g., eBay feedback) and PGP-style webs of trust built reputation first among participants, with internal dispute resolution records later used by outsiders as signals of reliability.",
+    "evidence_type": "observation",
+    "source": "Historical accounts of online reputation systems; illustrative, not a verified study",
+    "reliability": 0.65,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797218194.6221738,
+    "id": "6da235e24486eca89893197a0b105ed5f126d4c8baef044e759c72537e546975"
+  },
+  {
+    "title": "Network effects from interoperability in payment and roaming networks",
+    "description": "Card-network interchange, ATM network sharing, and mobile roaming agreements show that pooling acceptance across networks expanded usability far more than individual networks' security upgrades did.",
+    "evidence_type": "observation",
+    "source": "General network-economics observations about payment and telecom interoperability (not a specific verified citation)",
+    "reliability": 0.6,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797218196.430979,
+    "id": "47c106e859bda64bf0b6d05d1cbc21bcf0036effa634a716387355e5897aa2ea"
+  }
+]

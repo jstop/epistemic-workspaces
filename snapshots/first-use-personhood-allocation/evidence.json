@@ -1,0 +1,70 @@
+[
+  {
+    "title": "Sybil attacks observed in quadratic funding rounds",
+    "description": "Public-goods funding programs using quadratic matching (e.g., Gitcoin-style grant rounds) have reported recurring Sybil/collusion attempts once matching funds were at stake, prompting investment in Sybil-detection and passport-style scoring.",
+    "evidence_type": "observation",
+    "source": "General public reporting and post-round retrospectives from crypto public-goods funding programs (unverified, not a specific citation)",
+    "reliability": 0.75,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797219543.4600425,
+    "id": "338d52da38de5ba5ee55f5fecd2eec4701ac76a693c044b61d04921fc59cbbe4"
+  },
+  {
+    "title": "KYC obligations attach to regulated financial activity",
+    "description": "KYC/AML regimes generally apply to entities providing financial services (custody, money transmission, account opening), not to a grantmaker soliciting non-binding or advisory input from the public on where its own grants go.",
+    "evidence_type": "document",
+    "source": "General characterization of AML/KYC regulatory scope in major jurisdictions (unverified summary)",
+    "reliability": 0.65,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797219545.727857,
+    "id": "2d1accc469b2c9e3cf60590405f5d2c23cfaf559f42e06596e06c7dd186598b1"
+  },
+  {
+    "title": "Participatory budgeting and participatory grantmaking precedents",
+    "description": "Cities and foundations have run participatory budgeting / participatory grantmaking where residents or community members vote on allocation of real funds, demonstrating a single institution can run such processes without external adoption.",
+    "evidence_type": "observation",
+    "source": "General knowledge of municipal participatory budgeting and foundation participatory-grantmaking programs (unverified)",
+    "reliability": 0.8,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797219547.5829663,
+    "id": "c9b332ba2b6b28a1794eaf2808e0b44decc9465e1e21f92a1294e031f33677a7"
+  },
+  {
+    "title": "Trust frameworks build adoption via audited operational history",
+    "description": "Identity and certificate trust ecosystems (e.g., certificate authorities, credential schemes) typically gain relying-party acceptance after audits and a track record of incident handling, rather than on design claims alone.",
+    "evidence_type": "testimony",
+    "source": "General pattern in digital identity and PKI ecosystems (unverified analogy)",
+    "reliability": 0.6,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797219549.4813387,
+    "id": "6e5dbfb2c3834284028c6b732d5c34038ab1a0a03d2ea206bff648dd9a6b02d7"
+  }
+]

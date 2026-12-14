@@ -1,0 +1,70 @@
+[
+  {
+    "title": "Verifiable credentials depend on issuer trust registries",
+    "description": "In verifiable-credential ecosystems, verifiers accept credentials only from issuers on trust lists or governance frameworks maintained by consortia or regulators; the holder controls storage but not who is deemed a legitimate issuer.",
+    "evidence_type": "document",
+    "source": "General description of SSI/verifiable-credential architectures and trust-framework practice (unverified; source to be attached)",
+    "reliability": 0.75,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797213212.9474149,
+    "id": "089478bab11baa90383298306055be13c27e28819a3c6ffe95cf455404213a0a"
+  },
+  {
+    "title": "Browser and client defaults act as de facto trust authorities",
+    "description": "Root certificate stores shipped by browser/OS vendors decide which certificate authorities are trusted for most users; similarly, default relays, resolvers, or moderation lists in decentralized social/identity clients determine what most users see as valid identity.",
+    "evidence_type": "observation",
+    "source": "Observed practice in web PKI root programs and decentralized protocol clients (unverified)",
+    "reliability": 0.8,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797213215.2972078,
+    "id": "09fc769c57e66bbe30df4e46846c9d032971ebd7851e0fd75a9c20db9155e0fb"
+  },
+  {
+    "title": "Transparency logs enabled detection and removal of misbehaving CAs",
+    "description": "Publicly auditable logs of issued certificates have allowed researchers to detect misissuance, and root programs have distrusted offending CAs \u2014 illustrating recorded and challengeable authority rather than eliminated authority.",
+    "evidence_type": "observation",
+    "source": "General history of Certificate Transparency and CA distrust events (unverified; source to be attached)",
+    "reliability": 0.8,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797213217.2995572,
+    "id": "72bfc4b9c68e96f4cf0933ed135cf570f8a9f89218d65911c3822319df76ff9b"
+  },
+  {
+    "title": "Web-of-trust adoption failures and implicit authority",
+    "description": "PGP-style web-of-trust, the canonical authority-free design, saw low adoption and in practice users relied on keyservers, well-connected signers, or out-of-band authorities; keyserver poisoning showed informal infrastructure carried unacknowledged authority.",
+    "evidence_type": "testimony",
+    "source": "Practitioner accounts of PGP web-of-trust usability and keyserver incidents (unverified)",
+    "reliability": 0.65,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797213219.6008296,
+    "id": "82d0795e271ba3028bcae356efb6fddf3299a5995c5290e7cb1f1bac543a9e2a"
+  }
+]

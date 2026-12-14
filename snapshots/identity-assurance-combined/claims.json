@@ -1,0 +1,306 @@
+[
+  {
+    "subject": "identity-assurance",
+    "predicate": "requires-fragmented-disciplined",
+    "object": "authority-not-authority-free",
+    "confidence": {
+      "level": 0.65,
+      "decomposition": null
+    },
+    "modality": "normative",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [
+      "98b5b869e4bf4e966e2fac1abd977c3a00d3a8c764ab6ea92225ac83da9c5de1",
+      "916c53949b058407538df8504403bcf307b44fb82e26cf541eec0ef256293200",
+      "941769a9d7e6f7fae70c9df8614fcdee66669f57480fa2d33bf2799a7f28d9c9"
+    ],
+    "is_root": true,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Identifiers can be free of authority; identity assurance cannot. (1) Self-certifying identifiers prove continuity of control with no one vouching, so DIDs need no identity assurance. (2) Assurance \u2014 binding an identifier to real-world facts \u2014 always requires a believed observer; social vouching, ZK proofs, stake and account age spread or hide that authority but never remove it. (3) Assurance should be globally legible (shared levels, formats, vetting disclosure) but never globally issued (no global issuer or uniqueness registry). (4) Remaining authority is fragmented and disciplined: many narrow issuers; k-of-n independent curators who govern membership by vote, log every decision, and can be forked; per-context uniqueness via threshold-operated registries no single party can read; residual concentration recorded, challengeable with real consequences, and cheap to exit. (5) Gap: those tools fail against states and personhood registries, which cannot be replaced or exited. (6) Voluntary jurisdictions fill the gap: the identifier stays the person's own so exit costs one credential; state documents are an enrollment input only; many jurisdictions are judged by public record. (7) Enforcement without sovereignty: named, bonded, in-person-verified registrars; collateral forfeited after rulings by a private dispute process funded by members and relying parties with published rulings; the state is backstop only for catastrophic and criminal fraud. (8) Acceptance is the binding constraint: liability earns acceptance and acceptance gives liability value; acceptance is bootstrapped internally through real member transactions, then earned externally through a track record audited by other jurisdictions. (9) Pooling acceptance across networks is the highest-value move, but only atop a shared minimum assurance standard, a shared dispute and recourse process, and mutual audit with expulsion.",
+    "created_at": 1797218471.450351,
+    "id": "613a3324921c8a3dab73709748904bee88f0797c69c9d0ff9ccfc2b358e3ebdb"
+  },
+  {
+    "subject": "self-certifying-identifiers",
+    "predicate": "prove-without-authority",
+    "object": "continuity-of-control",
+    "confidence": {
+      "level": 0.9,
+      "decomposition": null
+    },
+    "modality": "analytic",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "(1) Self-certifying identifiers (key-derived DIDs, KERI AIDs) prove continuity of key control cryptographically with no vouching party, so the identifier layer needs no identity assurance.",
+    "created_at": 1797218474.080613,
+    "id": "1b697555b97059e7e4357d273df5dd0c0b90a8ce8b22df76b29151f70e992437"
+  },
+  {
+    "subject": "identity-assurance",
+    "predicate": "always-requires",
+    "object": "believed-observer",
+    "confidence": {
+      "level": 0.82,
+      "decomposition": null
+    },
+    "modality": "analytic",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "(2) Binding an identifier to real-world facts requires someone who observed those facts and is believed; social vouching, ZK proofs, stake, and account age redistribute or conceal that authority but do not eliminate it.",
+    "created_at": 1797218475.924156,
+    "id": "30056b1d841d58ce4d21100fa0d8fc348918586a6b32b059c1d285e333c522c4"
+  },
+  {
+    "subject": "assurance-architecture",
+    "predicate": "should-be",
+    "object": "globally-legible-not-globally-issued-and-fragmented",
+    "confidence": {
+      "level": 0.68,
+      "decomposition": null
+    },
+    "modality": "normative",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "(3)+(4) Shared levels, formats and vetting disclosure but no global issuer or uniqueness registry; residual authority fragmented across many narrow issuers, forkable k-of-n curators with logged votes, threshold-operated per-context uniqueness registries, and recorded, challengeable, cheap-to-exit concentration.",
+    "created_at": 1797218478.1248937,
+    "id": "ce2ee274d004767bc2a393b5e8fe30779057ab648f7e760190694573528a4aec"
+  },
+  {
+    "subject": "voluntary-jurisdictions",
+    "predicate": "fill-gap-left-by",
+    "object": "non-exitable-states-and-personhood-registries",
+    "confidence": {
+      "level": 0.55,
+      "decomposition": null
+    },
+    "modality": "normative",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "(5)+(6)+(7) Fragmentation tools fail against states and personhood registries that cannot be replaced or exited. Voluntary jurisdictions \u2014 person-owned identifiers (exit costs one credential), state docs as enrollment input only, judged by public record \u2014 enforced by named, bonded, in-person-verified registrars whose collateral is forfeited after published private dispute rulings; state as backstop only for catastrophic/criminal fraud.",
+    "created_at": 1797218480.672924,
+    "id": "53c90a8a390bb77b4033a982e6f07ffbae1b3d2bc98854a6e7ce6ba64164b1aa"
+  },
+  {
+    "subject": "acceptance-by-relying-parties",
+    "predicate": "is-binding-constraint-and-best-pooled-under",
+    "object": "shared-standard-dispute-and-mutual-audit",
+    "confidence": {
+      "level": 0.62,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "(8)+(9) Liability earns acceptance and acceptance gives liability value; bootstrap internally via real member transactions, then externally via track record audited by peers. Pooling acceptance across networks is highest-value but only atop shared minimum assurance standard, shared dispute/recourse, and mutual audit with expulsion.",
+    "created_at": 1797218482.9265585,
+    "id": "089af071178a142ec1117747c2966f2429b60ada25340daac1e4f99a7b5b3be5"
+  },
+  {
+    "subject": "relying-parties",
+    "predicate": "will-accept",
+    "object": "non-state-bonded-assurance",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumption: banks, platforms and regulators will accept assurance from voluntary jurisdictions rather than requiring state-issued or state-licensed credentials (e.g. KYC mandates).",
+    "created_at": 1797218517.8498971,
+    "id": "98b5b869e4bf4e966e2fac1abd977c3a00d3a8c764ab6ea92225ac83da9c5de1"
+  },
+  {
+    "subject": "bond-collateral",
+    "predicate": "is-large-enough-to-deter",
+    "object": "registrar-fraud",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumption: registrar bonds can be sized to exceed the gain from issuing fraudulent credentials at scale, and private rulings can actually seize them.",
+    "created_at": 1797218519.6518588,
+    "id": "916c53949b058407538df8504403bcf307b44fb82e26cf541eec0ef256293200"
+  },
+  {
+    "subject": "holders",
+    "predicate": "can-manage-safely",
+    "object": "own-keys-and-recovery",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumption: ordinary people can keep control of self-certifying identifiers (key custody, rotation, recovery) without re-centralizing on a custodian that becomes a new non-exitable authority.",
+    "created_at": 1797218521.6151605,
+    "id": "941769a9d7e6f7fae70c9df8614fcdee66669f57480fa2d33bf2799a7f28d9c9"
+  },
+  {
+    "subject": "Holders don't need flawless key management, because recovery is layered: (a) KERI pre-rotation means theft of current signing keys is recoverable by rotating to pre-committed next keys; (b) the next keys are held under a weighted threshold split across the holder's devices and holder-chosen guardians, with a timelock and public log on any recovery; (c) if every key is lost, personhood is not, since it was established by observation: a registrar can re-observe the person in person, issue a new identifier, and publish a challengeable attestation linking it to the old one. The jurisdiction can be one guardian but never a quorum alone, and it cannot rotate the old identifier's keys.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.65,
+      "decomposition": null
+    },
+    "modality": "normative",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Holders don't need flawless key management, because recovery is layered: (a) KERI pre-rotation means theft of current signing keys is recoverable by rotating to pre-committed next keys; (b) the next keys are held under a weighted threshold split across the holder's devices and holder-chosen guardians, with a timelock and public log on any recovery; (c) if every key is lost, personhood is not, since it was established by observation: a registrar can re-observe the person in person, issue a new identifier, and publish a challengeable attestation linking it to the old one. The jurisdiction can be one guardian but never a quorum alone, and it cannot rotate the old identifier's keys.",
+    "created_at": 1797219175.705651,
+    "id": "e1bdd3d7bfd4504e07aa3fea303c4dccdcf9b711e6c5095cc591548c1a43e9f0"
+  }
+]

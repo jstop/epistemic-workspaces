@@ -1,0 +1,70 @@
+[
+  {
+    "title": "Historical shift to the secret (Australian) ballot",
+    "description": "Historical accounts of 19th-century elections describe widespread vote-buying and employer/landlord intimidation under open or party-printed ballots. Adoption of state-printed secret ballots is commonly associated with reduced verifiable vote-buying, though effects varied and some buying moved to turnout-buying.",
+    "evidence_type": "document",
+    "source": "General historical and political-science literature on secret ballot adoption (unverified description, no specific citation)",
+    "reliability": 0.75,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797219957.7269611,
+    "id": "de45551c8a97017994b123b94e2d51b3590cb695c3bf8ea918013ca07a4b4892"
+  },
+  {
+    "title": "Cryptographic voting literature on receipt-freeness and coercion-resistance",
+    "description": "Cryptographic election research formally distinguishes ballot privacy, receipt-freeness, and coercion-resistance, and shows that verifiable-but-private schemes are achievable (e.g., via re-encryption, fake credentials, re-voting), while noting that remote voting makes full coercion-resistance hard.",
+    "evidence_type": "document",
+    "source": "Body of academic work on end-to-end verifiable and coercion-resistant voting (described generically; not a verified citation)",
+    "reliability": 0.8,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797219960.1932778,
+    "id": "95fd244303b5fdcfb755eab74b848ff487e9d323173401a180202dbf0a553091"
+  },
+  {
+    "title": "Observed markets for verified accounts and identities",
+    "description": "Reports of people selling or renting verified accounts, KYC'd exchange accounts, and biometric-identity registrations show that unique-human verification does not prevent the verified human from transferring control to a buyer.",
+    "evidence_type": "observation",
+    "source": "Journalistic and industry reports on account/identity resale markets (unverified description)",
+    "reliability": 0.7,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797219962.289516,
+    "id": "efbc977c0d5583022d35ee5dd767d0232c41b39b812dcbbb8620d40368071867"
+  },
+  {
+    "title": "Sybil attacks and astroturfing in online deliberation and token governance",
+    "description": "Online polls, comment processes, and airdrop/quadratic-funding rounds have repeatedly been distorted by fake or duplicate accounts; deduplication via identity verification measurably reduces such distortion.",
+    "evidence_type": "observation",
+    "source": "Reports from public comment processes and Web3 public-goods funding rounds (unverified description)",
+    "reliability": 0.72,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797219964.3331358,
+    "id": "cece527f5f9ac1fc0ce548aeccd200c33121efb80ddb4961a9e886ba41a42979"
+  }
+]

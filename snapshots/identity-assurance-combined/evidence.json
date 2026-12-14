@@ -1,0 +1,100 @@
+[
+  {
+    "title": "Self-certifying identifier constructions",
+    "description": "Identifier schemes where the identifier is derived from a public key (e.g. did:key, KERI-style autonomic identifiers with key event logs) let any verifier check signatures and key rotations without a registrar or CA.",
+    "evidence_type": "document",
+    "source": "General description of W3C DID method designs and key-event-log identifier schemes (not a specific verified citation)",
+    "reliability": 0.85,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797218485.7016468,
+    "id": "a36e57debd0974649d07e651357d59dbdfa1474a6260dd714b9a01c1938ef26a"
+  },
+  {
+    "title": "Sybil-resistance schemes still rely on observers",
+    "description": "Proof-of-personhood approaches (social-graph vouching, biometric orbs, ZK credentials over government IDs, staking) each trace back to some trusted observer: vouchers, device operators, the issuing government, or capital as proxy. ZK proofs hide the issuer's identity from the verifier but not the dependence on the issuer.",
+    "evidence_type": "observation",
+    "source": "Survey-style observation of deployed proof-of-personhood and ZK-ID systems (unverified)",
+    "reliability": 0.75,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797218488.1518369,
+    "id": "fbeced31950b449358cc17c8e8263b58ae3fe6896bc86d4c0cd11e21c113a0ed"
+  },
+  {
+    "title": "Federated trust frameworks and CA ecosystem history",
+    "description": "Web PKI distrust of misbehaving CAs via public logging (Certificate Transparency) and browser root-program expulsion, plus level-of-assurance frameworks (shared LoA tiers across many issuers), show that shared legibility plus audit-and-expel can discipline many issuers without a single global issuer.",
+    "evidence_type": "document",
+    "source": "General knowledge of Web PKI governance and national/regional assurance-level frameworks (unverified)",
+    "reliability": 0.72,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797218490.6484144,
+    "id": "49403f0d0360df5a052992812fafe3b3039ebd6c55a685abd78883ed0248ae16"
+  },
+  {
+    "title": "Network-effect dynamics in payment and credential networks",
+    "description": "Card networks and interbank schemes grew acceptance by combining member liability rules, shared dispute/chargeback processes, and expulsion of non-compliant members, suggesting acceptance and liability co-evolve and pooling requires common rules.",
+    "evidence_type": "observation",
+    "source": "Historical analogy to payment-network rulebooks (unverified)",
+    "reliability": 0.65,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797218492.549452,
+    "id": "ce42e9dacd55bb7ece63ddbccac4c55f2e4966ef2c52a68eb9e7a80c4ad62834"
+  },
+  {
+    "title": "KERI pre-rotation and weighted thresholds",
+    "description": "KERI's key state holds current signing keys plus a pre-committed set of next rotation keys, which lets a controller regain control after the current keys are exposed. The spec supports fractionally weighted signing thresholds, so next keys can be split across devices and parties. GLEIF's vLEI governance framework, a production KERI deployment, requires transferable identifiers and the highest protection for pre-rotated keys.",
+    "evidence_type": "document",
+    "source": "https://datatracker.ietf.org/doc/html/draft-ssmith-keri ; https://trustoverip.org/wp-content/uploads/KERI-V1.1-2026-01-21.pdf ; GLEIF vLEI EGF v3.0 technical requirements part 1",
+    "reliability": 0.85,
+    "provenance": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797219183.816633,
+    "id": "bfb0a3bef3ae635c49baca34184dc28e0e6f138573a82e334fd36aa916738722"
+  },
+  {
+    "title": "Guardian-threshold social recovery is deployed",
+    "description": "Social recovery replaces a single seed phrase with a guardian threshold (friends, own devices, services) that can authorize a new signing key, usually with a timelock. It is implemented in production wallets (Argent, Safe modules, zkEmail recovery). This shows threshold recovery is usable by ordinary holders, though it comes from crypto wallets rather than identity systems.",
+    "evidence_type": "document",
+    "source": "https://iptf.ethereum.org/patterns/pattern-social-recovery/ ; https://trustwallet.com/en/glossary/social-recovery",
+    "reliability": 0.7,
+    "provenance": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797219183.9945102,
+    "id": "59065c223d229488f0648a350073cd3473421f83a53150cc254f16fc639cdbc6"
+  }
+]

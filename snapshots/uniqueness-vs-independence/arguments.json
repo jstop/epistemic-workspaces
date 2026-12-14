@@ -1,0 +1,155 @@
+[
+  {
+    "conclusion": "7dbe9fea6a79839a0262f60adf597e55405e535c91e9be16ccc00146d726f7cb",
+    "premises": [
+      "cece527f5f9ac1fc0ce548aeccd200c33121efb80ddb4961a9e886ba41a42979"
+    ],
+    "pattern": "induction",
+    "label": "Deduplication reduces Sybil distortion, so credentials deliver uniqueness",
+    "confidence": {
+      "level": 0.7,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797219967.6814704,
+    "id": "f5a029457aeeb139fbd698832ec39e872aa7dd9c47ad601f9e89202e0bb80115"
+  },
+  {
+    "conclusion": "f6fd25dde130425b3afa5d5c25f302c29711c71585eead1ef9c6242172213c16",
+    "premises": [
+      "efbc977c0d5583022d35ee5dd767d0232c41b39b812dcbbb8620d40368071867"
+    ],
+    "pattern": "abduction",
+    "label": "Verified identities are sold/rented, showing credentials do not ensure independent use",
+    "confidence": {
+      "level": 0.8,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797219970.3249059,
+    "id": "9891885b27b33ef6bba7d51b125b0c496197e657ee7318b2ee00fd6acc5ddd22"
+  },
+  {
+    "conclusion": "956a7e5cc59d33c2387a518e8944e7a65c805752a6273cd651e69062248901f5",
+    "premises": [
+      "de45551c8a97017994b123b94e2d51b3590cb695c3bf8ea918013ca07a4b4892",
+      "95fd244303b5fdcfb755eab74b848ff487e9d323173401a180202dbf0a553091"
+    ],
+    "pattern": "causal",
+    "label": "Removing proof of vote removes buyer verification, making buying/coercion unenforceable",
+    "confidence": {
+      "level": 0.7,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "undercutting",
+        "description": "Receipt-freeness only blocks buying that depends on checking how someone voted. Buyers can instead pay for turnout or abstention, rent the whole credential and vote themselves, or watch the voter vote remotely. The secret ballot's historical success relied on supervised polling booths, which online deliberation lacks, so that history may not carry over.",
+        "status": "answered",
+        "response": "Partly answered by re-voting, which is in production use. Estonia's i-voting lets a voter re-vote any number of times with only the last vote counted, and a paper vote overrides the online one, so a buyer or over-the-shoulder coercer can never confirm the final vote. The same answers credential rental: a renter can't know the owner didn't re-vote later. A pilot can copy this: unlimited re-voting until close, a final in-person override, and the number of votes cast kept secret. Conceded residual: paying for abstention still works, and remote voting stays weaker than a supervised booth. Recent research also found re-vote detection through metadata side-channels in Estonia's system, so keeping vote counts secret has to be engineered, not assumed."
+      }
+    ],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797219973.4712448,
+    "id": "dbaf7982c6e4afc7fb24134fb14dad1786c87dfa6683a07228d31e6e23cf18eb"
+  },
+  {
+    "conclusion": "a045f9fd59bc9a9c5b175d2ef0e48f1d785ccd51385b46bd17c04d24e4ca0f3a",
+    "premises": [
+      "cece527f5f9ac1fc0ce548aeccd200c33121efb80ddb4961a9e886ba41a42979",
+      "7dbe9fea6a79839a0262f60adf597e55405e535c91e9be16ccc00146d726f7cb"
+    ],
+    "pattern": "causal",
+    "label": "Attributing arguments to unique persons blocks astroturfed amplification and enables crux tracking",
+    "confidence": {
+      "level": 0.62,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797219977.1177886,
+    "id": "178ff0c2351f0d3e30c4941240cb5374aef97a3e20a8f88df6aae7e324f4b378"
+  },
+  {
+    "conclusion": "dda914957aabe3585851e6bf199a2f796a17abb7d60bfcc9a32e2c87f3a4d0be",
+    "premises": [
+      "7dbe9fea6a79839a0262f60adf597e55405e535c91e9be16ccc00146d726f7cb",
+      "f6fd25dde130425b3afa5d5c25f302c29711c71585eead1ef9c6242172213c16"
+    ],
+    "pattern": "modus_ponens",
+    "label": "Fairness needs uniqueness and independence; credentials give only uniqueness",
+    "confidence": {
+      "level": 0.72,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "undermining",
+        "description": "The 'necessary' part is doubtful: other Sybil-resistance methods, such as sortition from registries, in-person assemblies or stake-weighted schemes, can also provide uniqueness. Personhood credentials are then one way to get uniqueness, not a strict requirement for fairness.",
+        "status": "conceded",
+        "response": "Conceded. Uniqueness is necessary for fair collective decisions; personhood credentials are one way to get it, not the only way. Sortition from registries and in-person assemblies also provide it. Consistent with the main thesis, these all rest on a believed observer: sortition borrows the state's registry, and assemblies observe people directly. A personhood credential is that observation made portable and reusable. Revised claim: fairness requires uniqueness and independence; personhood credentials are the portable way to deliver uniqueness and deliver nothing for independence."
+      }
+    ],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797219980.1187062,
+    "id": "b08f8d4f11b8c75cc1c83a4721556339cb16817a9c3a7a479d2791cbe6f69cf6"
+  },
+  {
+    "conclusion": "e8f552c49f4d55acb06cfc223e8dfde05cf25320dffc8e7f4a4ffb71037a635b",
+    "premises": [
+      "dda914957aabe3585851e6bf199a2f796a17abb7d60bfcc9a32e2c87f3a4d0be",
+      "4bdecb005b8eddf0f9fb708b1ecbde1ffd69018caa31fe24bc9f4fc7b2f6e317",
+      "956a7e5cc59d33c2387a518e8944e7a65c805752a6273cd651e69062248901f5",
+      "a045f9fd59bc9a9c5b175d2ef0e48f1d785ccd51385b46bd17c04d24e4ca0f3a"
+    ],
+    "pattern": "abduction",
+    "label": "Split-channel design: attribute arguments openly, keep votes secret and receipt-free, to get both uniqueness and independence",
+    "confidence": {
+      "level": 0.68,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "rebutting",
+        "description": "Openly attributed arguments and cruxes act as a public signal of how someone will vote. A buyer can pay for, and check, a public argument for option X; in small groups, stated cruxes plus the vote totals can reveal individual votes. Coercion therefore moves into the open channel, and the split-channel design only partly protects independence.",
+        "status": "answered",
+        "response": "Valid against attribution by name, but attribution can be set at a different level. Arguments can be attributed to \"a verified unique person\" under a pseudonym that is unique to that deliberation and can't be linked to the person's other identities or across deliberations (the per-context nullifier design from the main thesis). That still blocks sockpuppets and supports crux tracking within the deliberation, but gives a buyer nothing to tie to a real voter. Buying a public argument also isn't buying a vote: the argument is judged on its merits, and the vote stays re-votable. Conceded residual: in very small groups, writing style and stated cruxes can still reveal people, so small deliberations should keep votes and argument summaries separate in time and publish tallies only above a minimum group size."
+      }
+    ],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797219987.375778,
+    "id": "44e001738639c3386551aa3f27df02e66b5f0c4965d644dd0a3baa7670f3113f"
+  }
+]

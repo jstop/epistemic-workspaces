@@ -1,0 +1,135 @@
+[
+  {
+    "conclusion": "c67eb3d87cb7819289ccd37eef24e175e6f672b0f3bccbcc612ee0788dd307cb",
+    "premises": [
+      "089478bab11baa90383298306055be13c27e28819a3c6ffe95cf455404213a0a",
+      "09fc769c57e66bbe30df4e46846c9d032971ebd7851e0fd75a9c20db9155e0fb",
+      "82d0795e271ba3028bcae356efb6fddf3299a5995c5290e7cb1f1bac543a9e2a"
+    ],
+    "pattern": "induction",
+    "label": "Surveyed designs all relocate vouching power",
+    "confidence": {
+      "level": 0.7,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "undermining",
+        "description": "The sample is small and chosen to fit the thesis; induction from a few prominent designs cannot establish that 'every' design relocates authority, especially designs not yet built.",
+        "status": "answered",
+        "response": "Fair against \"every\" as an inductive claim, but after narrowing to assurance, the claim no longer rests on induction. Binding a key to a real-world attribute requires a party who observed that attribute and is believed about it, which is what vouching means. That is structural, so it covers designs not yet built. The surveyed designs (credential issuers, trust registries, client defaults, web-of-trust) illustrate where that party ends up; they aren't the proof."
+      }
+    ],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797213223.854511,
+    "id": "f9e488c45787b40ad7a436634ac424da08443b759d7f35f29d34f496cb50489d"
+  },
+  {
+    "conclusion": "c844536a9f32af15db4c779f241d9281129a11de28167a51ff2c084e2fd5d0fe",
+    "premises": [
+      "dab06d8353f40fb8241d05cc78f66450c54c1f7aec15d40b94333b227589f96b",
+      "c67eb3d87cb7819289ccd37eef24e175e6f672b0f3bccbcc612ee0788dd307cb"
+    ],
+    "pattern": "abduction",
+    "label": "Conceptual necessity plus empirical pattern imply ineliminability",
+    "confidence": {
+      "level": 0.72,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "undercutting",
+        "description": "Equivocation risk: 'authority' can be thinned to the point it differs in kind. Self-certifying identifiers (key = identity), pseudonymous reputations, and highly plural, user-weighted attestation graphs may need no one party with power to vouch. If the conclusion only holds for real-world-attribute binding, 'cannot be eliminated' is overstated for pseudonymous identity.",
+        "status": "conceded",
+        "response": "Conceded. A self-certifying identifier (KERI-style key event log) proves continuity of control with no authority at all, and user-weighted reputation spreads judgment across every participant rather than concentrating it. Authority is ineliminable only where an identifier is bound to facts about the world (that this key belongs to a real, unique person with these attributes), because someone has to have observed those facts. The thesis narrows to assurance authority, not identity in general. This matches the earlier finding that DIDs themselves need no assurance."
+      }
+    ],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797213227.108453,
+    "id": "001f1ab112f797227d2bbdf1ade403d253bfb530438690924bf4982c334adec3"
+  },
+  {
+    "conclusion": "d11865ee69769d03fcef9740a6912238b9f369a77ddb690ff1d6e0dbb779303a",
+    "premises": [
+      "c844536a9f32af15db4c779f241d9281129a11de28167a51ff2c084e2fd5d0fe",
+      "82d0795e271ba3028bcae356efb6fddf3299a5995c5290e7cb1f1bac543a9e2a",
+      "09fc769c57e66bbe30df4e46846c9d032971ebd7851e0fd75a9c20db9155e0fb"
+    ],
+    "pattern": "causal",
+    "label": "Denying authority hides it from scrutiny",
+    "confidence": {
+      "level": 0.62,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797213231.3976843,
+    "id": "f901b4f16ad23dace42bcecd145ef93914e81658a1dfce8ed9ab5117973abe63"
+  },
+  {
+    "conclusion": "663a707b15b1420d40c0f5c574a24a0034d89d9e1a3fa9093db1f0ce07262480",
+    "premises": [
+      "72bfc4b9c68e96f4cf0933ed135cf570f8a9f89218d65911c3822319df76ff9b"
+    ],
+    "pattern": "analogy",
+    "label": "CT precedent shows accountability mechanisms constrain authority",
+    "confidence": {
+      "level": 0.65,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797213233.948253,
+    "id": "3e4f51be56da2278eace4a65d895b109c6df830a8429566af4bb8182adb80530"
+  },
+  {
+    "conclusion": "22cbdd2e41f2a0206c2f264c3d199567af20c05f4180bd46832450ebf615240c",
+    "premises": [
+      "c844536a9f32af15db4c779f241d9281129a11de28167a51ff2c084e2fd5d0fe",
+      "d11865ee69769d03fcef9740a6912238b9f369a77ddb690ff1d6e0dbb779303a",
+      "663a707b15b1420d40c0f5c574a24a0034d89d9e1a3fa9093db1f0ce07262480"
+    ],
+    "pattern": "modus_ponens",
+    "label": "If authority is ineliminable and accountability mechanisms work, aim for contestable, exit-able authority",
+    "confidence": {
+      "level": 0.68,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "rebutting",
+        "description": "Even if authority can't be eliminated, minimizing and fragmenting it (many small, competing vouchers, no single point of control) may protect users better than making a concentrated authority accountable. Contestability procedures can be captured or turned into rituals, and cheap exit can fail under network effects, so the right goal may be to minimize authority rather than make it accountable.",
+        "status": "answered",
+        "response": "This sets up a false choice. Fragmenting authority across many competing vouchers is one of the main ways of making it contestable, because plurality is what makes exit possible. The objection's own failure mode applies to fragmentation too: network effects re-concentrate fragmented vouchers, as Web PKI consolidated hundreds of CAs into a handful of root programs. So minimization alone isn't stable, and accountability alone can be captured. The goal combines both: minimize the authority each party holds, then make whatever concentration remains recorded, challengeable and exit-able. Conceded within this: challenge procedures can become rituals, so \"contestable\" has to mean challenges with real consequences, such as removal from trust lists, not appeal forms."
+      }
+    ],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797213237.5588732,
+    "id": "2c6d460a7b1d1b253a2502eda2e93ba567fffbe66c07f8af568df8be47adec8f"
+  }
+]

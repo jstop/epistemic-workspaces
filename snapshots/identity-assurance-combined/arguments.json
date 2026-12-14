@@ -1,0 +1,226 @@
+[
+  {
+    "conclusion": "1b697555b97059e7e4357d273df5dd0c0b90a8ce8b22df76b29151f70e992437",
+    "premises": [
+      "a36e57debd0974649d07e651357d59dbdfa1474a6260dd714b9a01c1938ef26a"
+    ],
+    "pattern": "modus_ponens",
+    "label": "Key-derived identifiers are verifiable by signature alone, so control continuity needs no vouching",
+    "confidence": {
+      "level": 0.88,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797218495.3960743,
+    "id": "91c5184063614855788f36986cbd9c81cd67ce2edf1a5af34a4b4dc1dd2bfd9e"
+  },
+  {
+    "conclusion": "30056b1d841d58ce4d21100fa0d8fc348918586a6b32b059c1d285e333c522c4",
+    "premises": [
+      "fbeced31950b449358cc17c8e8263b58ae3fe6896bc86d4c0cd11e21c113a0ed"
+    ],
+    "pattern": "induction",
+    "label": "Every surveyed assurance mechanism bottoms out in a trusted observer",
+    "confidence": {
+      "level": 0.75,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "undermining",
+        "description": "Induction over existing systems cannot establish \"always.\" Also, stake and account age are costly signals, not observations. They may give Sybil resistance with no believed observer, which would make claim (2) true only for binding to specific real-world attributes, not for uniqueness.",
+        "status": "answered",
+        "response": "\"Always\" rests on structure, not induction. Binding a key to a fact about a person requires someone who observed that fact, which covers designs not yet built. Stake and account age don't break this, because they don't deliver uniqueness of persons. They make each identity cost something, so someone with resources can still buy many. That's Sybil cost, not one-person-one-identity, and it says nothing about who anyone is. Conceded within this: where a context only needs Sybils to be expensive, not impossible, costly signals can replace an observer. Claim (2) applies to personhood, uniqueness and attributes, not to Sybil cost."
+      }
+    ],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797218497.6900585,
+    "id": "2ee1e15011fe889f571c2867e62ad08a4570c33d426395c4f2195627dda1d456"
+  },
+  {
+    "conclusion": "ce2ee274d004767bc2a393b5e8fe30779057ab648f7e760190694573528a4aec",
+    "premises": [
+      "30056b1d841d58ce4d21100fa0d8fc348918586a6b32b059c1d285e333c522c4",
+      "49403f0d0360df5a052992812fafe3b3039ebd6c55a685abd78883ed0248ae16"
+    ],
+    "pattern": "abduction",
+    "label": "Since authority is ineliminable, best design minimizes its concentration while keeping it interoperable and auditable",
+    "confidence": {
+      "level": 0.68,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797218501.2308288,
+    "id": "4ad4be4624db3019d2fa3cad8f0478bb0c23ed6db86a020f633e3c31a0a42872"
+  },
+  {
+    "conclusion": "53c90a8a390bb77b4033a982e6f07ffbae1b3d2bc98854a6e7ce6ba64164b1aa",
+    "premises": [
+      "ce2ee274d004767bc2a393b5e8fe30779057ab648f7e760190694573528a4aec",
+      "1b697555b97059e7e4357d273df5dd0c0b90a8ce8b22df76b29151f70e992437"
+    ],
+    "pattern": "causal",
+    "label": "Exit-based discipline fails against non-exitable authorities; person-owned identifiers make jurisdictions exitable, and bonded registrars supply enforcement",
+    "confidence": {
+      "level": 0.55,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "undercutting",
+        "description": "Voluntary jurisdictions use state documents as their enrollment input, so their assurance is still downstream of the state. A state that revokes or forges documents, or bans non-state identity providers, can undermine them. \"Exit\" moves only the credential layer, not the root observer. The gap in (5) is reduced, not filled.",
+        "status": "conceded",
+        "response": "Conceded in part, which narrows claim (6). A registrar's in-person enrollment is itself an observation of personhood and uniqueness, so the jurisdiction can be the root observer for those, independent of the state. After enrollment its attestation stands even if a state later revokes or forges documents. But state-defined attributes such as legal name, citizenship and legal age stay downstream of the state, and a hostile state can ban non-state identity providers inside its borders. So voluntary jurisdictions fill the gap for personhood and uniqueness, narrow it for state-defined attributes, and can't fill it at all against a state that prohibits them."
+      }
+    ],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797218504.8287323,
+    "id": "98dd5cc96ca45b4fc4f5043443cbc152b2b14ce332ce735712dac0c2368293da"
+  },
+  {
+    "conclusion": "089af071178a142ec1117747c2966f2429b60ada25340daac1e4f99a7b5b3be5",
+    "premises": [
+      "ce42e9dacd55bb7ece63ddbccac4c55f2e4966ef2c52a68eb9e7a80c4ad62834",
+      "53c90a8a390bb77b4033a982e6f07ffbae1b3d2bc98854a6e7ce6ba64164b1aa"
+    ],
+    "pattern": "analogy",
+    "label": "Like payment networks, assurance jurisdictions gain acceptance through liability and can pool only under common rules and expulsion",
+    "confidence": {
+      "level": 0.6,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "rebutting",
+        "description": "Payment networks succeeded through consolidation into a few dominant schemes, not federated pooling. Network effects in acceptance tend to produce winner-take-most concentration. Pooling may recreate a de facto global issuer, which is what (3) forbids.",
+        "status": "answered",
+        "response": "The payment history supports the thesis's separation of layers. Visa and Mastercard concentrated rule-setting and acceptance, while issuance stayed spread across thousands of banks. Pooling acceptance would concentrate the same layer, the pool's rules, without creating a global issuer, so (3) isn't violated. The real risk is a dominant pool rulebook, which is open question 3 (network effects). Mitigation: the pool's rules and membership run through the same k-of-n, logged, forkable mechanism as curators, so a captured rulebook can be forked without invalidating anyone's credentials. Card networks have no such fork. Conceded: whether forkability holds up against network effects is untested."
+      }
+    ],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797218508.6889234,
+    "id": "3acc29e8189b6d90e798ef26f6b3ac3951e03d7467bc3e9f8a39a5d3d59285ae"
+  },
+  {
+    "conclusion": "613a3324921c8a3dab73709748904bee88f0797c69c9d0ff9ccfc2b358e3ebdb",
+    "premises": [
+      "1b697555b97059e7e4357d273df5dd0c0b90a8ce8b22df76b29151f70e992437",
+      "30056b1d841d58ce4d21100fa0d8fc348918586a6b32b059c1d285e333c522c4",
+      "ce2ee274d004767bc2a393b5e8fe30779057ab648f7e760190694573528a4aec",
+      "53c90a8a390bb77b4033a982e6f07ffbae1b3d2bc98854a6e7ce6ba64164b1aa",
+      "089af071178a142ec1117747c2966f2429b60ada25340daac1e4f99a7b5b3be5"
+    ],
+    "pattern": "abduction",
+    "label": "Identifier/assurance split plus fragmented, exitable, liability-backed, pooled assurance yields the thesis program",
+    "confidence": {
+      "level": 0.62,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797218515.9430428,
+    "id": "237ddfa07df8b3b641f323b4be1af821e1244fd42e4ac598c4050545ae7476a2"
+  },
+  {
+    "conclusion": "e1bdd3d7bfd4504e07aa3fea303c4dccdcf9b711e6c5095cc591548c1a43e9f0",
+    "premises": [
+      "bfb0a3bef3ae635c49baca34184dc28e0e6f138573a82e334fd36aa916738722"
+    ],
+    "pattern": "induction",
+    "label": "Evidence: KERI pre-rotation and weighted thresholds",
+    "confidence": {
+      "level": 0.85,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "undercutting",
+        "description": "Recovery power is takeover power. If a registrar can re-observe someone and attest that a new identifier continues the old one, a corrupt or coerced registrar can attest an impostor as the continuation, and relying parties may follow the new identifier. Last-resort recovery also ties the person back to the jurisdiction: someone who has left, then loses their keys, needs the old jurisdiction's cooperation to prove continuity, which weakens \"exit costs one credential.\"",
+        "status": "answered",
+        "response": "Recovery power is takeover power only if recovery can seize the old identifier, and here it can't. (1) Impostors: last-resort recovery creates a new identifier and links it by attestation; it can never rotate the old identifier's keys or rewrite its history. The continuity attestation requires several registrars, not one, is published with a timelock challenge window, and can be cancelled by anyone who still controls the old keys. A corrupt registrar alone can't do it, and those who sign a false link forfeit their bonds. (2) Exit dependence: at exit, the person takes a signed, portable enrollment receipt. A new jurisdiction can re-observe them and link to the old identifier using that receipt, which needs the old jurisdiction's past signature but not its present cooperation. Conceded residual: someone who loses every key, has left, and has no receipt keeps their personhood (they can be re-observed anywhere) but loses the link to their old history."
+      }
+    ],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797219183.8196447,
+    "id": "78d4f2f3f821d17a309a5dbbbab132c8d61ed33fb5f73c98dff7d92bd5a9976b"
+  },
+  {
+    "conclusion": "e1bdd3d7bfd4504e07aa3fea303c4dccdcf9b711e6c5095cc591548c1a43e9f0",
+    "premises": [
+      "59065c223d229488f0648a350073cd3473421f83a53150cc254f16fc639cdbc6"
+    ],
+    "pattern": "induction",
+    "label": "Evidence: Guardian-threshold social recovery is deployed",
+    "confidence": {
+      "level": 0.7,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797219183.9971087,
+    "id": "c8fbedfc1fce40e9ddf4eecf70f3501dc2287a8fed5dc360ebcb83dff2124917"
+  },
+  {
+    "conclusion": "941769a9d7e6f7fae70c9df8614fcdee66669f57480fa2d33bf2799a7f28d9c9",
+    "premises": [
+      "e1bdd3d7bfd4504e07aa3fea303c4dccdcf9b711e6c5095cc591548c1a43e9f0"
+    ],
+    "pattern": "modus_ponens",
+    "label": "supports: Holders don't need flawless key management, because recovery",
+    "confidence": {
+      "level": 0.65,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797219184.1587894,
+    "id": "26da3e00b8ff3b5b80e0248d31102eb837d2e1fa54d158f1e3adaf748d6c68c0"
+  }
+]
