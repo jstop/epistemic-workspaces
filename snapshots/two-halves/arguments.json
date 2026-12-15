@@ -1,0 +1,287 @@
+[
+  {
+    "conclusion": "8f719c1405a0fc65c90838a31db4c64768386f6f7bed0ebed245aff4620e8539",
+    "premises": [
+      "b8ba52fa96b7de0b480a646846325fed8302547b865bbd42c236b6fef99c9fb3"
+    ],
+    "pattern": "modus_ponens",
+    "label": "Self-certifying identifiers prove key continuity without authority",
+    "confidence": {
+      "level": 0.8,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "undermining",
+        "description": "A key only proves that the same key controller is acting, not the same person. If the key is lost, stolen, shared or recovered through a custodian, continuity of the person breaks or depends on some authority again. So 'needs no authority' is only partly true.",
+        "status": "answered",
+        "response": "True but already accounted for: half one claims only continuity of key control, not of the person. Day-to-day that needs no authority. Theft is handled without authority too: KERI commits to next keys in advance, so stolen current keys can be rotated out. Only total loss needs an authority, and that authority is half two: someone who observed the person re-observes them and links a new identifier to the old one. So the objection doesn't break the split; it shows recovery is where the two halves meet."
+      }
+    ],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797277018.6617072,
+    "id": "d0954cd2b6cb630446f0cfcbbd9c5aeb94f377db7e36e3c50f206bc67a3fc1c9"
+  },
+  {
+    "conclusion": "aa6ce211e07fc201681b802f40d09e49879a585eaa28ba24dbe3413eb72bd637",
+    "premises": [
+      "b69619ee106d9e52f734825acb95259d088b2a68ac51a24067239ec8da6937fd"
+    ],
+    "pattern": "abduction",
+    "label": "Sybil results imply realness needs a voucher",
+    "confidence": {
+      "level": 0.7,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797277021.0425692,
+    "id": "cf7ace038e64bb5529927dbed836a0bbd28d56df042572f9f60a057d46f58020"
+  },
+  {
+    "conclusion": "071bbadbf2b572919b540c212a68b272ddc8763ad13e6aa65ee9021842514e0e",
+    "premises": [
+      "562641ea7354ba99cd7f2a5ac89675e9d90dac3cf65ec4a44dff73c3049fa3f6",
+      "03818c2603621bdebcdcf66a3fcf5123f1f3b7aa0148ac148f08de97328ee88e"
+    ],
+    "pattern": "analogy",
+    "label": "Both X.509 and VC-on-DID leave voucher acceptance to relying communities",
+    "confidence": {
+      "level": 0.65,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "rebutting",
+        "description": "Where vouching attaches has consequences for values. With a certificate chain under the identifier, the CA can revoke or reissue the identifier itself, so the person's continuity depends on the voucher. With a credential beside a DID, the person keeps the identifier when a voucher leaves. That difference in control and leavability is a real value difference, not just an architecture choice.",
+        "status": "conceded",
+        "response": "Conceded, and it corrects the thesis. Where vouching attaches is a values question. If the voucher's certificate sits under the identifier, revoking it can end the person's identity itself. If it sits beside a DID, revoking it removes only the voucher's endorsement and the person keeps their identifier and history. That is the difference between an authority you depend on and one you can leave. So the honest question between Osmio and DIF is not \"where does it attach\" but \"does Osmio need the power to revoke a person's identity, or only its own endorsements?\""
+      }
+    ],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797277024.3461797,
+    "id": "415efc04fa108dea4de0291b930a7f542d485e0158b0237e51a700db8ebddf55"
+  },
+  {
+    "conclusion": "bdc4fa2d584ec9c7cc6a9cd31f50c8fcae3347c7c08cc156fc1bf6cfdfed8e86",
+    "premises": [
+      "562641ea7354ba99cd7f2a5ac89675e9d90dac3cf65ec4a44dff73c3049fa3f6",
+      "071bbadbf2b572919b540c212a68b272ddc8763ad13e6aa65ee9021842514e0e"
+    ],
+    "pattern": "modus_ponens",
+    "label": "VCs can carry graded vouching, so an Osmio-on-DID pilot is feasible",
+    "confidence": {
+      "level": 0.65,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797277027.8933773,
+    "id": "00636cc071e8ef4e35c93111b58f52685d9cd48f5b2f2925983dd3e58fc75424"
+  },
+  {
+    "conclusion": "61553bf0fb4884c31f372126cb9b155d00639f9f5318a80f89dc92f355ed53f3",
+    "premises": [
+      "8f719c1405a0fc65c90838a31db4c64768386f6f7bed0ebed245aff4620e8539",
+      "aa6ce211e07fc201681b802f40d09e49879a585eaa28ba24dbe3413eb72bd637"
+    ],
+    "pattern": "abduction",
+    "label": "Two distinct halves map onto DIF (identifier) and Osmio (assurance)",
+    "confidence": {
+      "level": 0.65,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797277031.9316294,
+    "id": "89da6af6dc65b6c54a3bcc3de8697dffe8952f363f03652a221245f805937992"
+  },
+  {
+    "conclusion": "4db0dfdbd0cc79effb4eb75c698e9817cbd66ebcce8c748d0b568ff917dc84c6",
+    "premises": [
+      "8f719c1405a0fc65c90838a31db4c64768386f6f7bed0ebed245aff4620e8539",
+      "aa6ce211e07fc201681b802f40d09e49879a585eaa28ba24dbe3413eb72bd637",
+      "61553bf0fb4884c31f372126cb9b155d00639f9f5318a80f89dc92f355ed53f3",
+      "071bbadbf2b572919b540c212a68b272ddc8763ad13e6aa65ee9021842514e0e",
+      "bdc4fa2d584ec9c7cc6a9cd31f50c8fcae3347c7c08cc156fc1bf6cfdfed8e86"
+    ],
+    "pattern": "modus_ponens",
+    "label": "Complementary halves + reconcilable conflict + feasible pilot => joint solution",
+    "confidence": {
+      "level": 0.6,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "undercutting",
+        "description": "The clean split into two halves may be too neat. Key recovery, holder binding (linking a credential to the living person presenting it), and privacy-preserving presentation belong to neither half alone. Joining DIF and Osmio could leave these gaps unsolved, so the two together may not be sufficient for trusted identity.",
+        "status": "conceded",
+        "response": "Conceded. Two halves isn't enough; there is a seam between them that neither side owns: key recovery after total loss, binding a credential to the living person presenting it, and presenting credentials without exposing more than needed. Those are exactly the problems that need both sides at once. The thesis becomes \"two halves plus a seam,\" and the seam is the natural content of any joint DIF\u2013Osmio work."
+      }
+    ],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797277036.9302905,
+    "id": "470bc6c61acf49a79393b9f5ce57e662d4a1fb1f90cb9aabda56e4a274d9edb7"
+  },
+  {
+    "conclusion": "19cf8a672e39574a8ffa842e4c8445c3408c453caa0a1aac97c9f8b8f4326c2b",
+    "premises": [
+      "534958c3b05577fe91d2cde8f9c6659c255fb5d282e4eac0451de532f1773ed2"
+    ],
+    "pattern": "induction",
+    "label": "Specs and deployments show decentralised identifiers handle continuity",
+    "confidence": {
+      "level": 0.7,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797277960.8757615,
+    "id": "08a2315875ba67e4c61d93cbb838ee9692228f02f4646b24af8a7ee76d4ab60d"
+  },
+  {
+    "conclusion": "9e1e98c218c4fbdf47c2c9b6309c277712037ad5b0c170000b45b68a9d10c286",
+    "premises": [
+      "e7bc0b3750ff1e6f7a72bcf626391e04623a66a1cb67cc7c593000f5e780444d"
+    ],
+    "pattern": "abduction",
+    "label": "Assurance frameworks universally rely on accountable vouchers",
+    "confidence": {
+      "level": 0.75,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797277963.4629583,
+    "id": "0b18b693b63029c50e2b8c181d4155e992117c0a93b818146945a68a27c46995"
+  },
+  {
+    "conclusion": "588b188b538b98fea7f289977cee66e6c5bfde19f782a5766c9d34280014c0ae",
+    "premises": [
+      "b9c0aa390a54aab401977d86ba5abd2a88a257dc86c44ac356a12ce8db22c7b5",
+      "19cf8a672e39574a8ffa842e4c8445c3408c453caa0a1aac97c9f8b8f4326c2b",
+      "9e1e98c218c4fbdf47c2c9b6309c277712037ad5b0c170000b45b68a9d10c286"
+    ],
+    "pattern": "abduction",
+    "label": "Organisational focus aligns with the two problems",
+    "confidence": {
+      "level": 0.55,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "undermining",
+        "description": "The strength characterisations rest largely on the organisations' self-descriptions; DIF also hosts assurance/credential work and Osmio's grading may be tightly coupled to its PKI, so the clean one-to-one mapping may be an artefact of framing.",
+        "status": "active",
+        "response": null
+      }
+    ],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797277966.8627272,
+    "id": "d2fea680029d28cb7230065af6a480f1520edb038461e3819ce25921615b86ad"
+  },
+  {
+    "conclusion": "8ad9366293c3f3a5c62e8c6011e0c008404e15c0c167c6791803c1c7b9ac32d5",
+    "premises": [
+      "310b52d83d8f58866b96ce929248c4e40fd27acdcdf18edbd5b96db0a5ac1998",
+      "9e1e98c218c4fbdf47c2c9b6309c277712037ad5b0c170000b45b68a9d10c286"
+    ],
+    "pattern": "analogy",
+    "label": "Both architectures let relying communities choose vouchers, so tension is mostly architectural",
+    "confidence": {
+      "level": 0.6,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "rebutting",
+        "description": "Architecture embeds values: putting vouching under the identifier (cert chain) makes the voucher a precondition of having an identifier at all, whereas a credential beside a DID lets the person exist and leave vouchers independently. Differences in revocation, liability and trust-root governance are therefore the value disagreement (autonomy vs. institutional control), not a residue of it.",
+        "status": "active",
+        "response": null
+      }
+    ],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797277970.4075034,
+    "id": "93391a6399b641ad280b23e672976dfda148b36e62287ed473dfa4f131f3271a"
+  },
+  {
+    "conclusion": "d4e6e4e0447e1d41f57751bc5f080c10fc649d2bf6d52747a4ff35a85aeb1794",
+    "premises": [
+      "588b188b538b98fea7f289977cee66e6c5bfde19f782a5766c9d34280014c0ae",
+      "8ad9366293c3f3a5c62e8c6011e0c008404e15c0c167c6791803c1c7b9ac32d5",
+      "3d5982a05430553be8f155df2eefca6f2d6ae9b5d33c8a42f759ae45421a61ec"
+    ],
+    "pattern": "modus_ponens",
+    "label": "Complementary strengths + non-value-based tension + cheap test => joint approach worth exploring",
+    "confidence": {
+      "level": 0.6,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "undercutting",
+        "description": "A low-stakes membership-card pilot has weak adversarial pressure: IDQA's stated value is holding hidden bad actors to account, which a pilot with no incentive to cheat cannot exercise. Success may show interoperability and goodwill but say little about whether accountability survives separation from the X.509 chain, so the pilot's evidential link to the thesis is thin.",
+        "status": "active",
+        "response": null
+      }
+    ],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797277973.955416,
+    "id": "ed112b2d9432ba2bfee959334d94a74d2a51197aec0b010d02913d9a1a2f0090"
+  }
+]

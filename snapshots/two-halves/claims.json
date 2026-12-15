@@ -1,0 +1,552 @@
+[
+  {
+    "subject": "DIF-and-Osmio",
+    "predicate": "can-jointly-solve",
+    "object": "trusted-digital-identity",
+    "confidence": {
+      "level": 0.65,
+      "decomposition": null
+    },
+    "modality": "normative",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [
+      "35e1a80d9e7191b6dd0a3418e5842eda50bc5ec89a1325fb14cf162b34c08e32",
+      "a87d80497b9905803cdc0c57b00485f45be6c0c6ae43c49fcd1e26f44cc0c18a",
+      "299c2dacd37fa8f9733753102b14a252f4ab42629ce2938ea43636059f0fe458"
+    ],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "superseded",
+    "killed_by": "d4e6e4e0447e1d41f57751bc5f080c10fc649d2bf6d52747a4ff35a85aeb1794",
+    "notes": "Trusted digital identity is two halves of one problem, and DIF and Osmio each hold one half. Half one is the identifier: a key the person controls that proves continuity (\"same person as last time\"); it needs no authority, and DIDs/KERI solve it. Half two is assurance: an accountable party who checked that the person is real and stands behind that check; it always needs a believed voucher and cannot be decentralized away, only made plural, accountable and leavable. DIF's strength is the open identifier layer and the practice of building acceptance between groups; Osmio's strength is accountable, graded vouching (IDQA) designed to hold hidden bad actors to account. Their apparent conflict (X.509 federated vs decentralized) is mostly about where vouching attaches \u2014 under the identifier as a certificate chain, or beside it as a credential on a DID \u2014 not about values, because in both designs each relying community chooses whether to accept the voucher. So the two halves can be joined: Osmio-style vouching issued as credentials on DIDs, developed in the open at DIF and tested first on a small real use case such as the DIF membership card.",
+    "created_at": 1797276996.9107153,
+    "id": "4db0dfdbd0cc79effb4eb75c698e9817cbd66ebcce8c748d0b568ff917dc84c6"
+  },
+  {
+    "subject": "key-controlled-identifier",
+    "predicate": "provides-without-authority",
+    "object": "continuity-of-identity",
+    "confidence": {
+      "level": 0.85,
+      "decomposition": null
+    },
+    "modality": "analytic",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Half one: a person-controlled key (DID/KERI) proves 'same controller as last time' without any authority; DIDs and KERI solve this.",
+    "created_at": 1797276999.5860424,
+    "id": "8f719c1405a0fc65c90838a31db4c64768386f6f7bed0ebed245aff4620e8539"
+  },
+  {
+    "subject": "identity-assurance",
+    "predicate": "irreducibly-requires",
+    "object": "believed-accountable-voucher",
+    "confidence": {
+      "level": 0.8,
+      "decomposition": null
+    },
+    "modality": "analytic",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Half two: assurance that a person is real requires an accountable party who checked and stands behind it; it cannot be decentralized away, only made plural, accountable and leavable.",
+    "created_at": 1797277001.3353925,
+    "id": "aa6ce211e07fc201681b802f40d09e49879a585eaa28ba24dbe3413eb72bd637"
+  },
+  {
+    "subject": "DIF-and-Osmio",
+    "predicate": "hold-complementary-strengths-in",
+    "object": "identifier-and-assurance-halves",
+    "confidence": {
+      "level": 0.7,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "DIF's strength: open identifier layer and cross-group acceptance practice. Osmio's strength: accountable, graded vouching (IDQA) designed to hold hidden bad actors to account.",
+    "created_at": 1797277003.190972,
+    "id": "61553bf0fb4884c31f372126cb9b155d00639f9f5318a80f89dc92f355ed53f3"
+  },
+  {
+    "subject": "X509-vs-decentralized-conflict",
+    "predicate": "is-mainly-about",
+    "object": "where-vouching-attaches-not-values",
+    "confidence": {
+      "level": 0.6,
+      "decomposition": null
+    },
+    "modality": "analytic",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "The apparent conflict is about whether vouching sits under the identifier (cert chain) or beside it (credential on a DID); in both, each relying community chooses whether to accept the voucher.",
+    "created_at": 1797277005.038459,
+    "id": "071bbadbf2b572919b540c212a68b272ddc8763ad13e6aa65ee9021842514e0e"
+  },
+  {
+    "subject": "osmio-vouching-as-DID-credentials",
+    "predicate": "is-feasible-pilotable-via",
+    "object": "DIF-membership-card",
+    "confidence": {
+      "level": 0.6,
+      "decomposition": null
+    },
+    "modality": "normative",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Osmio-style graded vouching can be expressed as verifiable credentials issued to DIDs, developed openly at DIF, and piloted on a small real use case like the DIF membership card.",
+    "created_at": 1797277006.941715,
+    "id": "bdc4fa2d584ec9c7cc6a9cd31f50c8fcae3347c7c08cc156fc1bf6cfdfed8e86"
+  },
+  {
+    "subject": "osmio-IDQA",
+    "predicate": "is-separable-from",
+    "object": "X509-certificate-chain",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumes IDQA's grading and accountability mechanisms don't depend essentially on hierarchical certificate chains (e.g. revocation, liability binding) and survive translation into VCs.",
+    "created_at": 1797277038.8698978,
+    "id": "35e1a80d9e7191b6dd0a3418e5842eda50bc5ec89a1325fb14cf162b34c08e32"
+  },
+  {
+    "subject": "DIF-and-Osmio-communities",
+    "predicate": "are-willing-to",
+    "object": "collaborate-in-open-process",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumes both organizations have the incentives and governance alignment to co-develop rather than compete.",
+    "created_at": 1797277040.5382333,
+    "id": "a87d80497b9905803cdc0c57b00485f45be6c0c6ae43c49fcd1e26f44cc0c18a"
+  },
+  {
+    "subject": "small-pilot-results",
+    "predicate": "generalize-to",
+    "object": "high-stakes-identity-use-cases",
+    "confidence": {
+      "level": 0.45,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumes a low-stakes membership card pilot yields lessons relevant to adversarial, regulated identity contexts.",
+    "created_at": 1797277042.1419153,
+    "id": "299c2dacd37fa8f9733753102b14a252f4ab42629ce2938ea43636059f0fe458"
+  },
+  {
+    "subject": "trusted-digital-identity",
+    "predicate": "warrants-exploring",
+    "object": "joint-DIF-Osmio-graded-vouching-on-DIDs",
+    "confidence": {
+      "level": 0.6,
+      "decomposition": null
+    },
+    "modality": "normative",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [
+      "1744b1ae3794149006558239e60f1290f7733eb3017d0b98d34c7a2a7e09d337",
+      "d72fe9b5d790e7d8946852fee1968b4d66bd33908a59868fade16be51fbe1992",
+      "704b3b9350e7c4cbdb1f6774e6a30ed93ced3467210acabae2d182f59c95d402"
+    ],
+    "is_root": true,
+    "previous_version": "4db0dfdbd0cc79effb4eb75c698e9817cbd66ebcce8c748d0b568ff917dc84c6",
+    "version_meta": {
+      "rationale": "The analysis marks the argument as ATMS-defeated. It rests on three unsupported assumptions: that IDQA can be separated from X.509, that the two communities are willing to collaborate, and that pilot results generalise. It also contains a high-risk claim with no evidence: that DIF and Osmio hold complementary halves. The refined thesis keeps the core idea: identity splits into continuity plus assurance, assurance needs accountable vouchers that are plural and leavable rather than decentralised away, the conflict is mainly about where vouching attaches, and Osmio-style credentials on DIDs should be piloted at DIF. The unsupported assumptions now appear as explicit conditions rather than hidden premises. The complementarity claim is softened to a hypothesis. The pilot is limited to testing feasibility and willingness to collaborate, not proving high-stakes use. The 'not about values' claim keeps its supported core (each relying community chooses whom to accept) and admits remaining differences, which makes it harder to dismiss."
+    },
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Trusted digital identity can usefully be analysed as two linked problems, and DIF and Osmio appear to have strengths that line up with them, though this mapping is still a hypothesis that needs testing. The first problem is the identifier: a key the person controls, which proves continuity ('same controller as last time'). It needs no central authority, and DIDs and KERI largely solve it, though recovery and rotation still depend on social or institutional support. The second problem is assurance: an accountable party checked that the person is real and stands behind that check. This always needs a voucher that relying parties believe in. It cannot be decentralised away, but it can be made plural, accountable and leavable. DIF's apparent strength is the open identifier layer and building acceptance between groups. Osmio's apparent strength is graded, accountable vouching (IDQA), designed to hold hidden bad actors to account. The tension between X.509 federation and decentralised identity is partly architectural: does vouching sit under the identifier as a certificate chain, or beside it as a credential on a DID? In both designs each relying community still decides which vouchers to accept, so the disagreement is not mainly about values. Some real differences remain, such as revocation, liability and who governs the trust roots. A joint approach is therefore worth exploring, not assumed: Osmio-style graded vouching expressed as verifiable credentials on DIDs, developed openly at DIF. That depends on two things not yet shown. IDQA's assurance grading and accountability must be separable from its X.509 chain, and both communities must commit to an open joint process. A small, low-stakes pilot such as the DIF membership card could test whether the approach works technically and whether the parties actually collaborate. Its results would not by themselves prove the model for high-stakes identity uses.",
+    "created_at": 1797277933.040593,
+    "id": "d4e6e4e0447e1d41f57751bc5f080c10fc649d2bf6d52747a4ff35a85aeb1794"
+  },
+  {
+    "subject": "identifier-problem",
+    "predicate": "largely-solved-by",
+    "object": "DIDs-and-KERI-without-central-authority",
+    "confidence": {
+      "level": 0.75,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Controller-held keys prove continuity ('same controller as last time') without a central authority; DIDs and KERI largely solve this, though key recovery and rotation still rely on social or institutional support.",
+    "created_at": 1797277935.6761932,
+    "id": "19cf8a672e39574a8ffa842e4c8445c3408c453caa0a1aac97c9f8b8f4326c2b"
+  },
+  {
+    "subject": "assurance-problem",
+    "predicate": "requires",
+    "object": "accountable-voucher-trusted-by-relying-parties",
+    "confidence": {
+      "level": 0.8,
+      "decomposition": null
+    },
+    "modality": "analytic",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assurance (someone checked the person is real and stands behind it) always needs a voucher relying parties believe; it cannot be decentralised away but can be plural, accountable and leavable.",
+    "created_at": 1797277937.4717352,
+    "id": "9e1e98c218c4fbdf47c2c9b6309c277712037ad5b0c170000b45b68a9d10c286"
+  },
+  {
+    "subject": "DIF-and-Osmio-strengths",
+    "predicate": "map-onto",
+    "object": "identifier-and-assurance-problems-respectively",
+    "confidence": {
+      "level": 0.6,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "DIF's apparent strength: open identifier layer and cross-community acceptance. Osmio's apparent strength: graded, accountable vouching (IDQA) designed to hold hidden bad actors to account. Mapping is a hypothesis.",
+    "created_at": 1797277939.4725094,
+    "id": "588b188b538b98fea7f289977cee66e6c5bfde19f782a5766c9d34280014c0ae"
+  },
+  {
+    "subject": "X509-vs-decentralised-identity-tension",
+    "predicate": "is-mainly",
+    "object": "architectural-not-value-disagreement",
+    "confidence": {
+      "level": 0.6,
+      "decomposition": null
+    },
+    "modality": "analytic",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Question is whether vouching sits under the identifier (cert chain) or beside it (VC on a DID); in both, each relying community chooses which vouchers to accept. Real residual differences: revocation, liability, trust-root governance.",
+    "created_at": 1797277941.5208905,
+    "id": "8ad9366293c3f3a5c62e8c6011e0c008404e15c0c167c6791803c1c7b9ac32d5"
+  },
+  {
+    "subject": "low-stakes-pilot-DIF-membership-card",
+    "predicate": "can-test",
+    "object": "technical-feasibility-and-collaboration",
+    "confidence": {
+      "level": 0.7,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "A small pilot could test whether the approach works technically and whether parties actually collaborate, but would not by itself validate high-stakes uses.",
+    "created_at": 1797277943.1746893,
+    "id": "3d5982a05430553be8f155df2eefca6f2d6ae9b5d33c8a42f759ae45421a61ec"
+  },
+  {
+    "subject": "IDQA-grading-and-accountability",
+    "predicate": "is-separable-from",
+    "object": "X509-certificate-chain",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumption: IDQA's assurance grades and accountability mechanisms can be expressed as VCs on DIDs without losing their force. Not yet shown.",
+    "created_at": 1797277954.5892034,
+    "id": "1744b1ae3794149006558239e60f1290f7733eb3017d0b98d34c7a2a7e09d337"
+  },
+  {
+    "subject": "DIF-and-Osmio-communities",
+    "predicate": "will-commit-to",
+    "object": "open-joint-development-process",
+    "confidence": {
+      "level": 0.45,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumption: both communities will actually commit to an open joint process at DIF. Not yet shown.",
+    "created_at": 1797277956.1448128,
+    "id": "d72fe9b5d790e7d8946852fee1968b4d66bd33908a59868fade16be51fbe1992"
+  },
+  {
+    "subject": "two-problem-decomposition",
+    "predicate": "captures",
+    "object": "essential-structure-of-trusted-identity",
+    "confidence": {
+      "level": 0.55,
+      "decomposition": null
+    },
+    "modality": "analytic",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumption: identifier vs assurance is a useful, roughly clean separation (not omitting e.g. privacy/selective disclosure, binding of person to key, or authorisation as distinct problems).",
+    "created_at": 1797277958.0417097,
+    "id": "704b3b9350e7c4cbdb1f6774e6a30ed93ced3467210acabae2d182f59c95d402"
+  }
+]

@@ -1,0 +1,138 @@
+[
+  {
+    "title": "DID and KERI specifications support self-certifying identifiers",
+    "description": "W3C DID Core and the KERI specification describe identifiers derived from controller-held keys, with key rotation and event logs that allow verifiers to confirm continuity of control without a registry authority.",
+    "evidence_type": "document",
+    "source": "Public W3C DID and KERI specification documents (general description, not a specific verified citation)",
+    "reliability": 0.85,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797277009.6747057,
+    "id": "b8ba52fa96b7de0b480a646846325fed8302547b865bbd42c236b6fef99c9fb3"
+  },
+  {
+    "title": "Sybil-resistance results imply need for external attestation",
+    "description": "Distributed-systems literature on Sybil attacks holds that without a trusted party or costly resource binding, a system cannot prevent one entity from presenting many identities; proving 'a real, unique person' therefore requires some vouching or resource cost.",
+    "evidence_type": "document",
+    "source": "General body of Sybil-attack research in distributed systems (described, not a verified citation)",
+    "reliability": 0.8,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797277011.8788493,
+    "id": "b69619ee106d9e52f734825acb95259d088b2a68ac51a24067239ec8da6937fd"
+  },
+  {
+    "title": "Verifiable Credentials data model supports issuer-signed claims about DID subjects",
+    "description": "The W3C VC data model allows any issuer to sign claims (including assurance levels) about a DID subject; verifiers decide which issuers to trust, mirroring relying-party trust-anchor choice in X.509.",
+    "evidence_type": "document",
+    "source": "W3C Verifiable Credentials specification (general description)",
+    "reliability": 0.85,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797277013.6300173,
+    "id": "562641ea7354ba99cd7f2a5ac89675e9d90dac3cf65ec4a44dff73c3049fa3f6"
+  },
+  {
+    "title": "Relying parties choose trust anchors in X.509 deployments",
+    "description": "In practice, browsers, OSes and federations each maintain their own root stores and can drop CAs (e.g. well-known CA distrust events), showing relying communities choose which vouchers to accept even under hierarchical PKI.",
+    "evidence_type": "observation",
+    "source": "Observed behavior of web PKI root programs (described, not a specific citation)",
+    "reliability": 0.8,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797277015.6296947,
+    "id": "03818c2603621bdebcdcf66a3fcf5123f1f3b7aa0148ac148f08de97328ee88e"
+  },
+  {
+    "title": "DID and KERI specifications provide controller-held, rotatable identifiers",
+    "description": "Published W3C DID Core and KERI specifications define identifiers bound to controller keys with pre-rotation/rotation mechanisms; they do not address real-world identity proofing, and recovery after full key loss typically relies on guardians, custodians or institutions.",
+    "evidence_type": "document",
+    "source": "Public standards documents for DIDs and KERI (general description; not a verified citation)",
+    "reliability": 0.8,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797277946.1897678,
+    "id": "534958c3b05577fe91d2cde8f9c6659c255fb5d282e4eac0451de532f1773ed2"
+  },
+  {
+    "title": "Existing identity assurance frameworks rely on accountable proofing parties",
+    "description": "Government and industry assurance frameworks (levels of assurance for identity proofing) consistently place liability and accountability on identified proofing/issuing parties, and relying parties choose which issuers to trust \u2014 in both PKI and VC ecosystems.",
+    "evidence_type": "document",
+    "source": "General knowledge of national and sector identity assurance frameworks (unverified description)",
+    "reliability": 0.75,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797277948.2953374,
+    "id": "e7bc0b3750ff1e6f7a72bcf626391e04623a66a1cb67cc7c593000f5e780444d"
+  },
+  {
+    "title": "Organisational focus of DIF and Osmio (public materials)",
+    "description": "DIF's public working groups focus on identifiers, interoperability and cross-community specs; Osmio's public materials describe IDQA as graded identity assurance with accountability, anchored in an X.509 chain. Characterisation based on self-description, not independent assessment.",
+    "evidence_type": "testimony",
+    "source": "Self-descriptions by the organisations (unverified; needs attach_source)",
+    "reliability": 0.55,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797277950.521148,
+    "id": "b9c0aa390a54aab401977d86ba5abd2a88a257dc86c44ac356a12ce8db22c7b5"
+  },
+  {
+    "title": "Trust-list / trust-registry pattern recurs in both PKI federation and VC ecosystems",
+    "description": "Both X.509 federations (trust anchor lists, bridge CAs) and VC ecosystems (trust registries, issuer lists) let each relying community decide which issuers to accept, suggesting structural convergence with differences in revocation and governance mechanics.",
+    "evidence_type": "observation",
+    "source": "Observed design patterns across PKI and VC deployments (general description)",
+    "reliability": 0.7,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797277952.7864642,
+    "id": "310b52d83d8f58866b96ce929248c4e40fd27acdcdf18edbd5b96db0a5ac1998"
+  }
+]

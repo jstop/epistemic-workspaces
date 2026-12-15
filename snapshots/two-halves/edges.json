@@ -1,0 +1,10 @@
+[
+  {
+    "from_id": "d4e6e4e0447e1d41f57751bc5f080c10fc649d2bf6d52747a4ff35a85aeb1794",
+    "rel": "supersedes",
+    "to": "4db0dfdbd0cc79effb4eb75c698e9817cbd66ebcce8c748d0b568ff917dc84c6",
+    "notes": "The analysis marks the argument as ATMS-defeated. It rests on three unsupported assumptions: that IDQA can be separated from X.509, that the two communities are willing to collaborate, and that pilot results generalise. It also contains a high-risk claim with no evidence: that DIF and Osmio hold complementary halves. The refined thesis keeps the core idea: identity splits into continuity plus assurance, assurance needs accountable vouchers that are plural and leavable rather than decentralised away, the conflict is mainly about where vouching attaches, and Osmio-style credentials on DIDs should be piloted at DIF. The unsupported assumptions now appear as explicit conditions rather than hidden premises. The complementarity claim is softened to a hypothesis. The pilot is limited to testing feasibility and willingness to collaborate, not proving high-stakes use. The 'not about values' claim keeps its supported core (each relying community chooses whom to accept) and admits remaining differences, which makes it harder to dismiss.",
+    "created_at": 1797277995.9109023,
+    "id": "16a85e16d8e17b3279d20f64fffbc8d624feae69bc147bd2fc1a52062361afee"
+  }
+]
