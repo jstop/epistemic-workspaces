@@ -24,8 +24,8 @@
 ## Known Objections
 
 ### Unresolved
-- [undercutting] The pluralistic authority model may be unstable equilibrium: competitive dynamics, network effects, and power asymmetries tend to produce consolidation toward monopoly or oligopoly (as seen with the dominance of a few CAs like Let's Encrypt and DigiCert, or the concentration of DNS authority). The thesis's normative preference for plurality may not survive contact with market and political reality, making the prescription aspirational rather than architecturally achievable. The argument from analogy to Web PKI may actually demonstrate convergence toward concentration, not sustained pluralism. *(on: Best explanation for trustworthy commons identity: governed authorities in pluralistic ecosystem)*
 - [rebutting] Emerging decentralized identity primitives may solve the Sybil problem without central authority. Proof-of-personhood protocols (e.g., Worldcoin's iris scanning, Gitcoin Passport's composable stamps, social graph-based verification) attempt to establish unique humanness without a traditional trust authority. If these mature, the claim that full decentralization 'destroys' the basis for trust may be too strong — it may merely make trust harder to establish, not impossible. The confidence gap between decentralized and centralized approaches may narrow. *(on: Without accountable authority, Sybil and attestation problems become unsolvable)*
+- [undercutting] The pluralistic authority model may be unstable equilibrium: competitive dynamics, network effects, and power asymmetries tend to produce consolidation toward monopoly or oligopoly (as seen with the dominance of a few CAs like Let's Encrypt and DigiCert, or the concentration of DNS authority). The thesis's normative preference for plurality may not survive contact with market and political reality, making the prescription aspirational rather than architecturally achievable. The argument from analogy to Web PKI may actually demonstrate convergence toward concentration, not sustained pluralism. *(on: Best explanation for trustworthy commons identity: governed authorities in pluralistic ecosystem)*
 
 ## Assumptions
 
@@ -41,13 +41,19 @@
 
 ## What Would Change My Mind
 
-- If the pluralistic authority model may be unstable equilibrium: competitive dynamics, network effects, and power asymmetries tend to produce consolidation toward monopoly or oligopoly (as seen with the dominance of a few cas like let's encrypt and digicert, or the concentration of dns authority). the thesis's normative preference for plurality may not survive contact with market and political reality, making the prescription aspirational rather than architecturally achievable. the argument from analogy to web pki may actually demonstrate convergence toward concentration, not sustained pluralism.
 - If emerging decentralized identity primitives may solve the sybil problem without central authority. proof-of-personhood protocols (e.g., worldcoin's iris scanning, gitcoin passport's composable stamps, social graph-based verification) attempt to establish unique humanness without a traditional trust authority. if these mature, the claim that full decentralization 'destroys' the basis for trust may be too strong — it may merely make trust harder to establish, not impossible. the confidence gap between decentralized and centralized approaches may narrow.
+- If the pluralistic authority model may be unstable equilibrium: competitive dynamics, network effects, and power asymmetries tend to produce consolidation toward monopoly or oligopoly (as seen with the dominance of a few cas like let's encrypt and digicert, or the concentration of dns authority). the thesis's normative preference for plurality may not survive contact with market and political reality, making the prescription aspirational rather than architecturally achievable. the argument from analogy to web pki may actually demonstrate convergence toward concentration, not sustained pluralism.
+
+## ⚠ Conjunction Warning
+
+The thesis rests on a **independent** argument over **5 all-required premises**. Their **product (premises only, before objections) = 5%** — gated by the two weakest links: 'full-decentralization destroys basis-for-identity-trust' (19%) and 'trust requires accountable-institutional-anchor' (66%) — not the average of 62%. (See the advisory derived estimate below for the figure after objections.)
 
 ## Confidence Assessment
 
-- **Thesis confidence:** 68%
+- **Thesis confidence (of record):** 68%
+- **Derived estimate (advisory, experimental):** 0% — propagated bottom-up (support × objections); a diagnostic, not authoritative
 - **Average argument strength:** 69%
 - **Claims with support:** 5/9
 - **Active defeaters:** 2
 - **Overall status:** defeated
+- **Evidence provenance:** 0 recorded, 4 **asserted (unverified)**

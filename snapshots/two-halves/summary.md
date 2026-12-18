@@ -21,8 +21,8 @@
 
 ### Unresolved
 - [undercutting] A low-stakes membership-card pilot has weak adversarial pressure: IDQA's stated value is holding hidden bad actors to account, which a pilot with no incentive to cheat cannot exercise. Success may show interoperability and goodwill but say little about whether accountability survives separation from the X.509 chain, so the pilot's evidential link to the thesis is thin. *(on: Complementary strengths + non-value-based tension + cheap test => joint approach worth exploring)*
-- [rebutting] Architecture embeds values: putting vouching under the identifier (cert chain) makes the voucher a precondition of having an identifier at all, whereas a credential beside a DID lets the person exist and leave vouchers independently. Differences in revocation, liability and trust-root governance are therefore the value disagreement (autonomy vs. institutional control), not a residue of it. *(on: Both architectures let relying communities choose vouchers, so tension is mostly architectural)*
 - [undermining] The strength characterisations rest largely on the organisations' self-descriptions; DIF also hosts assurance/credential work and Osmio's grading may be tightly coupled to its PKI, so the clean one-to-one mapping may be an artefact of framing. *(on: Organisational focus aligns with the two problems)*
+- [rebutting] Architecture embeds values: putting vouching under the identifier (cert chain) makes the voucher a precondition of having an identifier at all, whereas a credential beside a DID lets the person exist and leave vouchers independently. Differences in revocation, liability and trust-root governance are therefore the value disagreement (autonomy vs. institutional control), not a residue of it. *(on: Both architectures let relying communities choose vouchers, so tension is mostly architectural)*
 
 ## Assumptions
 
@@ -41,8 +41,8 @@
 ## What Would Change My Mind
 
 - If a low-stakes membership-card pilot has weak adversarial pressure: idqa's stated value is holding hidden bad actors to account, which a pilot with no incentive to cheat cannot exercise. success may show interoperability and goodwill but say little about whether accountability survives separation from the x.509 chain, so the pilot's evidential link to the thesis is thin.
-- If architecture embeds values: putting vouching under the identifier (cert chain) makes the voucher a precondition of having an identifier at all, whereas a credential beside a did lets the person exist and leave vouchers independently. differences in revocation, liability and trust-root governance are therefore the value disagreement (autonomy vs. institutional control), not a residue of it.
 - If the strength characterisations rest largely on the organisations' self-descriptions; dif also hosts assurance/credential work and osmio's grading may be tightly coupled to its pki, so the clean one-to-one mapping may be an artefact of framing.
+- If architecture embeds values: putting vouching under the identifier (cert chain) makes the voucher a precondition of having an identifier at all, whereas a credential beside a did lets the person exist and leave vouchers independently. differences in revocation, liability and trust-root governance are therefore the value disagreement (autonomy vs. institutional control), not a residue of it.
 
 ## ⚠ Conjunction Warning
 

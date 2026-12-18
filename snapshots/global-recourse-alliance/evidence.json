@@ -1,0 +1,70 @@
+[
+  {
+    "title": "Analogous guarantee and resolution schemes in finance",
+    "description": "Deposit insurance and resolution authorities exist because firm failure otherwise leaves claimants without a counterparty; designated backstops make obligations survive the issuer.",
+    "evidence_type": "document",
+    "source": "General description of financial-sector resolution and deposit guarantee practice (unverified)",
+    "reliability": 0.75,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797532631.4688482,
+    "id": "2f593d6503e83d5643572831809846ab95891de44552fd22709636b6bd4cb0de"
+  },
+  {
+    "title": "Shut-down digital services stranding users",
+    "description": "Reports of discontinued digital identity, credential or account services where users lost access or could not correct records, with no successor body handling complaints.",
+    "evidence_type": "observation",
+    "source": "Pattern described in tech-policy reporting and civil-society commentary (unverified, no specific citation)",
+    "reliability": 0.6,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797532633.5069716,
+    "id": "f03023b171b8f8e6f2ce1b3d97e3b0d80a4a8f87965f669b450b2dcd6ede06be"
+  },
+  {
+    "title": "Jurisdictional limits of national ombudsmen and regulators",
+    "description": "Data protection authorities and ombudsmen generally act within territorial mandates; cross-border cooperation mechanisms exist but are often slow and uneven in outcomes.",
+    "evidence_type": "document",
+    "source": "General knowledge of cross-border data protection enforcement experience (unverified)",
+    "reliability": 0.7,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797532635.3162568,
+    "id": "cbdecaa50225ba2aadd6f41fd6bea3086558e8c62768864660e412cbad116d06"
+  },
+  {
+    "title": "Regulatory capture of standing international bodies",
+    "description": "Political-economy literature documents that centralized standing regulators can be captured by dominant industry members, while polycentric arrangements diffuse but do not eliminate capture.",
+    "evidence_type": "testimony",
+    "source": "General scholarly literature on regulatory capture and polycentric governance (unverified)",
+    "reliability": 0.65,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797532637.116024,
+    "id": "73086c658bb1891774ac5666c64002d8dc1536718d316c828762d7926fb88a01"
+  }
+]

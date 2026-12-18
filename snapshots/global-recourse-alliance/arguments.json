@@ -1,0 +1,155 @@
+[
+  {
+    "conclusion": "684bffec42eb26e704ada3f098217c5e9aca1e453c4fa191130eb8514c4ad579",
+    "premises": [
+      "2f593d6503e83d5643572831809846ab95891de44552fd22709636b6bd4cb0de"
+    ],
+    "pattern": "analogy",
+    "label": "Like financial backstops, remedy promises require obligations that survive issuer exit",
+    "confidence": {
+      "level": 0.72,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797532640.1435525,
+    "id": "3a592f87e688d090af5ea03bdd34843cb50dc006dce922d0454a8e2c2da38e79"
+  },
+  {
+    "conclusion": "017dcd29acb724c063574c898eda41bf6c82ef53f42e0e30178f18b5de2a9a2b",
+    "premises": [
+      "f03023b171b8f8e6f2ce1b3d97e3b0d80a4a8f87965f669b450b2dcd6ede06be"
+    ],
+    "pattern": "induction",
+    "label": "Observed service shutdowns generalize to orphaned identity cases",
+    "confidence": {
+      "level": 0.62,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797532642.8279796,
+    "id": "524158d44fdb1d4d649ab65defd7070d0b42988145df61bddbb01da63479eb58"
+  },
+  {
+    "conclusion": "2e3770baefe1eeb50fb2f3e7e820bd79c028e5c366d84eef63c8893c0b79d700",
+    "premises": [
+      "cbdecaa50225ba2aadd6f41fd6bea3086558e8c62768864660e412cbad116d06",
+      "017dcd29acb724c063574c898eda41bf6c82ef53f42e0e30178f18b5de2a9a2b"
+    ],
+    "pattern": "abduction",
+    "label": "Territorial mandates plus orphaned cases best explain the recourse gap",
+    "confidence": {
+      "level": 0.6,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "undermining",
+        "description": "The evidence that existing arrangements fail is anecdotal and unverified. Shut-downs of general digital services may not reflect what happens in governed identity trust frameworks, which often already require wind-down plans and successor arrangements.",
+        "status": "active",
+        "response": null
+      }
+    ],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797532646.129521,
+    "id": "f373ad3cab0e075c28b54262bd3e0825568c9c495285001cbab08aecc47b49ad"
+  },
+  {
+    "conclusion": "7bdad1556d02ab1e01ca5c7d6ed5e353c8e5768e3c321ecbbde05b41acd7ae5e",
+    "premises": [
+      "017dcd29acb724c063574c898eda41bf6c82ef53f42e0e30178f18b5de2a9a2b",
+      "2f593d6503e83d5643572831809846ab95891de44552fd22709636b6bd4cb0de"
+    ],
+    "pattern": "causal",
+    "label": "A default-taker mandate causally closes the decline-by-all gap",
+    "confidence": {
+      "level": 0.63,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "undercutting",
+        "description": "The financial-backstop analogy fails in a key way: deposit guarantors and resolution authorities have funding, legal compulsion and national enforcement behind them. A voluntary alliance body would have none of these, so \"owning\" a case may not lead to an actual remedy against a departed issuer or an unwilling member.",
+        "status": "active",
+        "response": null
+      }
+    ],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797532649.1780756,
+    "id": "687823cbc064803cc866c112da5184b4dcc89b17f66c7d02a5f9fe97ddcc4d43"
+  },
+  {
+    "conclusion": "bf2ad6e7073495c7701b35d987aa5b40ffe649a3dc11dc6f6e97885ea606012b",
+    "premises": [
+      "73086c658bb1891774ac5666c64002d8dc1536718d316c828762d7926fb88a01"
+    ],
+    "pattern": "abduction",
+    "label": "Capture risk of standing bodies makes the federation alternative the key comparator",
+    "confidence": {
+      "level": 0.7,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797532651.9760916,
+    "id": "02c341d66cea3b402f196f72d85451f58aa49f1be3520c1da66661a71c8dae98"
+  },
+  {
+    "conclusion": "7feb9b1f7ef435ccacfa3b32c5e7752f7d0fdc63e9d948bbc40182241b277806",
+    "premises": [
+      "684bffec42eb26e704ada3f098217c5e9aca1e453c4fa191130eb8514c4ad579",
+      "2e3770baefe1eeb50fb2f3e7e820bd79c028e5c366d84eef63c8893c0b79d700",
+      "7bdad1556d02ab1e01ca5c7d6ed5e353c8e5768e3c321ecbbde05b41acd7ae5e",
+      "ee2989795c3d0062af0644be9f99cc500b7e282db4d279c60e9032f22661f958",
+      "bf2ad6e7073495c7701b35d987aa5b40ffe649a3dc11dc6f6e97885ea606012b"
+    ],
+    "pattern": "modus_ponens",
+    "label": "Duty + recourse gap + effective limited body + federation comparison \u21d2 conditional case for last-resort body",
+    "confidence": {
+      "level": 0.6,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "rebutting",
+        "description": "A federation of existing forums with reciprocal duties (mutual referral obligations, a rotating default-taker rule, peer review) might close the orphaned-case gap without a new central body. Spreading power across many forums lowers capture risk, and the forums already have legitimacy. If so, the standing body's condition is never met.",
+        "status": "active",
+        "response": null
+      }
+    ],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797532658.7875123,
+    "id": "17d385ea7abbcad47a69d5eb3a504bc43ee56f3cdf2b20b08c778fda29cacc5a"
+  }
+]

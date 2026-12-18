@@ -5,6 +5,14 @@
 
 ## Supporting Arguments
 
+### Qualifying argument: the thesis is honest only because it concedes the ledger does real work and bounds its own applicability to cases where replacements succeed
+*Pattern: causal | Confidence: 73%*
+
+- **Claim:** ledger-optional-design is-preferable-only-when replacements-avoid-chokepoints-and-cost-less (80%)
+  - A ledger-optional design is preferable only where the three replacement mechanisms can be built without recreating a chokepoint, and where their combined operational cost is lower than the ledger's per-operation fees, permanent public identifier metadata, and consensus dependency in the authentication path.
+- **Claim:** ledger provides-three-functions-beyond access-control (88%)
+  - A ledger supplies three further functions that a ledger-optional design must replace rather than deny: (1) permissionless discovery of where an identifier's state can be fetched, (2) credential-status availability from infrastructure no participant must operate, and (3) canonical resolution of equivocation when a controller publishes conflicting histories.
+
 ### Core necessity argument: if only per-identifier ordering is required and hash-chained logs provide it, then global consensus (ledger) is not necessary for access control
 *Pattern: modus_ponens | Confidence: 75%*
 
@@ -14,14 +22,6 @@
   - Key state can be verified from a per-identifier hash-chained log with witness receipts rather than from global consensus. The controller is the sole authority over their own key rotation history, so a self-certifying event log anchored by witness co-signatures provides sufficient integrity.
 
 - **Objection [ACTIVE]:** The claim that 'only per-identifier ordering is needed' presupposes that access control decisions never require cross-identifier consistency. But revocation of a delegated authorization (e.g., a group key controlled by an organizational root) may require ordering guarantees across multiple identifiers' histories simultaneously. In delegation-heavy architectures, the single-identifier isolation assumption breaks down, and the gap between 'per-identifier log' and 'global ordering' narrows. This undercuts the inferential link rather than denying the premises outright.
-
-### Qualifying argument: the thesis is honest only because it concedes the ledger does real work and bounds its own applicability to cases where replacements succeed
-*Pattern: causal | Confidence: 73%*
-
-- **Claim:** ledger-optional-design is-preferable-only-when replacements-avoid-chokepoints-and-cost-less (80%)
-  - A ledger-optional design is preferable only where the three replacement mechanisms can be built without recreating a chokepoint, and where their combined operational cost is lower than the ledger's per-operation fees, permanent public identifier metadata, and consensus dependency in the authentication path.
-- **Claim:** ledger provides-three-functions-beyond access-control (88%)
-  - A ledger supplies three further functions that a ledger-optional design must replace rather than deny: (1) permissionless discovery of where an identifier's state can be fetched, (2) credential-status availability from infrastructure no participant must operate, and (3) canonical resolution of equivocation when a controller publishes conflicting histories.
 
 ## Known Objections
 

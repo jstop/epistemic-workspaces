@@ -19,14 +19,19 @@
 - **Claim:** assurance-strength scales-with collateral-and-reputation (55%)
   - If routine enforcement is collateral-and-reputation based, the credible liability per vouch is bounded by posted collateral plus the present value of lost membership, rather than by sovereign coercive power.
 
-- **Objection [ACTIVE]:** Identity fraud is adversarial and its losses are heavy-tailed. The most serious failures (synthetic identities used for large frauds) are exactly the criminal or over-collateral cases sent to the state. If the state handles the cases that matter most, assurance strength still depends on sovereign power at the margin. On top of that, a registrar that fails can exit and rebrand, which weakens the reputational sanction.
+- **Objection [CONCEDED]:** Identity fraud is adversarial and its losses are heavy-tailed. The most serious failures (synthetic identities used for large frauds) are exactly the criminal or over-collateral cases sent to the state. If the state handles the cases that matter most, assurance strength still depends on sovereign power at the margin. On top of that, a registrar that fails can exit and rebrand, which weakens the reputational sanction.
+  - *Conceded:* Conceded on the heavy tail, which matches the prediction made before the test: the biggest identity frauds land in the criminal or over-collateral zone, so at the margin, assurance strength still depends on the state. The rebranding half is answerable by the design itself: registrars are high-assurance members verified in person by the jurisdiction, so a failed registrar can't cheaply reappear under a new name. The thesis narrows: voluntary jurisdictions can enforce liability on their own for routine and mid-sized failures; catastrophic fraud stays a state matter.
 
 ## Known Objections
 
-### Unresolved
-- [undercutting] The slashing analogy doesn't carry over. Double-signing can be proven from cryptographic evidence alone, but a failed identity vouch is a disputed real-world fact that needs human judgment. So forfeiture is only "automatic" after a contestable adjudication, and the escrow is only safe if states don't intervene. *(on: Slashing in staking systems shows escrowed collateral forfeits without courts)*
-- [undermining] Merchant private ordering worked in small, close-knit, repeat-play communities where members knew each other. A large open digital jurisdiction with pseudonymous registrars lacks that density. Its dispute process may also be captured by the registrars who fund it. *(on: Private arbitration in trade communities adjudicates disputes with high compliance)*
+### Conceded (acknowledged limitations)
 - [rebutting] Identity fraud is adversarial and its losses are heavy-tailed. The most serious failures (synthetic identities used for large frauds) are exactly the criminal or over-collateral cases sent to the state. If the state handles the cases that matter most, assurance strength still depends on sovereign power at the margin. On top of that, a registrar that fails can exit and rebrand, which weakens the reputational sanction. *(on: Automatic forfeiture + credible adjudication + reputational exclusion + narrow backstop yield sovereignty-light enforcement)*
+  - *Conceded:* Conceded on the heavy tail, which matches the prediction made before the test: the biggest identity frauds land in the criminal or over-collateral zone, so at the margin, assurance strength still depends on the state. The rebranding half is answerable by the design itself: registrars are high-assurance members verified in person by the jurisdiction, so a failed registrar can't cheaply reappear under a new name. The thesis narrows: voluntary jurisdictions can enforce liability on their own for routine and mid-sized failures; catastrophic fraud stays a state matter.
+- [undercutting] The slashing analogy doesn't carry over. Double-signing can be proven from cryptographic evidence alone, but a failed identity vouch is a disputed real-world fact that needs human judgment. So forfeiture is only "automatic" after a contestable adjudication, and the escrow is only safe if states don't intervene. *(on: Slashing in staking systems shows escrowed collateral forfeits without courts)*
+  - *Conceded:* Conceded. Staking slashing is automatic because double-signing proves itself cryptographically. A failed identity vouch is a disputed real-world fact, so forfeiture can only be automatic after a human judgment, and the escrow sits within reach of some state. The weight of the design moves from collateral to adjudication: who decides a vouch failed, and why their decision is trusted.
+
+### Answered (rebutted)
+- ~~Merchant private ordering worked in small, close-knit, repeat-play communities where members knew each other. A large open digital jurisdiction with pseudonymous registrars lacks that density. Its dispute process may also be captured by the registrars who fund it.~~ — The density that private ordering needs is among the parties being judged, not among all members. In this design registrars are not pseudonymous: they are named, bonded, verified in person, and few relative to members, so they do form a small repeat-play community even if the jurisdiction is large. That matches the merchant-court condition. The capture risk is real but structural, not fatal: fund adjudicators from member and relying-party fees rather than registrar dues, publish every ruling, and let relying parties compare jurisdictions by their dispute record, so a captured court shows up as a worse track record.
 
 ## Assumptions
 
@@ -38,18 +43,11 @@
 
 - **ERROR** (defeated_premise): Argument 'If sanctions are collateral plus membership loss, credible liability is bounded by those, not sovereign power' relies on defeated premise 6d48ff0ac087
 - **ERROR** (defeated_premise): Argument 'Automatic forfeiture + credible adjudication + reputational exclusion + narrow backstop yield sovereignty-light enforcement' relies on defeated premise 6d48ff0ac087
-- **ERROR** (defeated_premise): Argument 'Automatic forfeiture + credible adjudication + reputational exclusion + narrow backstop yield sovereignty-light enforcement' relies on defeated premise 35196ddfef72
 - **ERROR** (defeated_premise): Argument 'Automatic forfeiture + credible adjudication + reputational exclusion + narrow backstop yield sovereignty-light enforcement' relies on defeated premise aff95a1c8fd5
-
-## What Would Change My Mind
-
-- If the slashing analogy doesn't carry over. double-signing can be proven from cryptographic evidence alone, but a failed identity vouch is a disputed real-world fact that needs human judgment. so forfeiture is only "automatic" after a contestable adjudication, and the escrow is only safe if states don't intervene.
-- If merchant private ordering worked in small, close-knit, repeat-play communities where members knew each other. a large open digital jurisdiction with pseudonymous registrars lacks that density. its dispute process may also be captured by the registrars who fund it.
-- If identity fraud is adversarial and its losses are heavy-tailed. the most serious failures (synthetic identities used for large frauds) are exactly the criminal or over-collateral cases sent to the state. if the state handles the cases that matter most, assurance strength still depends on sovereign power at the margin. on top of that, a registrar that fails can exit and rebrand, which weakens the reputational sanction.
 
 ## ⚠ Conjunction Warning
 
-The thesis rests on a **independent** argument over **5 all-required premises**. Their **product (premises only, before objections) = 0%** — gated by the two weakest links: 'assurance-strength scales-with collateral-and-reputation' (0%) and 'private-dispute-process can-reliably-adjudicate failed-vouch-claims' (13%) — not the average of 25%. (See the advisory derived estimate below for the figure after objections.)
+The thesis rests on a **independent** argument over **5 all-required premises**. Their **product (premises only, before objections) = 0%** — gated by the two weakest links: 'assurance-strength scales-with collateral-and-reputation' (0%) and 'pre-posted-collateral enables self-executing-compensation' (17%) — not the average of 31%. (See the advisory derived estimate below for the figure after objections.)
 
 ## Confidence Assessment
 
@@ -57,6 +55,7 @@ The thesis rests on a **independent** argument over **5 all-required premises**.
 - **Derived estimate (advisory, experimental):** 0% — propagated bottom-up (support × objections); a diagnostic, not authoritative
 - **Average argument strength:** 63%
 - **Claims with support:** 6/9
-- **Active defeaters:** 3
+- **Active defeaters:** 0
+- **Conceded defeaters:** 2
 - **Overall status:** defeated
 - **Evidence provenance:** 0 recorded, 4 **asserted (unverified)**

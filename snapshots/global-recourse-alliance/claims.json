@@ -1,0 +1,306 @@
+[
+  {
+    "subject": "global-identity-alliance",
+    "predicate": "should-constitute-conditionally",
+    "object": "limited-body-of-last-resort",
+    "confidence": {
+      "level": 0.62,
+      "decomposition": null
+    },
+    "modality": "normative",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [
+      "380331d516c202f589e405b51155c3041736b2f0cc018a877311dd2e2f01d31f",
+      "53b5524d46f346c7dbac20aecb4bb21f37f41c7d020c7689955735ab68f22a59",
+      "bba97272bf7376b156a1c4f295796b8816ee2892eeb324ff21f675238be827d2"
+    ],
+    "is_root": true,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Where independent identity systems invite reliance across borders and promise affected people a remedy even if an issuer exits, they must assign continuing responsibility for unresolved cases. A global alliance should constitute a standing, publicly accountable body of last resort for cases no member takes, if existing arrangements cannot reliably deliver equivalent recourse. Its delegated powers should cover case assignment, independent review and follow-through on member commitments, with no power to license all issuers or register humanity. The case for this body turns on whether a federation of existing forums with reciprocal duties can perform as well with less risk of capture.",
+    "created_at": 1797532616.5085886,
+    "id": "7feb9b1f7ef435ccacfa3b32c5e7752f7d0fdc63e9d948bbc40182241b277806"
+  },
+  {
+    "subject": "cross-border-identity-systems-promising-remedy",
+    "predicate": "must-assign",
+    "object": "continuing-responsibility-for-unresolved-cases",
+    "confidence": {
+      "level": 0.85,
+      "decomposition": null
+    },
+    "modality": "normative",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "A promise of remedy that lapses when the issuer exits is not a real remedy; inviting cross-border reliance creates obligations that survive the issuer.",
+    "created_at": 1797532619.1421168,
+    "id": "684bffec42eb26e704ada3f098217c5e9aca1e453c4fa191130eb8514c4ad579"
+  },
+  {
+    "subject": "issuer-exit",
+    "predicate": "leaves",
+    "object": "orphaned-cases-no-member-accepts",
+    "confidence": {
+      "level": 0.7,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "When issuers wind down, merge, or lose jurisdiction, some disputes (wrongful revocation, data errors, fraud claims) fall outside any remaining member's mandate or incentive.",
+    "created_at": 1797532621.2152486,
+    "id": "017dcd29acb724c063574c898eda41bf6c82ef53f42e0e30178f18b5de2a9a2b"
+  },
+  {
+    "subject": "existing-arrangements",
+    "predicate": "may-fail-to-deliver",
+    "object": "equivalent-cross-border-recourse",
+    "confidence": {
+      "level": 0.6,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "National regulators, ombudsmen, and trust-framework governance bodies have territorial or membership-bound mandates and inconsistent enforcement, so equivalent recourse is not reliably available across borders.",
+    "created_at": 1797532623.2851598,
+    "id": "2e3770baefe1eeb50fb2f3e7e820bd79c028e5c366d84eef63c8893c0b79d700"
+  },
+  {
+    "subject": "narrowly-delegated-powers",
+    "predicate": "reduce",
+    "object": "overreach-and-surveillance-risk",
+    "confidence": {
+      "level": 0.72,
+      "decomposition": null
+    },
+    "modality": "analytic",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Restricting powers to case assignment, independent review and follow-through, while denying universal licensing or population registration, preserves remedy without creating a global identity authority.",
+    "created_at": 1797532625.1869564,
+    "id": "ee2989795c3d0062af0644be9f99cc500b7e282db4d279c60e9032f22661f958"
+  },
+  {
+    "subject": "federation-of-existing-forums",
+    "predicate": "is-decisive-comparator-for",
+    "object": "standing-body-justification",
+    "confidence": {
+      "level": 0.8,
+      "decomposition": null
+    },
+    "modality": "analytic",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "If a federation with reciprocal duties achieves equivalent recourse with lower capture risk, the standing body is unjustified; the thesis is conditional on this comparison.",
+    "created_at": 1797532627.0356355,
+    "id": "bf2ad6e7073495c7701b35d987aa5b40ffe649a3dc11dc6f6e97885ea606012b"
+  },
+  {
+    "subject": "standing-public-accountable-body",
+    "predicate": "provides",
+    "object": "reliable-last-resort-case-ownership",
+    "confidence": {
+      "level": 0.65,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "A standing body with a default-taker mandate closes the gap where every member can decline, and public accountability makes its performance contestable.",
+    "created_at": 1797532628.7376497,
+    "id": "7bdad1556d02ab1e01ca5c7d6ed5e353c8e5768e3c321ecbbde05b41acd7ae5e"
+  },
+  {
+    "subject": "alliance-members",
+    "predicate": "will-fund-and-comply-with",
+    "object": "last-resort-body-decisions",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumes members will finance the body and honor its case assignments and follow-through demands without hard enforcement powers.",
+    "created_at": 1797532660.589767,
+    "id": "380331d516c202f589e405b51155c3041736b2f0cc018a877311dd2e2f01d31f"
+  },
+  {
+    "subject": "mandate-limits",
+    "predicate": "remain-stable-against",
+    "object": "mission-creep",
+    "confidence": {
+      "level": 0.45,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumes the prohibition on universal licensing and population registration can be held over time despite institutional pressures to expand.",
+    "created_at": 1797532662.2907708,
+    "id": "53b5524d46f346c7dbac20aecb4bb21f37f41c7d020c7689955735ab68f22a59"
+  },
+  {
+    "subject": "recourse-equivalence",
+    "predicate": "is-measurable-enough-to",
+    "object": "compare-institutional-designs",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "modality": "analytic",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumes 'equivalent recourse' and 'capture risk' can be assessed well enough to decide between the standing body and a federation.",
+    "created_at": 1797532663.8427625,
+    "id": "bba97272bf7376b156a1c4f295796b8816ee2892eeb324ff21f675238be827d2"
+  }
+]

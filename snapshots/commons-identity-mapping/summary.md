@@ -18,8 +18,8 @@
 ## Known Objections
 
 ### Unresolved
-- [rebutting] Even if the six patterns are structurally applicable, they may be necessary but insufficient for digital identity governance. Physical commons governance succeeds partly due to social mechanisms absent in digital contexts: face-to-face communication, thick social trust, community-scale reputation, and cultural norms developed over generations. Digital credential systems may require additional patterns not found in Ostrom or Axelrod — such as cryptographic enforcement, automated compliance checking, or regulatory backstops (e.g., eIDAS 2.0) — that substitute for the social substrate commons governance relies on. The thesis's claim of "direct applicability" may therefore overstate what structural pattern transfer alone can achieve. *(on: Since structural isomorphism warrants pattern transfer, and the six named patterns demonstrably map onto concrete credential-system mechanisms, the Ostrom-Axelrod design patterns are directly applicable to digital identity infrastructure)*
 - [undercutting] The structural isomorphism claim may be too coarse-grained. Physical commons involve rivalrous, subtractable resources with slow feedback loops and geographically bounded participants, whereas digital credential systems involve non-rivalrous trust assertions, near-instant propagation, and globally distributed participants. These differences in temporality, rivalrousness, and boundedness may mean the two domains share only surface-level similarity — the cooperation-without-enforcement framing abstracts away precisely the features that determine which governance mechanisms actually work. If the analogy operates at the wrong level of abstraction, the inferred isomorphism does not support pattern transfer. *(on: If commons governance requires structural properties to sustain cooperation without central enforcement, and credential-issuing systems face the same cooperation-without-enforcement challenge, then both domains share the same fundamental structural problem)*
+- [rebutting] Even if the six patterns are structurally applicable, they may be necessary but insufficient for digital identity governance. Physical commons governance succeeds partly due to social mechanisms absent in digital contexts: face-to-face communication, thick social trust, community-scale reputation, and cultural norms developed over generations. Digital credential systems may require additional patterns not found in Ostrom or Axelrod — such as cryptographic enforcement, automated compliance checking, or regulatory backstops (e.g., eIDAS 2.0) — that substitute for the social substrate commons governance relies on. The thesis's claim of "direct applicability" may therefore overstate what structural pattern transfer alone can achieve. *(on: Since structural isomorphism warrants pattern transfer, and the six named patterns demonstrably map onto concrete credential-system mechanisms, the Ostrom-Axelrod design patterns are directly applicable to digital identity infrastructure)*
 
 ## Assumptions
 
@@ -36,13 +36,19 @@
 
 ## What Would Change My Mind
 
-- If even if the six patterns are structurally applicable, they may be necessary but insufficient for digital identity governance. physical commons governance succeeds partly due to social mechanisms absent in digital contexts: face-to-face communication, thick social trust, community-scale reputation, and cultural norms developed over generations. digital credential systems may require additional patterns not found in ostrom or axelrod — such as cryptographic enforcement, automated compliance checking, or regulatory backstops (e.g., eidas 2.0) — that substitute for the social substrate commons governance relies on. the thesis's claim of "direct applicability" may therefore overstate what structural pattern transfer alone can achieve.
 - If the structural isomorphism claim may be too coarse-grained. physical commons involve rivalrous, subtractable resources with slow feedback loops and geographically bounded participants, whereas digital credential systems involve non-rivalrous trust assertions, near-instant propagation, and globally distributed participants. these differences in temporality, rivalrousness, and boundedness may mean the two domains share only surface-level similarity — the cooperation-without-enforcement framing abstracts away precisely the features that determine which governance mechanisms actually work. if the analogy operates at the wrong level of abstraction, the inferred isomorphism does not support pattern transfer.
+- If even if the six patterns are structurally applicable, they may be necessary but insufficient for digital identity governance. physical commons governance succeeds partly due to social mechanisms absent in digital contexts: face-to-face communication, thick social trust, community-scale reputation, and cultural norms developed over generations. digital credential systems may require additional patterns not found in ostrom or axelrod — such as cryptographic enforcement, automated compliance checking, or regulatory backstops (e.g., eidas 2.0) — that substitute for the social substrate commons governance relies on. the thesis's claim of "direct applicability" may therefore overstate what structural pattern transfer alone can achieve.
+
+## ⚠ Conjunction Warning
+
+The thesis rests on a **independent** argument over **2 all-required premises**. Their **product (premises only, before objections) = 0%** — gated by the two weakest links: 'structural-isomorphism-between-domains enables valid-design-pattern-transfer' (0%) and 'six-named-patterns map-onto specific-credential-system-mechanisms' (52%) — not the average of 26%. (See the advisory derived estimate below for the figure after objections.)
 
 ## Confidence Assessment
 
-- **Thesis confidence:** 72%
+- **Thesis confidence (of record):** 72%
+- **Derived estimate (advisory, experimental):** 0% — propagated bottom-up (support × objections); a diagnostic, not authoritative
 - **Average argument strength:** 74%
 - **Claims with support:** 6/9
 - **Active defeaters:** 2
 - **Overall status:** defeated
+- **Evidence provenance:** 0 recorded, 4 **asserted (unverified)**

@@ -17,14 +17,18 @@
 - **Claim:** open-attribution-of-arguments-and-cruxes improves deliberation-quality-and-accountability (65%)
   - Attributing arguments to verified unique persons prevents bot-amplified astroturfing, allows reputation and crux-tracking, and does little harm to independence because arguments, unlike votes, are not the thing a buyer pays for.
 
-- **Objection [ACTIVE]:** Openly attributed arguments and cruxes act as a public signal of how someone will vote. A buyer can pay for, and check, a public argument for option X; in small groups, stated cruxes plus the vote totals can reveal individual votes. Coercion therefore moves into the open channel, and the split-channel design only partly protects independence.
+- **Objection [answered]:** Openly attributed arguments and cruxes act as a public signal of how someone will vote. A buyer can pay for, and check, a public argument for option X; in small groups, stated cruxes plus the vote totals can reveal individual votes. Coercion therefore moves into the open channel, and the split-channel design only partly protects independence.
+  - *Response:* Valid against attribution by name, but attribution can be set at a different level. Arguments can be attributed to "a verified unique person" under a pseudonym that is unique to that deliberation and can't be linked to the person's other identities or across deliberations (the per-context nullifier design from the main thesis). That still blocks sockpuppets and supports crux tracking within the deliberation, but gives a buyer nothing to tie to a real voter. Buying a public argument also isn't buying a vote: the argument is judged on its merits, and the vote stays re-votable. Conceded residual: in very small groups, writing style and stated cruxes can still reveal people, so small deliberations should keep votes and argument summaries separate in time and publish tallies only above a minimum group size.
 
 ## Known Objections
 
-### Unresolved
-- [undercutting] Receipt-freeness only blocks buying that depends on checking how someone voted. Buyers can instead pay for turnout or abstention, rent the whole credential and vote themselves, or watch the voter vote remotely. The secret ballot's historical success relied on supervised polling booths, which online deliberation lacks, so that history may not carry over. *(on: Removing proof of vote removes buyer verification, making buying/coercion unenforceable)*
+### Conceded (acknowledged limitations)
 - [undermining] The 'necessary' part is doubtful: other Sybil-resistance methods, such as sortition from registries, in-person assemblies or stake-weighted schemes, can also provide uniqueness. Personhood credentials are then one way to get uniqueness, not a strict requirement for fairness. *(on: Fairness needs uniqueness and independence; credentials give only uniqueness)*
-- [rebutting] Openly attributed arguments and cruxes act as a public signal of how someone will vote. A buyer can pay for, and check, a public argument for option X; in small groups, stated cruxes plus the vote totals can reveal individual votes. Coercion therefore moves into the open channel, and the split-channel design only partly protects independence. *(on: Split-channel design: attribute arguments openly, keep votes secret and receipt-free, to get both uniqueness and independence)*
+  - *Conceded:* Conceded. Uniqueness is necessary for fair collective decisions; personhood credentials are one way to get it, not the only way. Sortition from registries and in-person assemblies also provide it. Consistent with the main thesis, these all rest on a believed observer: sortition borrows the state's registry, and assemblies observe people directly. A personhood credential is that observation made portable and reusable. Revised claim: fairness requires uniqueness and independence; personhood credentials are the portable way to deliver uniqueness and deliver nothing for independence.
+
+### Answered (rebutted)
+- ~~Openly attributed arguments and cruxes act as a public signal of how someone will vote. A buyer can pay for, and check, a public argument for option X; in small groups, stated cruxes plus the vote totals can reveal individual votes. Coercion therefore moves into the open channel, and the split-channel design only partly protects independence.~~ — Valid against attribution by name, but attribution can be set at a different level. Arguments can be attributed to "a verified unique person" under a pseudonym that is unique to that deliberation and can't be linked to the person's other identities or across deliberations (the per-context nullifier design from the main thesis). That still blocks sockpuppets and supports crux tracking within the deliberation, but gives a buyer nothing to tie to a real voter. Buying a public argument also isn't buying a vote: the argument is judged on its merits, and the vote stays re-votable. Conceded residual: in very small groups, writing style and stated cruxes can still reveal people, so small deliberations should keep votes and argument summaries separate in time and publish tallies only above a minimum group size.
+- ~~Receipt-freeness only blocks buying that depends on checking how someone voted. Buyers can instead pay for turnout or abstention, rent the whole credential and vote themselves, or watch the voter vote remotely. The secret ballot's historical success relied on supervised polling booths, which online deliberation lacks, so that history may not carry over.~~ — Partly answered by re-voting, which is in production use. Estonia's i-voting lets a voter re-vote any number of times with only the last vote counted, and a paper vote overrides the online one, so a buyer or over-the-shoulder coercer can never confirm the final vote. The same answers credential rental: a renter can't know the owner didn't re-vote later. A pilot can copy this: unlimited re-voting until close, a final in-person override, and the number of votes cast kept secret. Conceded residual: paying for abstention still works, and remote voting stays weaker than a supervised booth. Recent research also found re-vote detection through metadata side-channels in Estonia's system, so keeping vote counts secret has to be engineered, not assumed.
 
 ## Assumptions
 
@@ -36,19 +40,12 @@
 ## Unresolved Issues
 
 - **ERROR** (defeated_premise): Argument 'Split-channel design: attribute arguments openly, keep votes secret and receipt-free, to get both uniqueness and independence' relies on defeated premise dda914957aab
-- **ERROR** (defeated_premise): Argument 'Split-channel design: attribute arguments openly, keep votes secret and receipt-free, to get both uniqueness and independence' relies on defeated premise 956a7e5cc59d
 - **HIGH RISK:** HIGH RISK: 'personhood-credentials are-necessary-but-not-sufficient-for fair-collective-decisions' at 70% confidence with 1 supporting arguments, 0 evidence, and 1 downstream dependents
 - **HIGH RISK:** HIGH RISK: 'attribution-and-ballot-secrecy pull-in-opposite-directions within-a-single-decision-channel' at 78% confidence with 0 supporting arguments, 0 evidence, and 1 downstream dependents
 
-## What Would Change My Mind
-
-- If receipt-freeness only blocks buying that depends on checking how someone voted. buyers can instead pay for turnout or abstention, rent the whole credential and vote themselves, or watch the voter vote remotely. the secret ballot's historical success relied on supervised polling booths, which online deliberation lacks, so that history may not carry over.
-- If the 'necessary' part is doubtful: other sybil-resistance methods, such as sortition from registries, in-person assemblies or stake-weighted schemes, can also provide uniqueness. personhood credentials are then one way to get uniqueness, not a strict requirement for fairness.
-- If openly attributed arguments and cruxes act as a public signal of how someone will vote. a buyer can pay for, and check, a public argument for option x; in small groups, stated cruxes plus the vote totals can reveal individual votes. coercion therefore moves into the open channel, and the split-channel design only partly protects independence.
-
 ## ⚠ Conjunction Warning
 
-The thesis rests on a **independent** argument over **4 all-required premises**. Their **product (premises only, before objections) = 1%** — gated by the two weakest links: 'personhood-credentials are-necessary-but-not-sufficient-for fair-collective-decisions' (17%) and 'receipt-free-secret-voting neutralizes enforceable-vote-buying-and-coercion' (20%) — not the average of 42%. (See the advisory derived estimate below for the figure after objections.)
+The thesis rests on a **independent** argument over **4 all-required premises**. Their **product (premises only, before objections) = 5%** — gated by the two weakest links: 'personhood-credentials are-necessary-but-not-sufficient-for fair-collective-decisions' (17%) and 'open-attribution-of-arguments-and-cruxes improves deliberation-quality-and-accountability' (53%) — not the average of 54%. (See the advisory derived estimate below for the figure after objections.)
 
 ## Confidence Assessment
 
@@ -56,6 +53,7 @@ The thesis rests on a **independent** argument over **4 all-required premises**.
 - **Derived estimate (advisory, experimental):** 0% — propagated bottom-up (support × objections); a diagnostic, not authoritative
 - **Average argument strength:** 70%
 - **Claims with support:** 6/10
-- **Active defeaters:** 3
+- **Active defeaters:** 0
+- **Conceded defeaters:** 1
 - **Overall status:** defeated
 - **Evidence provenance:** 0 recorded, 4 **asserted (unverified)**

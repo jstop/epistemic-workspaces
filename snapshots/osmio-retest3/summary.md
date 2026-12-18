@@ -5,20 +5,11 @@
 
 ## Supporting Arguments
 
-### supports: Conferral for the stateless: biometric -> KERI id + commons 
-*Pattern: modus_ponens | Confidence: 55%*
+### supports: Honest form: three DISTINCT problems that share a shape and 
+*Pattern: modus_ponens | Confidence: 80%*
 
-- **Claim:** Conferral for the stateless: biometric -> KERI id + commons attestation -> NGO vouching.   (55%)
-  - Conferral for the stateless: biometric -> KERI id + commons attestation -> NGO vouching.
-
-### supports: PoW's real product is credible neutrality + censorship resis
-*Pattern: modus_ponens | Confidence: 85%*
-
-- **Claim:** PoW's real product is credible neutrality + censorship resistance, sustained as an equilibrium.   (85%)
-  - PoW's real product is credible neutrality + censorship resistance, sustained as an equilibrium.
-
-- **Objection [ACTIVE]:** [edge:refutes] Network-effect re-concentration: identity is a coordination 
-- **Objection [ACTIVE]:** [edge:refutes] Conjunction penalty: entangled links; confidence is the PROD
+- **Claim:** Honest form: three DISTINCT problems that share a shape and often co-occur.   (80%)
+  - Honest form: three DISTINCT problems that share a shape and often co-occur.
 
 ### supports: Relocate, not eliminate, the chokepoint: a user-held credent
 *Pattern: modus_ponens | Confidence: 70%*
@@ -26,11 +17,17 @@
 - **Claim:** Relocate, not eliminate, the chokepoint: a user-held credential means only visible REVOKE.   (70%)
   - Relocate, not eliminate, the chokepoint: a user-held credential means only visible REVOKE.
 
-### supports: Honest form: three DISTINCT problems that share a shape and 
-*Pattern: modus_ponens | Confidence: 80%*
+### supports: The decisive question: legitimate enough to serve people who
+*Pattern: modus_ponens | Confidence: 70%*
 
-- **Claim:** Honest form: three DISTINCT problems that share a shape and often co-occur.   (80%)
-  - Honest form: three DISTINCT problems that share a shape and often co-occur.
+- **Claim:** The decisive question: legitimate enough to serve people who never signed on — the stateless.   (70%)
+  - The decisive question: legitimate enough to serve people who never signed on — the stateless.
+
+### supports: Conferral for the stateless: biometric -> KERI id + commons 
+*Pattern: modus_ponens | Confidence: 55%*
+
+- **Claim:** Conferral for the stateless: biometric -> KERI id + commons attestation -> NGO vouching.   (55%)
+  - Conferral for the stateless: biometric -> KERI id + commons attestation -> NGO vouching.
 
 ### supports: Ostrom's principles map to mechanisms; load-bearing: transpa
 *Pattern: modus_ponens | Confidence: 60%*
@@ -38,26 +35,29 @@
 - **Claim:** Ostrom's principles map to mechanisms; load-bearing: transparency log, separated appeal, cross-jurisdiction quorum.   (60%)
   - Ostrom's principles map to mechanisms; load-bearing: transparency log, separated appeal, cross-jurisdiction quorum.
 
-### supports: The decisive question: legitimate enough to serve people who
-*Pattern: modus_ponens | Confidence: 70%*
-
-- **Claim:** The decisive question: legitimate enough to serve people who never signed on — the stateless.   (70%)
-  - The decisive question: legitimate enough to serve people who never signed on — the stateless.
-
 ### supports: Decentralized PoP does not escape the trust root, it HIDES i
 *Pattern: modus_ponens | Confidence: 70%*
 
 - **Claim:** Decentralized PoP does not escape the trust root, it HIDES it. So: explicit vs hidden.   (70%)
   - Decentralized PoP does not escape the trust root, it HIDES it. So: explicit vs hidden.
 
+### supports: PoW's real product is credible neutrality + censorship resis
+*Pattern: modus_ponens | Confidence: 85%*
+
+- **Claim:** PoW's real product is credible neutrality + censorship resistance, sustained as an equilibrium.   (85%)
+  - PoW's real product is credible neutrality + censorship resistance, sustained as an equilibrium.
+
+- **Objection [ACTIVE]:** Network-effect re-concentration: identity is a coordination 
+- **Objection [ACTIVE]:** Conjunction penalty: entangled links; confidence is the PROD
+
 ## Known Objections
 
 ### Unresolved
-- [rebutting] [edge:refutes] Threshold capture: a cartel or coercing state breaks uniquen *(on: supports: Three-layer architecture: L1 KERI / L2 uniqueness registry c)*
-- [rebutting] [edge:refutes] Demand-side bootstrap: a credential is worth only what relyi *(on: supports: The decisive question: legitimate enough to serve people who)*
-- [rebutting] [edge:refutes] Network-effect re-concentration: identity is a coordination  *(on: supports: PoW's real product is credible neutrality + censorship resis)*
-- [rebutting] [edge:refutes] Conjunction penalty: entangled links; confidence is the PROD *(on: supports: PoW's real product is credible neutrality + censorship resis)*
-- [rebutting] [edge:refutes] Network-effect re-concentration: identity is a coordination  *(on: supports: Compose with KERI, don't compete.)*
+- [rebutting] Demand-side bootstrap: a credential is worth only what relyi *(on: supports: The decisive question: legitimate enough to serve people who)*
+- [rebutting] Network-effect re-concentration: identity is a coordination  *(on: supports: Compose with KERI, don't compete.)*
+- [rebutting] Threshold capture: a cartel or coercing state breaks uniquen *(on: supports: Three-layer architecture: L1 KERI / L2 uniqueness registry c)*
+- [rebutting] Network-effect re-concentration: identity is a coordination  *(on: supports: PoW's real product is credible neutrality + censorship resis)*
+- [rebutting] Conjunction penalty: entangled links; confidence is the PROD *(on: supports: PoW's real product is credible neutrality + censorship resis)*
 
 ## Assumptions
 
@@ -95,11 +95,11 @@
 
 ## What Would Change My Mind
 
-- If [edge:refutes] threshold capture: a cartel or coercing state breaks uniquen
-- If [edge:refutes] demand-side bootstrap: a credential is worth only what relyi
-- If [edge:refutes] network-effect re-concentration: identity is a coordination 
-- If [edge:refutes] conjunction penalty: entangled links; confidence is the prod
-- If [edge:refutes] network-effect re-concentration: identity is a coordination 
+- If demand-side bootstrap: a credential is worth only what relyi
+- If network-effect re-concentration: identity is a coordination 
+- If threshold capture: a cartel or coercing state breaks uniquen
+- If network-effect re-concentration: identity is a coordination 
+- If conjunction penalty: entangled links; confidence is the prod
 
 ## ⚠ Confidence Gap
 

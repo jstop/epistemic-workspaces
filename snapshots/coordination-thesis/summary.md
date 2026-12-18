@@ -26,7 +26,7 @@
 ### Unresolved
 - [rebutting] The thesis's call for incremental validation before civilizational-scale deployment may itself be a form of status quo bias that systematically underweights catastrophic coordination failures. If existential risks from climate change, AI misalignment, or biosecurity require rapid global coordination, and if identity infrastructure is a necessary component of that coordination, then the precautionary approach to identity infrastructure may be less prudent than it appears — effectively trading a known catastrophic risk for caution about a speculative one. The thesis acknowledges this tension but may not adequately resolve it; under some plausible parameterizations of existential risk, the expected value calculation favors faster deployment despite capture and surveillance risks. *(on: Converging argument: trust infrastructure works but global identity faces uncertain severe risks, so incremental validation with balanced risk calculus is warranted)*
 
-### Answered
+### Answered (rebutted)
 - ~~The analogy from domain-specific reputation systems (eBay, credit registries) to a global identity layer may be fundamentally misleading. Domain-specific systems operate within enforceable legal jurisdictions, serve narrow purposes with clear metrics, and allow exit to alternative systems. A global identity layer would operate across jurisdictions with no overarching enforcement authority, serve open-ended purposes subject to scope creep, and — once network effects establish dominance — effectively preclude meaningful exit. The inferential gap between these cases may be so large that domain-specific successes provide essentially no evidence for global-layer feasibility.~~ — Osmio's enrollment ceremony model demonstrates a working implementation of cross-boundary identity verification that doesn't rely on centralized infrastructure, addressing the scalability gap between domain-specific and global systems.
 
 ## Assumptions
@@ -43,10 +43,16 @@
 
 - If the thesis's call for incremental validation before civilizational-scale deployment may itself be a form of status quo bias that systematically underweights catastrophic coordination failures. if existential risks from climate change, ai misalignment, or biosecurity require rapid global coordination, and if identity infrastructure is a necessary component of that coordination, then the precautionary approach to identity infrastructure may be less prudent than it appears — effectively trading a known catastrophic risk for caution about a speculative one. the thesis acknowledges this tension but may not adequately resolve it; under some plausible parameterizations of existential risk, the expected value calculation favors faster deployment despite capture and surveillance risks.
 
+## ⚠ Conjunction Warning
+
+The thesis rests on a **independent** argument over **5 all-required premises**. Their **product (premises only, before objections) = 14%** — gated by the two weakest links: 'identity-systems-with-accountable-anonymity could-create structural-preconditions-for-coordination' (50%) and 'risk-calculus must-weigh deployment-risks-against-coordination-failure-costs' (60%) — not the average of 68%. (See the advisory derived estimate below for the figure after objections.)
+
 ## Confidence Assessment
 
-- **Thesis confidence:** 72%
+- **Thesis confidence (of record):** 72%
+- **Derived estimate (advisory, experimental):** 21% — propagated bottom-up (support × objections); a diagnostic, not authoritative
 - **Average argument strength:** 72%
 - **Claims with support:** 6/9
 - **Active defeaters:** 1
 - **Overall status:** defeated
+- **Evidence provenance:** 0 recorded, 5 **asserted (unverified)**

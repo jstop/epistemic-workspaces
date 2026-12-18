@@ -1,0 +1,132 @@
+[
+  {
+    "conclusion": "1c847dc751efb2a220ec1070c27fd3af3c46c4d2b25136218dc7665aad22ad3e",
+    "premises": [
+      "46d0691e4764808fc57108ac61367dacaea1f257f9c5ffb98c51354ccebfe7a7"
+    ],
+    "pattern": "induction",
+    "label": "Recurring cross-domain transboundary harms indicate persistence",
+    "confidence": {
+      "level": 0.82,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797535675.0569587,
+    "id": "d9363775e021c2a7832820da700650edf39f1b42edcf9b089ccfecfe7aed3c45"
+  },
+  {
+    "conclusion": "3ce0789f99693ae6471c1eb40e858ca28f32a66a0929eb297646e57d96b6f493",
+    "premises": [
+      "6e7c3bf0119a671c7248fe4228a34996ffc3278bfd73063a95b712366b35a585",
+      "ae922ea1165bc0ffc1f70df3b3c6100429d1b9bde929f68ef182abbb45fc87d1"
+    ],
+    "pattern": "abduction",
+    "label": "Treaty gaps persist where polycentric successes are confined to narrow, low-distributional-conflict problems",
+    "confidence": {
+      "level": 0.58,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "rebutting",
+        "description": "Polycentric sufficiency counterargument: failures of treaties stem from lack of political will and distributional conflict, not institutional form. A standing institution would face the same veto players; meanwhile polycentric systems offer redundancy, experimentation and local fit (Ostrom). Gaps may be better closed by reforming/linking existing regimes (e.g., adding standing and remedy mechanisms to existing IOs) than by constituting new ones.",
+        "status": "active",
+        "response": null
+      }
+    ],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797535678.7746654,
+    "id": "d8b3d02f3438859e366e9254a1a755dc5575f398c978662d2badbc6febe63e49"
+  },
+  {
+    "conclusion": "fcb5feb3dd4f2db02c00147f7faeefccf51ceab6d387d2c1ee09a261967ea68e",
+    "premises": [
+      "b2e62e42b2e4fb68f1dd9de819a593abbf6ab9935c0bbcc3cb18056a11ccb7e2"
+    ],
+    "pattern": "induction",
+    "label": "Mixed track record of accountable delegated bodies",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797535681.8954563,
+    "id": "ea1e836610c33fc03bd94d31963fdfb0ff431730cb4a3c57b7f5440338c46b08"
+  },
+  {
+    "conclusion": "38874a718cabde3f1b239ce1de68e9de9d7614fd151c8e8bf2f2428a947d23fb",
+    "premises": [
+      "1c847dc751efb2a220ec1070c27fd3af3c46c4d2b25136218dc7665aad22ad3e",
+      "3ce0789f99693ae6471c1eb40e858ca28f32a66a0929eb297646e57d96b6f493"
+    ],
+    "pattern": "abduction",
+    "label": "Persistent harms plus structural gaps imply need for standing shared functions (not a single entity)",
+    "confidence": {
+      "level": 0.62,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "undermining",
+        "description": "The 'cannot adequately govern' antecedent risks being unfalsifiable: without a specified adequacy benchmark and counterfactual (what a new institution would achieve vs. reformed existing ones), the gap claim may be assumed rather than shown, and the step to any specific design (e.g., Osmio) is unsupported.",
+        "status": "active",
+        "response": null
+      }
+    ],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797535686.2827628,
+    "id": "357ddf2fc1b16265ff087accc5ab72dce1710fd373f59957b815c875f29fd7f7"
+  },
+  {
+    "conclusion": "0c792db040060bf354e48a37729554ebb749473e32498d7174024c454195561e",
+    "premises": [
+      "38874a718cabde3f1b239ce1de68e9de9d7614fd151c8e8bf2f2428a947d23fb",
+      "20e33c29836d4246622171b35de4c4aeab1c0c443be10c95d688fd8ece78eca1",
+      "fcb5feb3dd4f2db02c00147f7faeefccf51ceab6d387d2c1ee09a261967ea68e"
+    ],
+    "pattern": "modus_ponens",
+    "label": "Needed shared functions + claims of the affected + feasible limited design => reason to constitute accountable common institutions",
+    "confidence": {
+      "level": 0.6,
+      "decomposition": null
+    },
+    "defeaters": [
+      {
+        "type": "undercutting",
+        "description": "Accountability-distance and capture objection: the inference from 'shared functions are needed' to 'standing common institutions should be constituted' ignores that supranational bodies are more remote from citizens, prone to technocratic drift and capture by powerful states or industries, and hard to dissolve once established. 'Limited powers' may be unstable in practice, so the normative reason may be defeated by expected governance failure (cf. WTO Appellate Body backlash, mandate creep claims).",
+        "status": "active",
+        "response": null
+      }
+    ],
+    "support_mode": "independent",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797535690.545175,
+    "id": "80de9524f239b4bb36e838cbd2eb17a91230abb76707391ec44bc469fdcf8f1a"
+  }
+]

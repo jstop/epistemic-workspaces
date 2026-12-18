@@ -1,0 +1,276 @@
+[
+  {
+    "subject": "interconnected-communities-with-ungoverned-cross-jurisdictional-harms",
+    "predicate": "have-reason-to-constitute",
+    "object": "standing-accountable-common-institutions-with-limited-powers",
+    "confidence": {
+      "level": 0.62,
+      "decomposition": null
+    },
+    "modality": "normative",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [
+      "b80d5ceaca13e504115b1139271b21841c4c66aa7ff1beb52effc065506601f9",
+      "f5efe37dad63bda52a114e0894a8410bcfb2c1b4269d6ed31968c0bdbcd90eec",
+      "9e7c96d150dd67b54f2625c42c830490131a0b016dbb5372217deb14951a1329"
+    ],
+    "is_root": true,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Where globally interconnected communities generate persistent cross-jurisdictional harms and shared dependencies that existing institutions cannot adequately govern, they have reason to constitute standing, publicly accountable common institutions with limited delegated powers, inclusive standing and effective remedies. Test whether polycentric governance, treaties, markets, protocols and existing institutions suffice; distinguish necessity of shared functions from necessity of a single entity, and do not assume Osmio is the solution. Identify empirical falsifiers, normative premises and strongest counterarguments.",
+    "created_at": 1797535648.3920197,
+    "id": "0c792db040060bf354e48a37729554ebb749473e32498d7174024c454195561e"
+  },
+  {
+    "subject": "cross-jurisdictional-harms-and-dependencies",
+    "predicate": "are",
+    "object": "persistent-and-significant",
+    "confidence": {
+      "level": 0.85,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Empirical premise: climate emissions, pandemic spillover, financial contagion, cyber attacks, platform harms and critical-infrastructure dependencies (internet routing, supply chains) persistently cross borders. Falsifier: evidence that such harms are transient, small relative to domestic harms, or effectively internalized locally.",
+    "created_at": 1797535651.5043194,
+    "id": "1c847dc751efb2a220ec1070c27fd3af3c46c4d2b25136218dc7665aad22ad3e"
+  },
+  {
+    "subject": "existing-mechanisms-polycentric-treaties-markets-protocols",
+    "predicate": "systematically-fail-to-adequately-govern",
+    "object": "some-cross-jurisdictional-harms",
+    "confidence": {
+      "level": 0.6,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Sufficiency test: the key contested premise. Must show not merely imperfection but persistent, structural governance gaps (enforcement, standing for affected non-parties, remedies, continuity) that polycentric arrangements, treaties, markets, technical protocols and existing IOs cannot close by incremental reform. Falsifier: comparative studies showing polycentric/treaty regimes (e.g., Montreal Protocol, IETF, ICAO, Basel) achieve outcomes comparable to standing institutions across harm types.",
+    "created_at": 1797535654.7216084,
+    "id": "3ce0789f99693ae6471c1eb40e858ca28f32a66a0929eb297646e57d96b6f493"
+  },
+  {
+    "subject": "governance-gaps",
+    "predicate": "require",
+    "object": "shared-standing-functions-not-necessarily-single-entity",
+    "confidence": {
+      "level": 0.7,
+      "decomposition": null
+    },
+    "modality": "analytic",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Function/entity distinction: gaps imply the need for certain shared functions (monitoring, rule-making, adjudication, remedy, representation of affected parties) to be standing and accountable. This does not entail a single unified entity; functions could be distributed across a federation or network of institutions. The thesis supports 'common institutions' (plural) and is neutral on any specific design such as Osmio.",
+    "created_at": 1797535657.5559313,
+    "id": "38874a718cabde3f1b239ce1de68e9de9d7614fd151c8e8bf2f2428a947d23fb"
+  },
+  {
+    "subject": "those-affected-by-cross-jurisdictional-harms",
+    "predicate": "are-owed",
+    "object": "voice-standing-and-remedy",
+    "confidence": {
+      "level": 0.72,
+      "decomposition": null
+    },
+    "modality": "normative",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Normative premise: an all-affected-interests or all-subjected principle grounds claims to inclusive standing and effective remedies; legitimacy requires public accountability. Contested by statist/associativist views that limit obligations to co-citizens.",
+    "created_at": 1797535659.7597399,
+    "id": "20e33c29836d4246622171b35de4c4aeab1c0c443be10c95d688fd8ece78eca1"
+  },
+  {
+    "subject": "limited-delegated-accountable-design",
+    "predicate": "mitigates",
+    "object": "domination-capture-and-overreach-risks",
+    "confidence": {
+      "level": 0.55,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Design premise: subsidiarity, enumerated powers, sunset/review clauses, judicial review and exit can keep common institutions from becoming unaccountable or captured. Falsifier: evidence that delegated international bodies reliably drift beyond mandates or are captured by powerful states/industries regardless of design.",
+    "created_at": 1797535662.0755079,
+    "id": "fcb5feb3dd4f2db02c00147f7faeefccf51ceab6d387d2c1ee09a261967ea68e"
+  },
+  {
+    "subject": "globally-interconnected-communities",
+    "predicate": "possess-sufficient-shared-identity-and-trust-to",
+    "object": "sustain-legitimate-common-institutions",
+    "confidence": {
+      "level": 0.45,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumption: legitimacy and compliance require a minimal demos or solidarity; absent it, common institutions may be ineffective or perceived as imposed.",
+    "created_at": 1797535693.4604146,
+    "id": "b80d5ceaca13e504115b1139271b21841c4c66aa7ff1beb52effc065506601f9"
+  },
+  {
+    "subject": "benefits-of-standing-common-institutions",
+    "predicate": "outweigh",
+    "object": "costs-of-constitution-sovereignty-loss-and-lock-in",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "modality": "normative",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumption: the comparative net-benefit judgment versus reforming existing institutions; includes transaction costs, rigidity, and opportunity cost of political capital.",
+    "created_at": 1797535695.5140934,
+    "id": "f5efe37dad63bda52a114e0894a8410bcfb2c1b4269d6ed31968c0bdbcd90eec"
+  },
+  {
+    "subject": "powerful-states-and-actors",
+    "predicate": "would-accept-binding-remedies-from",
+    "object": "common-institutions",
+    "confidence": {
+      "level": 0.4,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumption: effective remedies presuppose that major powers and firms submit to them; otherwise institutions reproduce existing power asymmetries.",
+    "created_at": 1797535697.4737363,
+    "id": "9e7c96d150dd67b54f2625c42c830490131a0b016dbb5372217deb14951a1329"
+  }
+]

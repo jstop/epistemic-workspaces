@@ -19,14 +19,19 @@
 - **Claim:** pooling-acceptance-across-compatible-networks yields-more-value-than single-network-assurance-improvement (55%)
   - If acceptance is the binding constraint, federating/mutual recognition across compatible networks increases usable assurance more than raising one network's technical or procedural assurance level.
 
-- **Objection [ACTIVE]:** This conflates assurance strength (how confident one can be that an identity binding is correct) with assurance utility (how widely it can be used). A credential can be highly reliable but rarely accepted. Also, liability and adjudication are what the thesis says earns acceptance, so they are not separate from acceptance. They are part of what produces it, which undercuts the "not by liability" framing.
+- **Objection [CONCEDED]:** This conflates assurance strength (how confident one can be that an identity binding is correct) with assurance utility (how widely it can be used). A credential can be highly reliable but rarely accepted. Also, liability and adjudication are what the thesis says earns acceptance, so they are not separate from acceptance. They are part of what produces it, which undercuts the "not by liability" framing.
+  - *Conceded:* Conceded. The thesis wording overreached. Reliability (how likely an identity binding is correct) is produced by vetting, liability and adjudication; usefulness (how widely the credential can be used) is produced by acceptance. They form one loop, not rivals: liability and fair disputes earn acceptance, and acceptance gives liability something to protect. The surviving insight is about order and constraint: acceptance is the binding constraint on a voluntary jurisdiction's value and has to be designed for first, but it is earned through the liability layer, not instead of it.
 
 ## Known Objections
 
-### Unresolved
-- [undermining] A closed-loop track record may not be credible to outsiders. Members have aligned incentives, low stakes and possible collusion, so outsiders may discount self-generated dispute records unless an independent party audits them. *(on: Closed-loop activity generates a public record that outsiders can rely on)*
-- [undercutting] Pooling can cause a race to the bottom. Under mutual recognition, relying parties inherit the weakest member's assurance, and one network's failure can damage the reputation of the whole pool. Payment-network analogies hold only because there are strong central rule-setters and chargeback systems, and those are exactly the liability and adjudication mechanisms the thesis plays down. *(on: If acceptance is the bottleneck, pooling acceptance beats assurance upgrades)*
+### Conceded (acknowledged limitations)
 - [rebutting] This conflates assurance strength (how confident one can be that an identity binding is correct) with assurance utility (how widely it can be used). A credential can be highly reliable but rarely accepted. Also, liability and adjudication are what the thesis says earns acceptance, so they are not separate from acceptance. They are part of what produces it, which undercuts the "not by liability" framing. *(on: Acceptance-first account best explains voluntary jurisdiction assurance and strategy)*
+  - *Conceded:* Conceded. The thesis wording overreached. Reliability (how likely an identity binding is correct) is produced by vetting, liability and adjudication; usefulness (how widely the credential can be used) is produced by acceptance. They form one loop, not rivals: liability and fair disputes earn acceptance, and acceptance gives liability something to protect. The surviving insight is about order and constraint: acceptance is the binding constraint on a voluntary jurisdiction's value and has to be designed for first, but it is earned through the liability layer, not instead of it.
+- [undercutting] Pooling can cause a race to the bottom. Under mutual recognition, relying parties inherit the weakest member's assurance, and one network's failure can damage the reputation of the whole pool. Payment-network analogies hold only because there are strong central rule-setters and chargeback systems, and those are exactly the liability and adjudication mechanisms the thesis plays down. *(on: If acceptance is the bottleneck, pooling acceptance beats assurance upgrades)*
+  - *Conceded:* Conceded. Pooling without a floor hands relying parties the weakest member's assurance, and payment networks pool successfully only because of shared rules and chargeback-style recourse, which are the liability and adjudication layer. So pooling and assurance aren't alternatives; pooling only works on top of an agreed floor. The corrected claim: pooling acceptance is the highest-value move, but its entry price is (1) a shared minimum assurance standard, (2) a shared dispute and recourse mechanism, and (3) mutual audit, with members who fall below the floor expelled from the pool.
+
+### Answered (rebutted)
+- ~~A closed-loop track record may not be credible to outsiders. Members have aligned incentives, low stakes and possible collusion, so outsiders may discount self-generated dispute records unless an independent party audits them.~~ — Answerable by adding independent audit, which doesn't require a state. Jurisdictions in a pool can audit each other's dispute records and registrar vouches, the way CAs undergo third-party audits as a condition of root-program inclusion. A jurisdiction with no incentive to flatter another supplies the independence. Collusion and low stakes are reduced further if the closed loop carries real transactions (contracts, access, payments between members) rather than token activity. Conceded within this: an unaudited internal record should be discounted, so audit is a requirement for external acceptance, not an option.
 
 ## Assumptions
 
@@ -36,18 +41,11 @@
 
 ## Unresolved Issues
 
-- **ERROR** (defeated_premise): Argument 'Acceptance-first account best explains voluntary jurisdiction assurance and strategy' relies on defeated premise f61b3c376312
 - **ERROR** (defeated_premise): Argument 'Acceptance-first account best explains voluntary jurisdiction assurance and strategy' relies on defeated premise f787be77ba09
-
-## What Would Change My Mind
-
-- If a closed-loop track record may not be credible to outsiders. members have aligned incentives, low stakes and possible collusion, so outsiders may discount self-generated dispute records unless an independent party audits them.
-- If pooling can cause a race to the bottom. under mutual recognition, relying parties inherit the weakest member's assurance, and one network's failure can damage the reputation of the whole pool. payment-network analogies hold only because there are strong central rule-setters and chargeback systems, and those are exactly the liability and adjudication mechanisms the thesis plays down.
-- If this conflates assurance strength (how confident one can be that an identity binding is correct) with assurance utility (how widely it can be used). a credential can be highly reliable but rarely accepted. also, liability and adjudication are what the thesis says earns acceptance, so they are not separate from acceptance. they are part of what produces it, which undercuts the "not by liability" framing.
 
 ## ⚠ Conjunction Warning
 
-The thesis rests on a **independent** argument over **5 all-required premises**. Their **product (premises only, before objections) = 0%** — gated by the two weakest links: 'public-track-record-of-liability-and-fair-disputes earns external-relying-party-acceptance' (12%) and 'pooling-acceptance-across-compatible-networks yields-more-value-than single-network-assurance-improvement' (12%) — not the average of 34%. (See the advisory derived estimate below for the figure after objections.)
+The thesis rests on a **independent** argument over **5 all-required premises**. Their **product (premises only, before objections) = 1%** — gated by the two weakest links: 'pooling-acceptance-across-compatible-networks yields-more-value-than single-network-assurance-improvement' (12%) and 'internal-mutual-reliance can-bootstrap initial-acceptance' (38%) — not the average of 40%. (See the advisory derived estimate below for the figure after objections.)
 
 ## Confidence Assessment
 
@@ -55,6 +53,7 @@ The thesis rests on a **independent** argument over **5 all-required premises**.
 - **Derived estimate (advisory, experimental):** 0% — propagated bottom-up (support × objections); a diagnostic, not authoritative
 - **Average argument strength:** 61%
 - **Claims with support:** 6/9
-- **Active defeaters:** 3
+- **Active defeaters:** 0
+- **Conceded defeaters:** 2
 - **Overall status:** defeated
 - **Evidence provenance:** 0 recorded, 4 **asserted (unverified)**

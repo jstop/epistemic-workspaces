@@ -1,0 +1,70 @@
+[
+  {
+    "title": "Persistent transboundary externalities across domains",
+    "description": "Observational record of recurring cross-border harms: greenhouse emissions and climate impacts, COVID-19 spread and vaccine-access disparities, 2008 financial contagion, cross-border ransomware, and supply-chain shocks (e.g., semiconductor shortages).",
+    "evidence_type": "observation",
+    "source": "General descriptive record from IPCC-type assessments, WHO and financial-stability reporting (described, not a verified citation)",
+    "reliability": 0.85,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797535665.2688344,
+    "id": "46d0691e4764808fc57108ac61367dacaea1f257f9c5ffb98c51354ccebfe7a7"
+  },
+  {
+    "title": "Treaty regimes show compliance and enforcement gaps",
+    "description": "Pattern that voluntary pledge-based treaties (e.g., Paris NDCs) fall short of stated targets, International Health Regulations compliance was uneven during COVID-19, and affected non-state parties often lack standing to seek remedy for transboundary harms.",
+    "evidence_type": "statistical",
+    "source": "Kind of evidence: emissions-gap assessments and post-pandemic review panel reports (unverified description)",
+    "reliability": 0.7,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797535667.6746953,
+    "id": "6e7c3bf0119a671c7248fe4228a34996ffc3278bfd73063a95b712366b35a585"
+  },
+  {
+    "title": "Successful polycentric and protocol-based governance",
+    "description": "Counter-evidence: Montreal Protocol on ozone, IETF/ICANN internet protocols, ICAO aviation standards, and Ostrom-style common-pool resource management show that non-centralized or narrow-mandate arrangements can govern some shared dependencies effectively.",
+    "evidence_type": "observation",
+    "source": "Commons-governance and international regime-effectiveness literature (described, not verified)",
+    "reliability": 0.8,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797535669.9029138,
+    "id": "ae922ea1165bc0ffc1f70df3b3c6100429d1b9bde929f68ef182abbb45fc87d1"
+  },
+  {
+    "title": "Delegated bodies with review mechanisms maintain bounded mandates",
+    "description": "Mixed evidence: some standing bodies with accountability mechanisms (e.g., WTO dispute settlement prior to Appellate Body paralysis, European Court of Human Rights, World Bank Inspection Panel) provided remedies to affected parties, but also experienced backlash, capture concerns and mandate-creep accusations.",
+    "evidence_type": "document",
+    "source": "Institutional histories and international-law scholarship (described, unverified)",
+    "reliability": 0.6,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797535672.0795038,
+    "id": "b2e62e42b2e4fb68f1dd9de819a593abbf6ab9935c0bbcc3cb18056a11ccb7e2"
+  }
+]

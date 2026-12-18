@@ -53,10 +53,16 @@
 - If the argument treats the four challenges as jointly sufficient to classify the architecture as merely speculative, but this may set an inappropriately high bar. all novel security architectures face unresolved challenges at the proposal stage. if the standard for a 'defensible design proposal' requires resolution of all identified risks, then virtually no ambitious cryptographic system would qualify at the design phase. the architecture might be defensible as a design proposal precisely because it makes its assumptions and failure conditions explicit, which is itself a form of intellectual maturity absent from many deployed identity systems. the thesis may conflate 'unresolved challenges exist' with 'the approach is not yet worth pursuing as a design.'
 - If the claim that tee vendor concentration negates distributed trust may overstate the practical risk. while sgx has suffered attacks, attestation key extraction at scale has not been publicly demonstrated, and newer tee architectures (e.g., arm cca, risc-v keystone) are expanding the vendor base. furthermore, the protocol's layered design means tee compromise alone may be insufficient to break the system if biometric liveness and cryptographic deduplication provide independent checks. the supply-chain convergence argument assumes worst-case vendor collusion but does not account for the reputational and legal deterrents against attestation key disclosure, nor for architectural mitigations such as multi-vendor attestation requirements or threshold schemes across heterogeneous tee implementations.
 
+## ⚠ Conjunction Warning
+
+The thesis rests on a **independent** argument over **5 all-required premises**. Their **product (premises only, before objections) = 4%** — gated by the two weakest links: 'tee-and-camera-signing-attestation-chains converge-on small-number-of-hardware-vendors' (22%) and 'biometric-matching-in-zkp-circuits lacks-demonstrated-feasibility-at population-scale-with-error-tolerance' (54%) — not the average of 56%. (See the advisory derived estimate below for the figure after objections.)
+
 ## Confidence Assessment
 
-- **Thesis confidence:** 72%
+- **Thesis confidence (of record):** 72%
+- **Derived estimate (advisory, experimental):** 0% — propagated bottom-up (support × objections); a diagnostic, not authoritative
 - **Average argument strength:** 75%
 - **Claims with support:** 5/9
 - **Active defeaters:** 2
 - **Overall status:** defeated
+- **Evidence provenance:** 0 recorded, 4 **asserted (unverified)**
