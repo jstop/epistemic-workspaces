@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Osmio \u2022 Municipal Charter, preamble",
+    "description": "The preamble encompasses citizens and users of facilities whose operators adopt ordinances.",
+    "evidence_type": "document",
+    "source": "https://www.osmio.ch/municipal-charter.html",
+    "reliability": 0.75,
+    "provenance": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797565213,
+    "id": "osmio56e0"
+  },
+  {
+    "title": "Roberta\u2019s Rules \u2022 online meetings and voting",
+    "description": "Online participants authenticate with an Osmio VRD compliant certificate and ballots are digitally signed. Compliance does not by itself specify exclusive issuance.",
+    "evidence_type": "document",
+    "source": "https://www.robertasrules.org/",
+    "reliability": 0.75,
+    "provenance": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "Source scope limited to stated description.",
+    "created_at": 1797565880,
+    "id": "osmio56e2"
+  },
+  {
+    "title": "City of Osmio \u2022 Article I \u00a71.01 A\u2013D",
+    "description": "The charter distinguishes corporate form, municipal governance and QEI. It specifies a VRD issuing authority for InDoor access and participation requirements for commission voting.",
+    "evidence_type": "document",
+    "source": "https://www.osmio.ch/municipal-article-01.html",
+    "reliability": 0.75,
+    "provenance": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797567929,
+    "id": "osmio56e5"
+  },
+  {
+    "title": "QEI Enrollment Component pp. 2\u20133",
+    "description": "Describes foundational and chained credentials. Does not establish enforcement of one ballot per person.",
+    "evidence_type": "document",
+    "source": "https://www.osmio.ch/pdf/QEI-3-Enrollment-Component.pdf",
+    "reliability": 0.75,
+    "provenance": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797568190,
+    "id": "enrolldoc"
+  }
+]

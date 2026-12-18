@@ -1,0 +1,242 @@
+[
+  {
+    "subject": "What establishes the public authority of the City of Osmio, and which of its actual functions require a person to be counted only once?",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": true,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Investigation of claims 5 and 6. Open questions, no architecture assumed. Confidence values are placeholders, not findings.",
+    "created_at": 1797568190,
+    "id": "charterc0"
+  },
+  {
+    "subject": "#5. The charter defines one online municipality serving communities through certification authorities. Its stated purpose presupposes duly constituted public authority. The source and scope of that authority require separate evidence.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Document review only.",
+    "created_at": 1797568190,
+    "id": "charterc1"
+  },
+  {
+    "subject": "Article I \u00a71.01 A\u2013D distinguishes the City\u2019s governance design, corporate form described in the text, and intention to organize under Geneva law. No conclusion about present legal recognition follows here.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Document review only.",
+    "created_at": 1797568190,
+    "id": "charterc2"
+  },
+  {
+    "subject": "Section 1.02 B describes the charter as limiting existing powers. What act conferred those powers, who authorized it and whom does it bind? Compare citizen assent and adoption by facility owners with independent legal recognition.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Document review only.",
+    "created_at": 1797568190,
+    "id": "charterc3"
+  },
+  {
+    "subject": "#6. The reviewed commission rules establish qualification criteria. They do not establish a requirement to deduplicate humanity. The required voting unit and enrollment checks remain open.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Document review only.",
+    "created_at": 1797568190,
+    "id": "charterc4"
+  },
+  {
+    "subject": "After the charter\u2019s specified transition, commission members vote. A resident needs a VRD Digital Birth Certificate and sustained participation for commission membership. Verify transition and actual practice separately.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Document review only.",
+    "created_at": 1797568190,
+    "id": "charterc5"
+  },
+  {
+    "subject": "One foundational certificate can generate successive utility certificates. Counting distinct utility certificates cannot by itself establish distinct humans.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Document review only.",
+    "created_at": 1797568190,
+    "id": "charterc6"
+  },
+  {
+    "subject": "Two separate questions remain. Does a replacement utility certificate preserve a single voting entitlement? What happens if one person attempts a second foundational enrollment? Seek the ballot rule and enrollment procedure before prescribing controls.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Document review only.",
+    "created_at": 1797568190,
+    "id": "charterc7"
+  }
+]

@@ -1,0 +1,177 @@
+[
+  {
+    "conclusion": "charterc0",
+    "premises": [
+      "charterc1",
+      "charterc4"
+    ],
+    "pattern": "induction",
+    "label": "Separate public authority and uniqueness",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "conjunctive",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797568190,
+    "id": "chartera0"
+  },
+  {
+    "conclusion": "charterc1",
+    "premises": [
+      "charterc2",
+      "charterc3"
+    ],
+    "pattern": "induction",
+    "label": "Source of public authority",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "conjunctive",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797568190,
+    "id": "chartera1"
+  },
+  {
+    "conclusion": "charterc2",
+    "premises": [
+      "osmio56e5"
+    ],
+    "pattern": "induction",
+    "label": "Article I \u00a71.01",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "conjunctive",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797568190,
+    "id": "chartera2"
+  },
+  {
+    "conclusion": "charterc3",
+    "premises": [
+      "osmio56e0",
+      "osmio56e5"
+    ],
+    "pattern": "induction",
+    "label": "Preamble and Article I \u00a71.02 B",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "conjunctive",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797568190,
+    "id": "chartera3"
+  },
+  {
+    "conclusion": "charterc4",
+    "premises": [
+      "charterc5",
+      "charterc6",
+      "charterc7"
+    ],
+    "pattern": "induction",
+    "label": "Determine the voting unit before drawing registry conclusions",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "conjunctive",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797568190,
+    "id": "chartera4"
+  },
+  {
+    "conclusion": "charterc5",
+    "premises": [
+      "osmio56e5"
+    ],
+    "pattern": "induction",
+    "label": "Article I \u00a71.01 D",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "conjunctive",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797568190,
+    "id": "chartera5"
+  },
+  {
+    "conclusion": "charterc6",
+    "premises": [
+      "osmio56e5",
+      "enrolldoc"
+    ],
+    "pattern": "induction",
+    "label": "Credential lifecycle",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "conjunctive",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797568190,
+    "id": "chartera6"
+  },
+  {
+    "conclusion": "charterc7",
+    "premises": [
+      "charterc6",
+      "osmio56e2"
+    ],
+    "pattern": "induction",
+    "label": "A signed ballot leaves enrollment and entitlement checks to be verified",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null
+    },
+    "defeaters": [],
+    "support_mode": "conjunctive",
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797568190,
+    "id": "chartera7"
+  }
+]
