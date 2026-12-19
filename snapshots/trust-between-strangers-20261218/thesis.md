@@ -1,0 +1,1 @@
+Every system of trust between strangers ends in someone's judgment. Technology cannot remove that authority; it can only make it accountable, plural, observable, replaceable and open to appeal. The governance work, not the cryptography, is the real problem.

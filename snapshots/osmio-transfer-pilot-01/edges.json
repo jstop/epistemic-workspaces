@@ -1,0 +1,82 @@
+[
+  {
+    "from_id": "method",
+    "rel": "narrows",
+    "to": "pilot",
+    "notes": "",
+    "created_at": 1797611845.4405158,
+    "id": "4045a2ce871bbad5a9bf95393343d19222900b3fa26828542194d76ec43877e9"
+  },
+  {
+    "from_id": "article2",
+    "rel": "grounds",
+    "to": "method",
+    "notes": "",
+    "created_at": 1797611845.4405627,
+    "id": "f3448150684afad97fe880d50bc83a7077ffa0866483ef11b4547b7c842bd5cd"
+  },
+  {
+    "from_id": "article5",
+    "rel": "grounds",
+    "to": "method",
+    "notes": "",
+    "created_at": 1797611845.440577,
+    "id": "89c26a5cc3bda842d09f6c4c58e9d7edb7abdde5d2d1dbe47346b5c9edc75fb4"
+  },
+  {
+    "from_id": "instrument",
+    "rel": "supports",
+    "to": "pilot",
+    "notes": "",
+    "created_at": 1797611845.440588,
+    "id": "bf1e7af64f5b5ea627608d429a42445dffe1fc6be312fb745c687b8120c8c1d2"
+  },
+  {
+    "from_id": "shortcut",
+    "rel": "supports",
+    "to": "instrument",
+    "notes": "",
+    "created_at": 1797611845.4405985,
+    "id": "a7b14448b73fe1d153b02f66e04b6e34cec2cef623951845f3c316a54b133088"
+  },
+  {
+    "from_id": "design",
+    "rel": "narrows",
+    "to": "shortcut",
+    "notes": "",
+    "created_at": 1797611845.440609,
+    "id": "0476d90fe43fb71059946ef69983424ff1c3cf473c169c70209d06645be3899f"
+  },
+  {
+    "from_id": "rubric",
+    "rel": "narrows",
+    "to": "method",
+    "notes": "",
+    "created_at": 1797611845.440619,
+    "id": "8c3eb78e74191a8934500a9ae06b078e69b2c6a78504e90e0226faba064ae8b2"
+  },
+  {
+    "from_id": "status",
+    "rel": "narrows",
+    "to": "pilot",
+    "notes": "",
+    "created_at": 1797611872.604764,
+    "id": "5e41c7c0813dfd0811c14db40ddf0c5827e103d636299234934cbf85921e3118"
+  },
+  {
+    "from_id": "pair",
+    "rel": "narrows",
+    "to": "instrument",
+    "notes": "",
+    "created_at": 1797611872.604808,
+    "id": "9ae28fb8e9764229cb761bb46bdefecd24477f75847ce091af55bd67a77145ae"
+  },
+  {
+    "from_id": "exhaustive",
+    "rel": "narrows",
+    "to": "pair",
+    "notes": "",
+    "created_at": 1797611872.6048222,
+    "id": "9349f461c7162c57df1f257b1b63eb085b57d85fbecc06aebbd900db7229c5f1"
+  }
+]

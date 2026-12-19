@@ -1,0 +1,527 @@
+[
+  {
+    "subject": "Osmio transfer pilot 01 \u2022 Can readers distinguish which rule governs a decision and recognize where the evidence ends? Parent investigation: inquiry-map-20261218 / transfer-study. Status: instrument tested, no comparative learning result.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:37:25Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": true,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "thesis",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Osmio transfer pilot 01 \u2022 Can readers distinguish which rule governs a decision and recognize where the evidence ends? Parent investigation: inquiry-map-20261218 / transfer-study. Status: instrument tested, no comparative learning result.",
+    "created_at": 1797611845.4404242,
+    "id": "pilot"
+  },
+  {
+    "subject": "Feasibility pilot. One returning reader, already exposed to the removal rule. Random order draw 0.474259 (<0.5 prose first). Compare a prose item about ordinary decisions and ordinances with a branching item on removal. Withhold grading until both answers. Self-reported time and confidence. Different content, prior exposure and practice confound any difference. This cannot estimate the original randomized group effect.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:37:25Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Feasibility pilot. One returning reader, already exposed to the removal rule. Random order draw 0.474259 (<0.5 prose first). Compare a prose item about ordinary decisions and ordinances with a branching item on removal. Withhold grading until both answers. Self-reported time and confidence. Different content, prior exposure and practice confound any difference. This cannot estimate the original randomized group effect.",
+    "created_at": 1797611845.440442,
+    "id": "method"
+  },
+  {
+    "subject": "Charter \u00a7\u00a72.01 A, 2.09 D\u2013E. Six councilors and Chief Moderator. With all offices filled, quorum is four. Distinguish majority present, majority of all members and exceptions. https://www.osmio.ch/municipal-article-02.html",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:37:25Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Charter \u00a7\u00a72.01 A, 2.09 D\u2013E. Six councilors and Chief Moderator. With all offices filled, quorum is four. Distinguish majority present, majority of all members and exceptions. https://www.osmio.ch/municipal-article-02.html",
+    "created_at": 1797611845.4404552,
+    "id": "article2"
+  },
+  {
+    "subject": "\u00a75.17 D. Utilities Commission judges good cause for absences. Its nonattendance recommendation triggers a presumption. Removal requires sufficient cause and a two-thirds vote of the membership of the Governing Body. https://www.osmio.ch/municipal-article-05.html",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:37:25Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "\u00a75.17 D. Utilities Commission judges good cause for absences. Its nonattendance recommendation triggers a presumption. Removal requires sufficient cause and a two-thirds vote of the membership of the Governing Body. https://www.osmio.ch/municipal-article-05.html",
+    "created_at": 1797611845.440467,
+    "id": "article5"
+  },
+  {
+    "subject": "Exhaustive diagnostic. For each attendance p=4..7 and affirmative votes y=0..p, test 2y>p, 2y>7, and 3y>=14. Assume valid meetings, no vacancies, no special rules besides those tested and all nonvote requirements satisfied. These 26 pairs per rule are synthetic, not frequencies or learner observations.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:37:25Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Exhaustive diagnostic. For each attendance p=4..7 and affirmative votes y=0..p, test 2y>p, 2y>7, and 3y>=14. Assume valid meetings, no vacancies, no special rules besides those tested and all nonvote requirements satisfied. These 26 pairs per rule are synthetic, not frequencies or learner observations.",
+    "created_at": 1797611845.4404776,
+    "id": "instrument"
+  },
+  {
+    "subject": "Using majority present for every decision scores 70/78, including 24/26 for ordinances. Always using majority of all members scores 72/78. Both ignore the distinction being taught. Report performance separately on cases where rules disagree.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:37:25Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Using majority present for every decision scores 70/78, including 24/26 for ordinances. Always using majority of all members scores 72/78. Both ignore the distinction being taught. Report performance separately on cases where rules disagree.",
+    "created_at": 1797611845.440488,
+    "id": "shortcut"
+  },
+  {
+    "subject": "Retain contrast cases and request a reason. Compare with a case where the answer stays fixed despite changed attendance. Use a fresh rule to test generalization. For causal estimates use independent readers assigned to identical content in alternative formats. Keep learner answers separate from source material.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:37:25Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Retain contrast cases and request a reason. Compare with a case where the answer stays fixed despite changed attendance. Use a fresh rule to test generalization. For causal estimates use independent readers assigned to identical content in alternative formats. Keep learner answers separate from source material.",
+    "created_at": 1797611845.4405003,
+    "id": "design"
+  },
+  {
+    "subject": "Round 1: three outcomes and explanation of membership vs attendance. Round 2: three outcomes and explanation of special threshold. Separately score evidence limits and application of a new rule. Mark skipped responses missing. No feedback until completion. Times are estimates. Confidence at least 80% with a wrong answer flags a possible confident error at round level.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:37:25Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Round 1: three outcomes and explanation of membership vs attendance. Round 2: three outcomes and explanation of special threshold. Separately score evidence limits and application of a new rule. Mark skipped responses missing. No feedback until completion. Times are estimates. Confidence at least 80% with a wrong answer flags a possible confident error at round level.",
+    "created_at": 1797611845.4405105,
+    "id": "rubric"
+  },
+  {
+    "subject": "Reader opted out before responding. No scored rounds, confidence, time, or retention data. No human comparison was performed. Automated instrument audit completed.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:37:52Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Reader opted out before responding. No scored rounds, confidence, time, or retention data. No human comparison was performed. Automated instrument audit completed.",
+    "created_at": 1797611872.6047175,
+    "id": "status"
+  },
+  {
+    "subject": "With the same 5 attendees, three yes votes yield pass/fail/fail and four yield pass/pass/fail for ordinary, ordinance and removal vote thresholds respectively. Add a five-yes positive control for removal. Ask what changed and why. These are synthetic cases, not actual decisions.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:37:52Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "With the same 5 attendees, three yes votes yield pass/fail/fail and four yield pass/pass/fail for ordinary, ordinance and removal vote thresholds respectively. Add a five-yes positive control for removal. Ask what changed and why. These are synthetic cases, not actual decisions.",
+    "created_at": 1797611872.6047337,
+    "id": "pair"
+  },
+  {
+    "subject": "A two-scenario test applies all three rules to each scenario. Enumerated all 650 ordered pairs of distinct (attendance, yes) cases. Only 16 pairs distinguish all three rules by their answer patterns (2.46%). Each needs one of (4,3) or (5,3) plus one of (4,4), (5,4), (6,4), (7,4). Uniform sampling is a benchmark only. The selected pair identifies which of these rules was applied, not whether a human understands it.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:37:52Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "A two-scenario test applies all three rules to each scenario. Enumerated all 650 ordered pairs of distinct (attendance, yes) cases. Only 16 pairs distinguish all three rules by their answer patterns (2.46%). Each needs one of (4,3) or (5,3) plus one of (4,4), (5,4), (6,4), (7,4). Uniform sampling is a benchmark only. The selected pair identifies which of these rules was applied, not whether a human understands it.",
+    "created_at": 1797611872.6047602,
+    "id": "exhaustive"
+  },
+  {
+    "subject": "Ordinary decision \u2022 More than half of attendees must vote yes, unless a specific rule controls.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:46:12Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Ordinary decision \u2022 More than half of attendees must vote yes, unless a specific rule controls.",
+    "created_at": 1797612372.2013,
+    "id": "ordinary"
+  },
+  {
+    "subject": "Ordinance or resolution \u2022 Four affirmative votes are required with seven members.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:46:12Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Ordinance or resolution \u2022 Four affirmative votes are required with seven members.",
+    "created_at": 1797612372.201314,
+    "id": "ordinance"
+  },
+  {
+    "subject": "Utilities removal \u2022 Five affirmative votes are required with seven members. The count alone cannot establish cause or a right of appeal.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:46:12Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Utilities removal \u2022 Five affirmative votes are required with seven members. The count alone cannot establish cause or a right of appeal.",
+    "created_at": 1797612372.2013974,
+    "id": "removal"
+  },
+  {
+    "subject": "Scope \u2022 Charter text checked 2026-12-18. All seven seats occupied. Valid meetings, no other exceptions, all non-voting requirements satisfied. No inference about implementation or learning. Numeric confidence fields are placeholders.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:46:12Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Scope \u2022 Charter text checked 2026-12-18. All seven seats occupied. Valid meetings, no other exceptions, all non-voting requirements satisfied. No inference about implementation or learning. Numeric confidence fields are placeholders.",
+    "created_at": 1797612372.2014112,
+    "id": "limits"
+  }
+]

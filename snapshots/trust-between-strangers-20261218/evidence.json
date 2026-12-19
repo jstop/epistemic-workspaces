@@ -1,0 +1,70 @@
+[
+  {
+    "title": "Web PKI root programs and CA distrust decisions",
+    "description": "Browser and OS vendors decide which certificate authorities are trusted; past CA compromises and misissuance incidents were resolved by vendor policy decisions to distrust CAs, not by cryptographic mechanisms.",
+    "evidence_type": "observation",
+    "source": "General public record of web PKI root-store governance and CA distrust incidents (unverified description)",
+    "reliability": 0.85,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797608156.2165139,
+    "id": "3fe43db2cf8ef35c317f99297523f28c007ec3ab5894d9bd7409a728345800b3"
+  },
+  {
+    "title": "Blockchain forks and governance disputes after exploits",
+    "description": "Notable smart-contract exploits on public blockchains have been followed by community/developer decisions to hard-fork or not, showing 'code is law' systems revert to human judgment in crises.",
+    "evidence_type": "observation",
+    "source": "Widely reported history of blockchain hard-fork controversies (unverified description)",
+    "reliability": 0.8,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797608158.1644113,
+    "id": "f1a7744b5d65350303030ba29546ce5e8f55c21f8b177f3f70fdee000a68a390"
+  },
+  {
+    "title": "Certificate Transparency as observable authority",
+    "description": "Public append-only logs of issued certificates make CA behavior observable and auditable without removing CAs' issuing authority.",
+    "evidence_type": "document",
+    "source": "Descriptions of Certificate Transparency design and deployment (unverified description)",
+    "reliability": 0.85,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797608159.8567836,
+    "id": "946f2248fa38b3674e9d60dcf5b5d76340c824a3fbe60c56a3d0c0e1f9d65f53"
+  },
+  {
+    "title": "Pattern of breach root causes in security incidents",
+    "description": "Security incident analyses commonly attribute losses to key mismanagement, insider action, social engineering, and process failures rather than breaks of modern cryptographic primitives.",
+    "evidence_type": "statistical",
+    "source": "General pattern reported across industry incident reports (unverified, no specific report consulted)",
+    "reliability": 0.7,
+    "provenance": {
+      "kind": "asserted"
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797608161.6128821,
+    "id": "7a84385a161f9ea61d6c8a4d78852c257fd051e8b925e17d9fae06b7776df62f"
+  }
+]

@@ -1,0 +1,330 @@
+[
+  {
+    "subject": "trust-between-strangers",
+    "predicate": "ultimately-rests-on",
+    "object": "accountable-human-judgment-governance",
+    "confidence": {
+      "level": 0.72,
+      "decomposition": null,
+      "source": {
+        "kind": "generated",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T15:35:42Z",
+        "model": "claude-opus-5-5"
+      }
+    },
+    "modality": "analytic",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [
+      "ed82d46491147c6e1e4fd0650a54c63df3696d790b7554cb8626af625bd2f3e6",
+      "de5d812e4718d4929769208e8f2a54f9bac1d445227f6a196ef0acc41f99a258",
+      "478526345a3a74c6438d685b376355e92361e566657a6d5a1c4bf5d6130af0bf"
+    ],
+    "is_root": true,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Every system of trust between strangers ends in someone's judgment. Technology cannot remove that authority; it can only make it accountable, plural, observable, replaceable and open to appeal. The governance work, not the cryptography, is the real problem.",
+    "created_at": 1797608142.8832552,
+    "id": "b533008c12112e87aabea6a25e2daff6b9b2c4332b8ba43d0d7d63b007ab3e01"
+  },
+  {
+    "subject": "trust-systems",
+    "predicate": "terminate-in",
+    "object": "human-judgment-at-root",
+    "confidence": {
+      "level": 0.8,
+      "decomposition": null,
+      "source": {
+        "kind": "generated",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T15:35:45Z",
+        "model": "claude-opus-5-5"
+      }
+    },
+    "modality": "analytic",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Any chain of verification (certificates, signatures, attestations) must bottom out in a trust anchor chosen by someone: which root keys, which code, which identity facts map to which keys.",
+    "created_at": 1797608145.8566513,
+    "id": "2d2cfc94782eb5db39379e3029c7d9e182c3f7493059346f6731cf7b3125f922"
+  },
+  {
+    "subject": "cryptography",
+    "predicate": "cannot-eliminate",
+    "object": "discretionary-authority",
+    "confidence": {
+      "level": 0.7,
+      "decomposition": null,
+      "source": {
+        "kind": "generated",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T15:35:47Z",
+        "model": "claude-opus-5-5"
+      }
+    },
+    "modality": "analytic",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Cryptography verifies that a key signed something; it cannot verify real-world facts (identity, intent, correctness of off-chain claims) or resolve disputes, so discretion reappears at the oracle, the protocol upgrade, or the dispute layer.",
+    "created_at": 1797608147.9737103,
+    "id": "00bb0610532dcc8e841031d4d10716f70ca735726381e3ddfb0873eecb104499"
+  },
+  {
+    "subject": "technology",
+    "predicate": "can-make-authority",
+    "object": "accountable-plural-observable-replaceable-appealable",
+    "confidence": {
+      "level": 0.78,
+      "decomposition": null,
+      "source": {
+        "kind": "generated",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T15:35:49Z",
+        "model": "claude-opus-5-5"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Tools like transparency logs, threshold signatures, multi-party governance, and key rotation constrain authority rather than abolish it.",
+    "created_at": 1797608149.73675,
+    "id": "556a4a3dfa7aa9a3146c13078415fcd2d7fbc8f6a06de1648237e7aef0791d93"
+  },
+  {
+    "subject": "trust-system-failures",
+    "predicate": "predominantly-originate-in",
+    "object": "governance-not-cryptography",
+    "confidence": {
+      "level": 0.68,
+      "decomposition": null,
+      "source": {
+        "kind": "generated",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T15:35:51Z",
+        "model": "claude-opus-5-5"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Major real-world trust failures arise from key custody, institutional misbehavior, captured decision-makers, and contested upgrades rather than broken cryptographic primitives.",
+    "created_at": 1797608151.875895,
+    "id": "d6bbb4e7f8845c21e6bb3e3d3ee3f7309696f9a477ab295c9ad2fb13d5a27cd9"
+  },
+  {
+    "subject": "governance-work",
+    "predicate": "is",
+    "object": "the-binding-constraint-on-trust",
+    "confidence": {
+      "level": 0.62,
+      "decomposition": null,
+      "source": {
+        "kind": "generated",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T15:35:53Z",
+        "model": "claude-opus-5-5"
+      }
+    },
+    "modality": "normative",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Effort and attention should prioritize governance design (who decides, how they are checked, how they are replaced and appealed) over further cryptographic sophistication.",
+    "created_at": 1797608153.62855,
+    "id": "0c2ac7199ea982976746ae81476beb403f924ee60f1702c683fee6f538df8128"
+  },
+  {
+    "subject": "trust-anchors",
+    "predicate": "cannot-be-derived-from",
+    "object": "mechanism-alone",
+    "confidence": {
+      "level": 0.55,
+      "decomposition": null,
+      "source": {
+        "kind": "generated",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T15:36:23Z",
+        "model": "claude-opus-5-5"
+      }
+    },
+    "modality": "analytic",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumes that no purely algorithmic process (e.g. proof-of-work consensus) can count as a trust root without an element of human choice.",
+    "created_at": 1797608183.2618425,
+    "id": "ed82d46491147c6e1e4fd0650a54c63df3696d790b7554cb8626af625bd2f3e6"
+  },
+  {
+    "subject": "cryptographic-primitives",
+    "predicate": "remain",
+    "object": "sufficiently-reliable",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "generated",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T15:36:25Z",
+        "model": "claude-opus-5-5"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumes cryptography is roughly a solved layer, so effort is better spent on governance; threats like quantum attacks or implementation bugs could undo this.",
+    "created_at": 1797608185.214863,
+    "id": "de5d812e4718d4929769208e8f2a54f9bac1d445227f6a196ef0acc41f99a258"
+  },
+  {
+    "subject": "governance-mechanisms",
+    "predicate": "can-be-improved-by",
+    "object": "deliberate-design",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "generated",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T15:36:26Z",
+        "model": "claude-opus-5-5"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": null,
+    "killed_by": null,
+    "notes": "Assumes governance is tractable, so that calling it 'the real problem' guides useful work rather than describing an unsolvable condition.",
+    "created_at": 1797608186.9185145,
+    "id": "478526345a3a74c6438d685b376355e92361e566657a6d5a1c4bf5d6130af0bf"
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "title": "\u00a72.01 A and \u00a72.09 E \u2022 Six councilors plus the Chief Moderator. With all seven se",
+    "description": "\u00a72.01 A and \u00a72.09 E \u2022 Six councilors plus the Chief Moderator. With all seven seats filled, four members form quorum.",
+    "evidence_type": "observation",
+    "source": "https://www.osmio.ch/municipal-article-02.html",
+    "reliability": 0.5,
+    "provenance": {
+      "kind": "recorded",
+      "evidence_id": "evd_87218aa9b22446baa8003616d336c3d9",
+      "url": "https://www.osmio.ch/municipal-article-02.html",
+      "quote": "Four members of the Governing Body shall constitute a quorum",
+      "retrieved_at": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797612372.2012503,
+    "id": "src-body"
+  },
+  {
+    "title": "\u00a72.09 D \u2022 Use the members attending for an ordinary decision, subject to excepti",
+    "description": "\u00a72.09 D \u2022 Use the members attending for an ordinary decision, subject to exceptions.",
+    "evidence_type": "observation",
+    "source": "https://www.osmio.ch/municipal-article-02.html",
+    "reliability": 0.5,
+    "provenance": {
+      "kind": "recorded",
+      "evidence_id": "evd_eb794cd35ffc4f4eb0ebfafdc2dee831",
+      "url": "https://www.osmio.ch/municipal-article-02.html",
+      "quote": "majority of the members present",
+      "retrieved_at": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797612372.201256,
+    "id": "src-majority"
+  },
+  {
+    "title": "\u00a72.09 D \u2022 Count the entire membership for ordinances and resolutions.",
+    "description": "\u00a72.09 D \u2022 Count the entire membership for ordinances and resolutions.",
+    "evidence_type": "observation",
+    "source": "https://www.osmio.ch/municipal-article-02.html",
+    "reliability": 0.5,
+    "provenance": {
+      "kind": "recorded",
+      "evidence_id": "evd_1e8abdc9ef7f4604a84b02c9254150dc",
+      "url": "https://www.osmio.ch/municipal-article-02.html",
+      "quote": "majority of all of the members",
+      "retrieved_at": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797612372.2012596,
+    "id": "src-ordinance"
+  },
+  {
+    "title": "\u00a75.17 D \u2022 Only Utilities Commission removal. Cause and the membership vote are b",
+    "description": "\u00a75.17 D \u2022 Only Utilities Commission removal. Cause and the membership vote are both required. The commission decides whether absences were excused.",
+    "evidence_type": "observation",
+    "source": "https://www.osmio.ch/municipal-article-05.html",
+    "reliability": 0.5,
+    "provenance": {
+      "kind": "recorded",
+      "evidence_id": "evd_d86ca1bf041d49438e974e53d8a6c059",
+      "url": "https://www.osmio.ch/municipal-article-05.html",
+      "quote": "two-thirds of the membership of the Governing Body",
+      "retrieved_at": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797612372.2012622,
+    "id": "src-removal"
+  }
+]

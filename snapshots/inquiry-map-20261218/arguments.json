@@ -1,0 +1,416 @@
+[
+  {
+    "conclusion": "membership",
+    "premises": [
+      "case"
+    ],
+    "pattern": "modus_ponens",
+    "label": "supports: Worked hypothetical \u2022 A commission member replaces a certifi",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "authored",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:03:47Z"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797609827.7479415,
+    "id": "8b18eefe9b51c6f2d546d782ed6bedc6f3270ff649ba7fde33587bbd9f4cd8ed"
+  },
+  {
+    "conclusion": "case",
+    "premises": [
+      "counter"
+    ],
+    "pattern": "modus_ponens",
+    "label": "supports: Two worlds produce the same two valid credentials. In one, o",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "authored",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:03:47Z"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797609827.7517881,
+    "id": "8c2e78d4c725848973628a8d20d3743355929391f39e2c02433ea8fcfe7609c6"
+  },
+  {
+    "conclusion": "remedy",
+    "premises": [
+      "appeal"
+    ],
+    "pattern": "modus_ponens",
+    "label": "supports: If an eligible member is excluded and a reviewer agrees befo",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "authored",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:03:47Z"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797609827.7556772,
+    "id": "e28347917d845ae22efa80998e54ad7faf5a48ca5f39317eab085b702e4134eb"
+  },
+  {
+    "conclusion": "privacy",
+    "premises": [
+      "rules"
+    ],
+    "pattern": "induction",
+    "label": "grounds: Roberta\u2019s Rules, Voting on a Motion, item 5. Describes encry",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "authored",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:03:47Z"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797609827.759538,
+    "id": "0a0722289d17b84de37686dc26b31170ded77af80464d5cba69818af81653efd"
+  },
+  {
+    "conclusion": "mandate",
+    "premises": [
+      "charter"
+    ],
+    "pattern": "induction",
+    "label": "grounds: City of Osmio, Charter preamble. Describes citizens and user",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "authored",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:03:47Z"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797609827.7633817,
+    "id": "674bc131913b7bdd6e432cc85a1738a029c960308a2eced986d0bee0a75a1829"
+  },
+  {
+    "conclusion": "control",
+    "premises": [
+      "w3c"
+    ],
+    "pattern": "induction",
+    "label": "grounds: W3C Verifiable Credentials Data Model 2.0, trust model. Cred",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "authored",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:03:47Z"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797609827.7674346,
+    "id": "e0982c8764864e8df6235ec551085bef7e5aee199cf7b64163b63b1c1d4a5309"
+  },
+  {
+    "conclusion": "remedy",
+    "premises": [
+      "nist"
+    ],
+    "pattern": "induction",
+    "label": "grounds: NIST SP 800-63A-4, redress. Requires accessible complaint me",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "authored",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:03:47Z"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797609827.7714174,
+    "id": "c82e03b3b935539864c14274c3083ccfd9a635d93ca9db5afd6191d1e3b18292"
+  },
+  {
+    "conclusion": "appeal",
+    "premises": [
+      "icann"
+    ],
+    "pattern": "induction",
+    "label": "grounds: ICANN UDRP \u00a74(k). A registrar waits ten business days before",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "authored",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:03:47Z"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797609827.775501,
+    "id": "b6c088c29c952be7a650e81456615e45bd37665be5f82f109806c7d43564717f"
+  },
+  {
+    "conclusion": "jurisdiction",
+    "premises": [
+      "advice"
+    ],
+    "pattern": "modus_ponens",
+    "label": "supports: Counterexample \u2022 An expert persuades every voter. If each ca",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "authored",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:29:45Z"
+      }
+    },
+    "defeaters": [
+      {
+        "type": "rebutting",
+        "description": "[edge:refutes] A sole provider can effectively exclude people without a for",
+        "status": "active",
+        "response": null,
+        "answered_by": null,
+        "reviewed_by": null
+      }
+    ],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797611385.6695173,
+    "id": "f560fe16fe0b92f5f7152d2a6b998234e141f3f577af6a3b89750cfbf43fdb9d"
+  },
+  {
+    "conclusion": "jurisdiction",
+    "premises": [
+      "utility"
+    ],
+    "pattern": "modus_ponens",
+    "label": "supports: Osmio Utilities Commission \u2022 Separate the attendance record,",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "authored",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:29:45Z"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797611385.6750321,
+    "id": "aafdf0a467f6fec16eee3b67abe131adcbe23543401e2b17f341b397281882b3"
+  },
+  {
+    "conclusion": "utility",
+    "premises": [
+      "utilitysource"
+    ],
+    "pattern": "induction",
+    "label": "grounds: Charter Article V \u00a75.17 B\u2013D. This commission has exceptional",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "authored",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:29:45Z"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797611385.6804433,
+    "id": "ec7f667f051d457d2d7bba6125417ed2f2d631462a4e95de0c1fb1771e18f9bf"
+  },
+  {
+    "conclusion": "utility",
+    "premises": [
+      "groundscheck"
+    ],
+    "pattern": "modus_ponens",
+    "label": "supports: Hypothetical \u2022 Hold attendance fixed at three consecutive ab",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "authored",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:29:45Z"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797611385.6859787,
+    "id": "a97a2cfbd89a555a423048342bd39fac9b181dac4d68d3279c5c6df8a9daf4ff"
+  },
+  {
+    "conclusion": "recorderror",
+    "premises": [
+      "courtcheck"
+    ],
+    "pattern": "induction",
+    "label": "grounds: Article IV \u00a74.01 B gives the municipal judge jurisdiction ov",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "authored",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:29:45Z"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797611385.6914349,
+    "id": "1e7bc69030eae6e72acb51dc556da94eaa41372102e0cceed2e00f899d30e484"
+  },
+  {
+    "conclusion": "knowledgegap",
+    "premises": [
+      "participationsources"
+    ],
+    "pattern": "induction",
+    "label": "grounds: Compare Article V opening on signed activity and attendance ",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "authored",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:29:45Z"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797611385.6969993,
+    "id": "5b23aa8ce5ef9fa3a28df3582a6fdfe28b1056324f7b89cea2c093d772f67dcf"
+  },
+  {
+    "conclusion": "transfer-example",
+    "premises": [
+      "utilitysource"
+    ],
+    "pattern": "induction",
+    "label": "grounds: Charter Article V \u00a75.17 B\u2013D. This commission has exceptional",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "authored",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:33:53Z"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797611633.051575,
+    "id": "14ad8dc6d74ba5a490fa07ca782f2b848c6cb8c221c4e5323b916d8a3f587a95"
+  }
+]

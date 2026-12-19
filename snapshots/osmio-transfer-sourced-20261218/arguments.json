@@ -1,0 +1,515 @@
+[
+  {
+    "conclusion": "method",
+    "premises": [
+      "article2"
+    ],
+    "pattern": "induction",
+    "label": "grounds: Charter \u00a7\u00a72.01 A, 2.09 D\u2013E. Six councilors and Chief Moderat",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "authored",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:37:25Z"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797611845.4406629,
+    "id": "afbc918b070839edd4cc318b4da786908f8479bd63d9d11e2f121e1809d15930"
+  },
+  {
+    "conclusion": "method",
+    "premises": [
+      "article5"
+    ],
+    "pattern": "induction",
+    "label": "grounds: \u00a75.17 D. Utilities Commission judges good cause for absences",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "authored",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:37:25Z"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797611845.442528,
+    "id": "994f5113afcae798b9aee7e07993f4e90874f2e50f36552569168c7245c87ed6"
+  },
+  {
+    "conclusion": "pilot",
+    "premises": [
+      "instrument"
+    ],
+    "pattern": "modus_ponens",
+    "label": "supports: Exhaustive diagnostic. For each attendance p=4..7 and affirm",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "authored",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:37:25Z"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797611845.4442236,
+    "id": "c3ae7e15c8a87f677f4b47c0629b7d1565a430f5abc4eee4b44c53590796ee10"
+  },
+  {
+    "conclusion": "instrument",
+    "premises": [
+      "shortcut"
+    ],
+    "pattern": "modus_ponens",
+    "label": "supports: Using majority present for every decision scores 70/78, incl",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "authored",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:37:25Z"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797611845.44618,
+    "id": "e3272a89758b7cc1df3d7a623688256f173dd3591d1df471e81063fb7a9b2135"
+  },
+  {
+    "conclusion": "limits",
+    "premises": [
+      "src-body"
+    ],
+    "pattern": "induction",
+    "label": "grounds: \u00a72.01 A and \u00a72.09 E \u2022 Six councilors plus the Chief Moderator. With all seven se",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "authored",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:46:12Z"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797612372.2016373,
+    "id": "76dfe958330b3c5ee5f5c834847cbec8c5023fee134c06b069be1e80993fae80"
+  },
+  {
+    "conclusion": "ordinary",
+    "premises": [
+      "src-majority"
+    ],
+    "pattern": "induction",
+    "label": "grounds: \u00a72.09 D \u2022 Use the members attending for an ordinary decision, subject to excepti",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "authored",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:46:12Z"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797612372.204537,
+    "id": "23ca6a5da8f8cfa95f6b915e53ba1aba1c166c6eaed5307098ffd1c9bf6e04f4"
+  },
+  {
+    "conclusion": "ordinance",
+    "premises": [
+      "src-ordinance"
+    ],
+    "pattern": "induction",
+    "label": "grounds: \u00a72.09 D \u2022 Count the entire membership for ordinances and resolutions.",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "authored",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:46:12Z"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797612372.2075562,
+    "id": "bf0ccbb20645512d0a3953ff4289e3474ad9447b9d9a0ae2dbf9e03be6d8ebaa"
+  },
+  {
+    "conclusion": "removal",
+    "premises": [
+      "src-removal"
+    ],
+    "pattern": "induction",
+    "label": "grounds: \u00a75.17 D \u2022 Only Utilities Commission removal. Cause and the membership vote are b",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "authored",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:46:12Z"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797612372.2105167,
+    "id": "fc746339b45454de15a08f6fae315742a62cdc0fdedb44155726831fb36479e0"
+  },
+  {
+    "conclusion": "article2",
+    "premises": [
+      "src-body"
+    ],
+    "pattern": "induction",
+    "label": "grounds: \u00a72.01 A and \u00a72.09 E \u2022 Six councilors plus the Chief Moderator. With all seven se",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "authored",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:46:12Z"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797612372.2137365,
+    "id": "9f5dc0825df76d39b5f794a476eab2811bd8b6e993c9d38be00b5f6dedd41386"
+  },
+  {
+    "conclusion": "article2",
+    "premises": [
+      "src-majority"
+    ],
+    "pattern": "induction",
+    "label": "grounds: \u00a72.09 D \u2022 Use the members attending for an ordinary decision, subject to excepti",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "authored",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:46:12Z"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797612372.216772,
+    "id": "7f11725c14753f930dfcaa52a9a67a301c89161e4283536fdfc38b0550672332"
+  },
+  {
+    "conclusion": "article2",
+    "premises": [
+      "src-ordinance"
+    ],
+    "pattern": "induction",
+    "label": "grounds: \u00a72.09 D \u2022 Count the entire membership for ordinances and resolutions.",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "authored",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:46:12Z"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797612372.2201176,
+    "id": "550ab92a6d328d9ac5cad781ee3369e9034ba804da6d65dc8043ff1e4c7cfeff"
+  },
+  {
+    "conclusion": "article5",
+    "premises": [
+      "src-removal"
+    ],
+    "pattern": "induction",
+    "label": "grounds: \u00a75.17 D \u2022 Only Utilities Commission removal. Cause and the membership vote are b",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "authored",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:46:12Z"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797612372.2232702,
+    "id": "c10581dc7734bb8dae0e6d6a7b06c9ac99332693350c147f21c11b71efe3197f"
+  },
+  {
+    "conclusion": "instrument",
+    "premises": [
+      "ordinary"
+    ],
+    "pattern": "modus_ponens",
+    "label": "supports: Ordinary decision \u2022 More than half of attendees must vote ye",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "authored",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:46:12Z"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797612372.2268872,
+    "id": "31aa0ff5d9dbd5f580e89ad428332340098c33d1ac9deb49b14b24e9c815a83c"
+  },
+  {
+    "conclusion": "instrument",
+    "premises": [
+      "ordinance"
+    ],
+    "pattern": "modus_ponens",
+    "label": "supports: Ordinance or resolution \u2022 Four affirmative votes are require",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "authored",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:46:12Z"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797612372.2302902,
+    "id": "f256128274b2c203e2e591bea05b2eaef1a4d349b7d3081a4a9aa8a7f994bd52"
+  },
+  {
+    "conclusion": "instrument",
+    "premises": [
+      "removal"
+    ],
+    "pattern": "modus_ponens",
+    "label": "supports: Utilities removal \u2022 Five affirmative votes are required with",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "authored",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:46:12Z"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797612372.2337577,
+    "id": "819c848d57a7d75807871ccea3f6363608fbf497ba2ead7e66b0a994c63ccca8"
+  },
+  {
+    "conclusion": "instrument",
+    "premises": [
+      "limits"
+    ],
+    "pattern": "modus_ponens",
+    "label": "supports: Scope \u2022 Charter text checked 2026-12-18. All seven seats occ",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "authored",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:46:12Z"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797612372.2371972,
+    "id": "0ce000e44fb70def19178f3318f10d097d7e804e4a8a86ce3e83ab901f98f095"
+  },
+  {
+    "conclusion": "pair",
+    "premises": [
+      "ordinary"
+    ],
+    "pattern": "modus_ponens",
+    "label": "supports: Ordinary decision \u2022 More than half of attendees must vote ye",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "authored",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:46:12Z"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797612372.2406769,
+    "id": "8d2e1e7e0716516d052a7cea5625d7debc7d902afd56efc35278e6401ebe44e3"
+  },
+  {
+    "conclusion": "pair",
+    "premises": [
+      "ordinance"
+    ],
+    "pattern": "modus_ponens",
+    "label": "supports: Ordinance or resolution \u2022 Four affirmative votes are require",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "authored",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:46:12Z"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797612372.2443352,
+    "id": "71e75d692dc070469135c5189004e645bd74bcc45dc015082f115a1ab5b3f918"
+  },
+  {
+    "conclusion": "pair",
+    "premises": [
+      "removal"
+    ],
+    "pattern": "modus_ponens",
+    "label": "supports: Utilities removal \u2022 Five affirmative votes are required with",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "authored",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:46:12Z"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797612372.247925,
+    "id": "8adf35b8d14a791e1034b44b09c43fb8a65347423bc575703f40017b8ac31cd1"
+  }
+]

@@ -1,0 +1,202 @@
+[
+  {
+    "from_id": "method",
+    "rel": "narrows",
+    "to": "pilot",
+    "notes": "",
+    "created_at": 1797611845.4405158,
+    "id": "4045a2ce871bbad5a9bf95393343d19222900b3fa26828542194d76ec43877e9"
+  },
+  {
+    "from_id": "article2",
+    "rel": "grounds",
+    "to": "method",
+    "notes": "",
+    "created_at": 1797611845.4405627,
+    "id": "f3448150684afad97fe880d50bc83a7077ffa0866483ef11b4547b7c842bd5cd"
+  },
+  {
+    "from_id": "article5",
+    "rel": "grounds",
+    "to": "method",
+    "notes": "",
+    "created_at": 1797611845.440577,
+    "id": "89c26a5cc3bda842d09f6c4c58e9d7edb7abdde5d2d1dbe47346b5c9edc75fb4"
+  },
+  {
+    "from_id": "instrument",
+    "rel": "supports",
+    "to": "pilot",
+    "notes": "",
+    "created_at": 1797611845.440588,
+    "id": "bf1e7af64f5b5ea627608d429a42445dffe1fc6be312fb745c687b8120c8c1d2"
+  },
+  {
+    "from_id": "shortcut",
+    "rel": "supports",
+    "to": "instrument",
+    "notes": "",
+    "created_at": 1797611845.4405985,
+    "id": "a7b14448b73fe1d153b02f66e04b6e34cec2cef623951845f3c316a54b133088"
+  },
+  {
+    "from_id": "design",
+    "rel": "narrows",
+    "to": "shortcut",
+    "notes": "",
+    "created_at": 1797611845.440609,
+    "id": "0476d90fe43fb71059946ef69983424ff1c3cf473c169c70209d06645be3899f"
+  },
+  {
+    "from_id": "rubric",
+    "rel": "narrows",
+    "to": "method",
+    "notes": "",
+    "created_at": 1797611845.440619,
+    "id": "8c3eb78e74191a8934500a9ae06b078e69b2c6a78504e90e0226faba064ae8b2"
+  },
+  {
+    "from_id": "status",
+    "rel": "narrows",
+    "to": "pilot",
+    "notes": "",
+    "created_at": 1797611872.604764,
+    "id": "5e41c7c0813dfd0811c14db40ddf0c5827e103d636299234934cbf85921e3118"
+  },
+  {
+    "from_id": "pair",
+    "rel": "narrows",
+    "to": "instrument",
+    "notes": "",
+    "created_at": 1797611872.604808,
+    "id": "9ae28fb8e9764229cb761bb46bdefecd24477f75847ce091af55bd67a77145ae"
+  },
+  {
+    "from_id": "exhaustive",
+    "rel": "narrows",
+    "to": "pair",
+    "notes": "",
+    "created_at": 1797611872.6048222,
+    "id": "9349f461c7162c57df1f257b1b63eb085b57d85fbecc06aebbd900db7229c5f1"
+  },
+  {
+    "from_id": "src-body",
+    "rel": "grounds",
+    "to": "limits",
+    "notes": "",
+    "created_at": 1797612372.201416,
+    "id": "bcbdad49b9180d3f0ebef8c5ece98de0be8c9a4b3132c312021f2ceead12895f"
+  },
+  {
+    "from_id": "src-majority",
+    "rel": "grounds",
+    "to": "ordinary",
+    "notes": "",
+    "created_at": 1797612372.2014613,
+    "id": "8022c3eae446aa080d83ddd1e3b0228ad398417c093f2c671aa90fe44a77a1e1"
+  },
+  {
+    "from_id": "src-ordinance",
+    "rel": "grounds",
+    "to": "ordinance",
+    "notes": "",
+    "created_at": 1797612372.2014756,
+    "id": "348c917d5bddd3aba6252ca6a35836f1c6cd3bc607c34de2bf33c0bb5201221d"
+  },
+  {
+    "from_id": "src-removal",
+    "rel": "grounds",
+    "to": "removal",
+    "notes": "",
+    "created_at": 1797612372.2014868,
+    "id": "a718d59f623c318c4fd1756493740cf44449feff826ceae2f782226f88bea46a"
+  },
+  {
+    "from_id": "src-body",
+    "rel": "grounds",
+    "to": "article2",
+    "notes": "",
+    "created_at": 1797612372.2014978,
+    "id": "efccd5f3638ce14c7c3ae53bcfd96b09be30cd7aeea5195f4d95cab342dbbfd6"
+  },
+  {
+    "from_id": "src-majority",
+    "rel": "grounds",
+    "to": "article2",
+    "notes": "",
+    "created_at": 1797612372.2015078,
+    "id": "616b059a41d8d437702225f68abbd28bcffbd2ad9cc59cfdf01e6030a5d2ba17"
+  },
+  {
+    "from_id": "src-ordinance",
+    "rel": "grounds",
+    "to": "article2",
+    "notes": "",
+    "created_at": 1797612372.2015173,
+    "id": "ad31bc773e4bb22fb9dac2adc2c9aa821a7b696f86580f3492b86425db713792"
+  },
+  {
+    "from_id": "src-removal",
+    "rel": "grounds",
+    "to": "article5",
+    "notes": "",
+    "created_at": 1797612372.201527,
+    "id": "c432d08c5df1ba43730a68a658e2ab8b2907d31393014acab5857c8b09a69a05"
+  },
+  {
+    "from_id": "ordinary",
+    "rel": "supports",
+    "to": "instrument",
+    "notes": "",
+    "created_at": 1797612372.2015364,
+    "id": "cd0db3401b4c345dfe8983d85632fa7afa916e9a95620ccc8530143612138626"
+  },
+  {
+    "from_id": "ordinance",
+    "rel": "supports",
+    "to": "instrument",
+    "notes": "",
+    "created_at": 1797612372.201546,
+    "id": "a84faf8e0ea868c96e20c823ad4d1742263edc033fe0f5df3764c4fa5611abd9"
+  },
+  {
+    "from_id": "removal",
+    "rel": "supports",
+    "to": "instrument",
+    "notes": "",
+    "created_at": 1797612372.2015553,
+    "id": "7f5d13544d6aeb751319540196c68d67c489c4089a1f7f814927447c7b2118c1"
+  },
+  {
+    "from_id": "limits",
+    "rel": "supports",
+    "to": "instrument",
+    "notes": "",
+    "created_at": 1797612372.2015648,
+    "id": "829e791d6c197cfa275b74d9257c72b2d7104fc03f2524bf9db06b51d2cf5c6e"
+  },
+  {
+    "from_id": "ordinary",
+    "rel": "supports",
+    "to": "pair",
+    "notes": "",
+    "created_at": 1797612372.2015746,
+    "id": "170bc97b319e4d4450f9de2345f228eae7b5717257df7333f9dabda84d6e4a17"
+  },
+  {
+    "from_id": "ordinance",
+    "rel": "supports",
+    "to": "pair",
+    "notes": "",
+    "created_at": 1797612372.2015839,
+    "id": "f4a387fa207f77d28f772bc898628a8bc8673f9f66cfde4f370e06f130c81285"
+  },
+  {
+    "from_id": "removal",
+    "rel": "supports",
+    "to": "pair",
+    "notes": "",
+    "created_at": 1797612372.2015934,
+    "id": "523d3e2574e664e60156464efe28250b4d38565d7a5b84126bd70876498df492"
+  }
+]

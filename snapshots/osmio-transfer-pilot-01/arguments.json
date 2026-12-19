@@ -1,0 +1,110 @@
+[
+  {
+    "conclusion": "method",
+    "premises": [
+      "article2"
+    ],
+    "pattern": "induction",
+    "label": "grounds: Charter \u00a7\u00a72.01 A, 2.09 D\u2013E. Six councilors and Chief Moderat",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "authored",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:37:25Z"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797611845.4406629,
+    "id": "afbc918b070839edd4cc318b4da786908f8479bd63d9d11e2f121e1809d15930"
+  },
+  {
+    "conclusion": "method",
+    "premises": [
+      "article5"
+    ],
+    "pattern": "induction",
+    "label": "grounds: \u00a75.17 D. Utilities Commission judges good cause for absences",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "authored",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:37:25Z"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797611845.442528,
+    "id": "994f5113afcae798b9aee7e07993f4e90874f2e50f36552569168c7245c87ed6"
+  },
+  {
+    "conclusion": "pilot",
+    "premises": [
+      "instrument"
+    ],
+    "pattern": "modus_ponens",
+    "label": "supports: Exhaustive diagnostic. For each attendance p=4..7 and affirm",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "authored",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:37:25Z"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797611845.4442236,
+    "id": "c3ae7e15c8a87f677f4b47c0629b7d1565a430f5abc4eee4b44c53590796ee10"
+  },
+  {
+    "conclusion": "instrument",
+    "premises": [
+      "shortcut"
+    ],
+    "pattern": "modus_ponens",
+    "label": "supports: Using majority present for every decision scores 70/78, incl",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "authored",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:37:25Z"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797611845.44618,
+    "id": "e3272a89758b7cc1df3d7a623688256f173dd3591d1df471e81063fb7a9b2135"
+  }
+]

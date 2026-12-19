@@ -1,0 +1,196 @@
+[
+  {
+    "conclusion": "2d2cfc94782eb5db39379e3029c7d9e182c3f7493059346f6731cf7b3125f922",
+    "premises": [
+      "3fe43db2cf8ef35c317f99297523f28c007ec3ab5894d9bd7409a728345800b3",
+      "f1a7744b5d65350303030ba29546ce5e8f55c21f8b177f3f70fdee000a68a390"
+    ],
+    "pattern": "induction",
+    "label": "PKI and blockchain cases both bottom out in human trust-anchor decisions",
+    "confidence": {
+      "level": 0.75,
+      "decomposition": null,
+      "source": {
+        "kind": "generated",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T15:36:05Z",
+        "model": "claude-opus-5-5"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797608165.0150504,
+    "id": "7a92b21d4856cc809e4bed2b3421c92d1a9c4f4feb5d550d18e010b22cd0168f"
+  },
+  {
+    "conclusion": "00bb0610532dcc8e841031d4d10716f70ca735726381e3ddfb0873eecb104499",
+    "premises": [
+      "2d2cfc94782eb5db39379e3029c7d9e182c3f7493059346f6731cf7b3125f922",
+      "f1a7744b5d65350303030ba29546ce5e8f55c21f8b177f3f70fdee000a68a390"
+    ],
+    "pattern": "abduction",
+    "label": "Discretion reappears at oracles, upgrades and disputes, so crypto relocates rather than removes authority",
+    "confidence": {
+      "level": 0.7,
+      "decomposition": null,
+      "source": {
+        "kind": "generated",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T15:36:07Z",
+        "model": "claude-opus-5-5"
+      }
+    },
+    "defeaters": [
+      {
+        "type": "rebutting",
+        "description": "Some systems reduce discretion to a small, fixed starting choice. Proof-of-work longest-chain consensus or a fixed genesis block reduce ongoing discretion so far that calling the result 'someone's judgment' may stretch the term. On that reading, authority is spread so thin and fixed so early that it is effectively replaced by mechanism.",
+        "status": "active",
+        "response": null,
+        "answered_by": null,
+        "reviewed_by": null
+      }
+    ],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797608167.6697683,
+    "id": "085e797e3bb86ae5ac833c88b41da5ca907933a860b1f45c3f7bb51eb058882b"
+  },
+  {
+    "conclusion": "556a4a3dfa7aa9a3146c13078415fcd2d7fbc8f6a06de1648237e7aef0791d93",
+    "premises": [
+      "946f2248fa38b3674e9d60dcf5b5d76340c824a3fbe60c56a3d0c0e1f9d65f53",
+      "3fe43db2cf8ef35c317f99297523f28c007ec3ab5894d9bd7409a728345800b3"
+    ],
+    "pattern": "induction",
+    "label": "Transparency logs and CA distrust show tech makes authority observable and replaceable",
+    "confidence": {
+      "level": 0.78,
+      "decomposition": null,
+      "source": {
+        "kind": "generated",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T15:36:10Z",
+        "model": "claude-opus-5-5"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797608170.7684877,
+    "id": "3e2bf9a5cdae2f081841a129ffbfa49c8bb4c3d5a1e2fa54e060305b0fcdfd5f"
+  },
+  {
+    "conclusion": "d6bbb4e7f8845c21e6bb3e3d3ee3f7309696f9a477ab295c9ad2fb13d5a27cd9",
+    "premises": [
+      "7a84385a161f9ea61d6c8a4d78852c257fd051e8b925e17d9fae06b7776df62f",
+      "3fe43db2cf8ef35c317f99297523f28c007ec3ab5894d9bd7409a728345800b3"
+    ],
+    "pattern": "induction",
+    "label": "Incident root causes point to process and governance failures",
+    "confidence": {
+      "level": 0.68,
+      "decomposition": null,
+      "source": {
+        "kind": "generated",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T15:36:13Z",
+        "model": "claude-opus-5-5"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797608173.3671873,
+    "id": "caafa2361186a7ffc3efdef7b35686f3528d9010bb0c5d5e310785880f380f96"
+  },
+  {
+    "conclusion": "0c2ac7199ea982976746ae81476beb403f924ee60f1702c683fee6f538df8128",
+    "premises": [
+      "d6bbb4e7f8845c21e6bb3e3d3ee3f7309696f9a477ab295c9ad2fb13d5a27cd9",
+      "00bb0610532dcc8e841031d4d10716f70ca735726381e3ddfb0873eecb104499"
+    ],
+    "pattern": "modus_ponens",
+    "label": "If authority is ineliminable and failures are governance failures, governance is the binding constraint",
+    "confidence": {
+      "level": 0.62,
+      "decomposition": null,
+      "source": {
+        "kind": "generated",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T15:36:17Z",
+        "model": "claude-opus-5-5"
+      }
+    },
+    "defeaters": [
+      {
+        "type": "undercutting",
+        "description": "Governance and cryptography are not separate. Threshold signatures, zero-knowledge proofs and verifiable logs are what make plural, observable and appealable governance possible at scale. Without new cryptography, many governance designs could not be built. So 'governance, not cryptography' is a false choice.",
+        "status": "active",
+        "response": null,
+        "answered_by": null,
+        "reviewed_by": null
+      }
+    ],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797608177.554017,
+    "id": "7855b2eb94f488b55c654068f0951d3ff25489cde2f8be35be860a7a96ae81a8"
+  },
+  {
+    "conclusion": "b533008c12112e87aabea6a25e2daff6b9b2c4332b8ba43d0d7d63b007ab3e01",
+    "premises": [
+      "2d2cfc94782eb5db39379e3029c7d9e182c3f7493059346f6731cf7b3125f922",
+      "00bb0610532dcc8e841031d4d10716f70ca735726381e3ddfb0873eecb104499",
+      "556a4a3dfa7aa9a3146c13078415fcd2d7fbc8f6a06de1648237e7aef0791d93",
+      "0c2ac7199ea982976746ae81476beb403f924ee60f1702c683fee6f538df8128"
+    ],
+    "pattern": "modus_ponens",
+    "label": "Judgment is the root, tech can only constrain it, so governance is the real problem",
+    "confidence": {
+      "level": 0.7,
+      "decomposition": null,
+      "source": {
+        "kind": "generated",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T15:36:21Z",
+        "model": "claude-opus-5-5"
+      }
+    },
+    "defeaters": [],
+    "support_mode": null,
+    "support_mode_set_by": null,
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "notes": "",
+    "created_at": 1797608181.5025191,
+    "id": "2293600a246ee3e4d704b66667c9fba1c792233e9efd0e748e1e1e98dc3042b0"
+  }
+]

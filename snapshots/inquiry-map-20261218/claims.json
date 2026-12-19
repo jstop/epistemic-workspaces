@@ -1,0 +1,1892 @@
+[
+  {
+    "subject": "When a claim about someone changes what they can do, accountability depends on whether a successful challenge can change the outcome in time. The scope of that remedy may be smaller than the scope of the credential.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:03:47Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": true,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "thesis",
+    "status": "open",
+    "killed_by": null,
+    "notes": "When a claim about someone changes what they can do, accountability depends on whether a successful challenge can change the outcome in time. The scope of that remedy may be smaller than the scope of the credential.",
+    "created_at": 1797609827.7472372,
+    "id": "root"
+  },
+  {
+    "subject": "Knowledge and judgment \u2014 What makes a claim worth believing? A durable history can expose inconsistency while discouraging correction. A claim should survive removal of the author's prestige if its evidence is sufficient.\n\nWorkspaces (5)\naccountable-reasoning, epistemic-commitment, epistemic-zero-point, hinge-thesis, zero-point-osmio-floor",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:03:47Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Knowledge and judgment \u2014 What makes a claim worth believing? A durable history can expose inconsistency while discouraging correction. A claim should survive removal of the author's prestige if its evidence is sufficient.\n\nWorkspaces (5)\naccountable-reasoning, epistemic-commitment, epistemic-zero-point, hinge-thesis, zero-point-osmio-floor",
+    "created_at": 1797609827.7472548,
+    "id": "judgment"
+  },
+  {
+    "subject": "Proposed test \u2022 Blind reviewers to identity, then reveal relevant expertise, then institutional rank. Score whether they correct a planted factual error at each stage. Reputation that increases acceptance of errors is a cost.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:03:47Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Proposed test \u2022 Blind reviewers to identity, then reveal relevant expertise, then institutional rank. Score whether they correct a planted factual error at each stage. Reputation that increases acceptance of errors is a cost.",
+    "created_at": 1797609827.7472684,
+    "id": "judgment-test"
+  },
+  {
+    "subject": "Political explanation \u2014 Does a political commitment narrow causal reasoning, or do people with narrower explanations select into it? The anti-Zionism variants are competing hypotheses. Repetition supplies no independent observations.\n\nWorkspaces (8)\nanti-zionism-attribution, anti-zionism-attribution-engine, anti-zionism-causal-direction, anti-zionism-symptom, antizionism, antizionism-attribution-engine, antizionism-test, negative-target-containers",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:03:47Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Political explanation \u2014 Does a political commitment narrow causal reasoning, or do people with narrower explanations select into it? The anti-Zionism variants are competing hypotheses. Repetition supplies no independent observations.\n\nWorkspaces (8)\nanti-zionism-attribution, anti-zionism-attribution-engine, anti-zionism-causal-direction, anti-zionism-symptom, antizionism, antizionism-attribution-engine, antizionism-test, negative-target-containers",
+    "created_at": 1797609827.7472808,
+    "id": "attribution"
+  },
+  {
+    "subject": "Proposed test \u2022 Mask group labels in matched pro- and anti-Zionist texts and unrelated movements. Score rival explanations, predictions and responses to disconfirming facts. Use the same authors before and after a stated change of position. Pre-existing differences weaken a causal interpretation.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:03:47Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Proposed test \u2022 Mask group labels in matched pro- and anti-Zionist texts and unrelated movements. Score rival explanations, predictions and responses to disconfirming facts. Use the same authors before and after a stated change of position. Pre-existing differences weaken a causal interpretation.",
+    "created_at": 1797609827.747292,
+    "id": "attribution-test"
+  },
+  {
+    "subject": "Authority and legitimacy \u2014 Whose judgment binds whom? Expertise can warrant belief without conferring power to exclude. A person can also accept an office's jurisdiction while disputing its factual finding.\n\nWorkspaces (12)\ncentral-authority-crux, central-authority-crux-v2, expertise-vs-authority, identity-authority-accountability, identity-authority-accountability-v2, osmio-keri-trust-floor, osmio-keri-trust-floor-v2, three-sources-of-authority, three-sources-of-authority-v2, three-sources-of-authority-v3, trust-anchor-centralization, trust-between-strangers-20261218",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:03:47Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Authority and legitimacy \u2014 Whose judgment binds whom? Expertise can warrant belief without conferring power to exclude. A person can also accept an office's jurisdiction while disputing its factual finding.\n\nWorkspaces (12)\ncentral-authority-crux, central-authority-crux-v2, expertise-vs-authority, identity-authority-accountability, identity-authority-accountability-v2, osmio-keri-trust-floor, osmio-keri-trust-floor-v2, three-sources-of-authority, three-sources-of-authority-v2, three-sources-of-authority-v3, trust-anchor-centralization, trust-between-strangers-20261218",
+    "created_at": 1797609827.7473028,
+    "id": "authority"
+  },
+  {
+    "subject": "Proposed test \u2022 For each contested act identify who sets the rule, finds facts, hears objections and implements relief. Replace the reviewer while holding funding, appointments and access to records fixed. Can the original decision maker still prevent reversal?",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:03:47Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Proposed test \u2022 For each contested act identify who sets the rule, finds facts, hears objections and implements relief. Replace the reviewer while holding funding, appointments and access to records fixed. Can the original decision maker still prevent reversal?",
+    "created_at": 1797609827.7473135,
+    "id": "authority-test"
+  },
+  {
+    "subject": "Technical control and delegation \u2014 What can a verifier establish independently? Separate key control, authorization, factual accuracy and permission to act. A valid signature can accompany a claim outside the signer's mandate.\n\nWorkspaces (12)\nagent-coordination-pki, blockchain-persistence, covenant-protocol-thesis, field-map, field-map-hostile, identity-assurance-combined, identity-without-consensus, issuerless-identity, one-regress, optimal-composition, sovereignty-unified, two-halves",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:03:47Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Technical control and delegation \u2014 What can a verifier establish independently? Separate key control, authorization, factual accuracy and permission to act. A valid signature can accompany a claim outside the signer's mandate.\n\nWorkspaces (12)\nagent-coordination-pki, blockchain-persistence, covenant-protocol-thesis, field-map, field-map-hostile, identity-assurance-combined, identity-without-consensus, issuerless-identity, one-regress, optimal-composition, sovereignty-unified, two-halves",
+    "created_at": 1797609827.7473242,
+    "id": "control"
+  },
+  {
+    "subject": "Proposed test \u2022 Replay three synthetic cases with the same valid signature. Change only the mandate, the truth of the statement or its relevance to the decision. Record which checks distinguish the cases and who must supply missing facts.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:03:47Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Proposed test \u2022 Replay three synthetic cases with the same valid signature. Change only the mandate, the truth of the statement or its relevance to the decision. Record which checks distinguish the cases and who must supply missing facts.",
+    "created_at": 1797609827.7473342,
+    "id": "control-test"
+  },
+  {
+    "subject": "Membership and uniqueness \u2014 What is being counted once, and over what population and period? One seat per eligible commission member and one credential per human worldwide are different requirements.\n\nWorkspaces (7)\ncommons-identity-mapping, global-identity-assurance, global-identity-assurance-v2, osmio-authority-and-uniqueness, osmio-retest, osmio-retest3, sybil-convergence",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:03:47Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Membership and uniqueness \u2014 What is being counted once, and over what population and period? One seat per eligible commission member and one credential per human worldwide are different requirements.\n\nWorkspaces (7)\ncommons-identity-mapping, global-identity-assurance, global-identity-assurance-v2, osmio-authority-and-uniqueness, osmio-retest, osmio-retest3, sybil-convergence",
+    "created_at": 1797609827.747345,
+    "id": "membership"
+  },
+  {
+    "subject": "Proposed test \u2022 Within one Osmio commission compare credential replacement, a second enrollment by the same person, and two eligible people wrongly merged. Specify the membership rule first. Test for both double counting and wrongful exclusion.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:03:47Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Proposed test \u2022 Within one Osmio commission compare credential replacement, a second enrollment by the same person, and two eligible people wrongly merged. Specify the membership rule first. Test for both double counting and wrongful exclusion.",
+    "created_at": 1797609827.747356,
+    "id": "membership-test"
+  },
+  {
+    "subject": "Independent participation \u2014 Can a person participate freely? Distinct participants can act under the same pressure. A voter may need to check a recorded vote while being unable to prove the choice to a buyer.\n\nWorkspaces (4)\ndemocracy-informed-electorate, first-use-personhood-allocation, uniqueness-vs-independence, zk-sensemaking",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:03:47Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Independent participation \u2014 Can a person participate freely? Distinct participants can act under the same pressure. A voter may need to check a recorded vote while being unable to prove the choice to a buyer.\n\nWorkspaces (4)\ndemocracy-informed-electorate, first-use-personhood-allocation, uniqueness-vs-independence, zk-sensemaking",
+    "created_at": 1797609827.747366,
+    "id": "participation"
+  },
+  {
+    "subject": "Proposed test \u2022 Use a mock allocation. Let a voter verify the result privately, then let an observer request proof of the final choice. Test independent verification, live observation and later vote changes separately. Distinguish a public roll call from a secret ballot.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:03:47Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Proposed test \u2022 Use a mock allocation. Let a voter verify the result privately, then let an observer request proof of the final choice. Test independent verification, live observation and later vote changes separately. Distinguish a public roll call from a secret ballot.",
+    "created_at": 1797609827.7473767,
+    "id": "participation-test"
+  },
+  {
+    "subject": "Acceptance and incentives \u2014 Why would a stranger act on an assurance? Acceptance, accuracy and willingness to bear losses can move separately. Popularity alone cannot measure assurance.\n\nWorkspaces (8)\nacceptance-first, coordination-thesis, demo-workspace, identity-adoption-not-technical, identity-problem-solution, identity-problem-solution-v2, my-workspace, workbench-ui-demo",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:03:47Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Acceptance and incentives \u2014 Why would a stranger act on an assurance? Acceptance, accuracy and willingness to bear losses can move separately. Popularity alone cannot measure assurance.\n\nWorkspaces (8)\nacceptance-first, coordination-thesis, demo-workspace, identity-adoption-not-technical, identity-problem-solution, identity-problem-solution-v2, my-workspace, workbench-ui-demo",
+    "created_at": 1797609827.7473867,
+    "id": "adoption"
+  },
+  {
+    "subject": "Proposed test \u2022 Give reviewers identical applications and vary who covers losses and how easy review is. Compare acceptance of eligible and ineligible cases separately. If both increase equally, greater uptake has not improved discrimination.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:03:47Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Proposed test \u2022 Give reviewers identical applications and vary who covers losses and how easy review is. Compare acceptance of eligible and ineligible cases separately. If both increase equally, greater uptake has not improved discrimination.",
+    "created_at": 1797609827.7473972,
+    "id": "adoption-test"
+  },
+  {
+    "subject": "Shared institutions and recourse \u2014 When does a dispute need a common institution? The decisive gap may be the absence of anyone obliged and able to act when the issuer disappears.\n\nWorkspaces (3)\ncommon-public-institutions, global-recourse-alliance, liability-without-sovereignty",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:03:47Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Shared institutions and recourse \u2014 When does a dispute need a common institution? The decisive gap may be the absence of anyone obliged and able to act when the issuer disappears.\n\nWorkspaces (3)\ncommon-public-institutions, global-recourse-alliance, liability-without-sovereignty",
+    "created_at": 1797609827.747407,
+    "id": "remedy"
+  },
+  {
+    "subject": "Proposed test \u2022 Compare reciprocal agreements with a standing appeals body under the same budget and evidence access. Remove the issuer. Track unassigned cases, implemented corrections before deadlines and costs. Equal performance weakens the case for a new body.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:03:47Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Proposed test \u2022 Compare reciprocal agreements with a standing appeals body under the same budget and evidence access. Remove the issuer. Track unassigned cases, implemented corrections before deadlines and costs. Equal performance weakens the case for a new body.",
+    "created_at": 1797609827.7474167,
+    "id": "remedy-test"
+  },
+  {
+    "subject": "A person who privately revises a belief about a stranger exercises judgment without necessarily exercising authority over that stranger. The universal trust thesis needs a distinction between choosing what to believe and having power over another person's options.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:03:47Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "objection",
+    "status": "open",
+    "killed_by": null,
+    "notes": "A person who privately revises a belief about a stranger exercises judgment without necessarily exercising authority over that stranger. The universal trust thesis needs a distinction between choosing what to believe and having power over another person's options.",
+    "created_at": 1797609827.747427,
+    "id": "limit"
+  },
+  {
+    "subject": "The map concerns decisions that affect another person's standing or access. Private belief alone falls outside it. For each decision ask whose acceptance of a correction is necessary for it to take effect.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:03:47Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "The map concerns decisions that affect another person's standing or access. Private belief alone falls outside it. For each decision ask whose acceptance of a correction is necessary for it to take effect.",
+    "created_at": 1797609827.7474368,
+    "id": "boundary"
+  },
+  {
+    "subject": "A correction after a deadline may still repair reputation or compensate a loss. Restoring the original opportunity, compensating a loss and preventing recurrence are distinct outcomes.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:03:47Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "objection",
+    "status": "open",
+    "killed_by": null,
+    "notes": "A correction after a deadline may still repair reputation or compensate a loss. Restoring the original opportunity, compensating a loss and preventing recurrence are distinct outcomes.",
+    "created_at": 1797609827.7474468,
+    "id": "late"
+  },
+  {
+    "subject": "Worked hypothetical \u2022 A commission member replaces a certificate before a close vote. Treating the new key as a new member risks two votes. Rejecting it outright risks zero. A rule allowing one effective ballot per eligible membership and motion needs a way to recognize continuity across replacement. This alone cannot detect duplicate memberships.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:03:47Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Worked hypothetical \u2022 A commission member replaces a certificate before a close vote. Treating the new key as a new member risks two votes. Rejecting it outright risks zero. A rule allowing one effective ballot per eligible membership and motion needs a way to recognize continuity across replacement. This alone cannot detect duplicate memberships.",
+    "created_at": 1797609827.7474566,
+    "id": "case"
+  },
+  {
+    "subject": "Two worlds produce the same two valid credentials. In one, one member replaced a key. In the other, two members each hold one key. A decision using only the number of credentials must give the same answer in both worlds and will be wrong in one. A motion-specific eligibility record could distinguish them without requiring a worldwide count.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:03:47Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Two worlds produce the same two valid credentials. In one, one member replaced a key. In the other, two members each hold one key. A decision using only the number of credentials must give the same answer in both worlds and will be wrong in one. A motion-specific eligibility record could distinguish them without requiring a worldwide count.",
+    "created_at": 1797609827.7474666,
+    "id": "counter"
+  },
+  {
+    "subject": "If an eligible member is excluded and a reviewer agrees before the deadline but the tally stays locked, the review succeeded and the vote was still lost. Compare a provisional ballot with a bounded delay. Also test whether unfounded objections can stall a vote. These are proposed alternatives, not documented Osmio procedures.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:03:47Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "If an eligible member is excluded and a reviewer agrees before the deadline but the tally stays locked, the review succeeded and the vote was still lost. Compare a provisional ballot with a bounded delay. Also test whether unfounded objections can stall a vote. These are proposed alternatives, not documented Osmio procedures.",
+    "created_at": 1797609827.747477,
+    "id": "appeal"
+  },
+  {
+    "subject": "If a voter can convince an outsider of the final choice, private lookup can undermine resistance to pressure. A screenshot might be forgeable or a vote replaceable. The text does not establish transferable proof or a vulnerability.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:03:47Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "If a voter can convince an outsider of the final choice, private lookup can undermine resistance to pressure. A screenshot might be forgeable or a vote replaceable. The text does not establish transferable proof or a vulnerability.",
+    "created_at": 1797609827.7474873,
+    "id": "privacy"
+  },
+  {
+    "subject": "For Osmio as one municipality, separate citizen assent, facility adoption and authority claimed over affected nonmembers. Ask what gives a nonmember standing to challenge a facility decision and who can require the facility to act. The charter preamble alone cannot settle current practice.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:03:47Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "For Osmio as one municipality, separate citizen assent, facility adoption and authority claimed over affected nonmembers. Ask what gives a nonmember standing to challenge a facility decision and who can require the facility to act. The charter preamble alone cannot settle current practice.",
+    "created_at": 1797609827.7474973,
+    "id": "mandate"
+  },
+  {
+    "subject": "Roberta\u2019s Rules, Voting on a Motion, item 5. Describes encrypted ballots and a member's ability to retrieve and decrypt their own vote.\nhttps://www.robertasrules.org/",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:03:47Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Roberta\u2019s Rules, Voting on a Motion, item 5. Describes encrypted ballots and a member's ability to retrieve and decrypt their own vote.\nhttps://www.robertasrules.org/",
+    "created_at": 1797609827.7475076,
+    "id": "rules"
+  },
+  {
+    "subject": "City of Osmio, Charter preamble. Describes citizens and users of facilities whose owners and managers adopt the ordinances.\nhttps://www.osmio.ch/municipal-charter.html",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:03:47Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "City of Osmio, Charter preamble. Describes citizens and users of facilities whose owners and managers adopt the ordinances.\nhttps://www.osmio.ch/municipal-charter.html",
+    "created_at": 1797609827.7475173,
+    "id": "charter"
+  },
+  {
+    "subject": "W3C Verifiable Credentials Data Model 2.0, trust model. Credential verification does not establish the truth of the enclosed assertions.\nhttps://www.w3.org/TR/vc-data-model/",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:03:47Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "W3C Verifiable Credentials Data Model 2.0, trust model. Credential verification does not establish the truth of the enclosed assertions.\nhttps://www.w3.org/TR/vc-data-model/",
+    "created_at": 1797609827.7475271,
+    "id": "w3c"
+  },
+  {
+    "subject": "NIST SP 800-63A-4, redress. Requires accessible complaint mechanisms and assessment of their effectiveness. This does not establish a voting deadline.\nhttps://pages.nist.gov/800-63-4/sp800-63a.html",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:03:47Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "NIST SP 800-63A-4, redress. Requires accessible complaint mechanisms and assessment of their effectiveness. This does not establish a voting deadline.\nhttps://pages.nist.gov/800-63-4/sp800-63a.html",
+    "created_at": 1797609827.7475374,
+    "id": "nist"
+  },
+  {
+    "subject": "ICANN UDRP \u00a74(k). A registrar waits ten business days before implementing a panel's cancellation or transfer decision and specifies what court documentation suspends implementation. An example of a review window, not evidence of optimal timing for votes.\nhttps://www.icann.org/resources/pages/policy-2012-02-25-en",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:03:47Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "ICANN UDRP \u00a74(k). A registrar waits ten business days before implementing a panel's cancellation or transfer decision and specifies what court documentation suspends implementation. An example of a review window, not evidence of optimal timing for votes.\nhttps://www.icann.org/resources/pages/policy-2012-02-25-en",
+    "created_at": 1797609827.7475476,
+    "id": "icann"
+  },
+  {
+    "subject": "When does judgment become authority? A judgment exercises institutional authority where a rule gives it special force in deciding another person's options. That force can be limited to one issue, even when someone else takes the final vote. This is a proposed distinction, not a finding of legitimacy.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:29:45Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "When does judgment become authority? A judgment exercises institutional authority where a rule gives it special force in deciding another person's options. That force can be limited to one issue, even when someone else takes the final vote. This is a proposed distinction, not a finding of legitimacy.",
+    "created_at": 1797611385.6691234,
+    "id": "jurisdiction"
+  },
+  {
+    "subject": "Counterexample \u2022 An expert persuades every voter. If each can disregard the evidence without special procedure, unanimity shows influence but does not establish that the expert holds office or can bind the voters.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:29:45Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Counterexample \u2022 An expert persuades every voter. If each can disregard the evidence without special procedure, unanimity shows influence but does not establish that the expert holds office or can bind the voters.",
+    "created_at": 1797611385.6691394,
+    "id": "advice"
+  },
+  {
+    "subject": "A sole provider can effectively exclude people without a formal mandate. A test based on rules alone misses practical power and dependency.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:29:45Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "objection",
+    "status": "open",
+    "killed_by": null,
+    "notes": "A sole provider can effectively exclude people without a formal mandate. A test based on rules alone misses practical power and dependency.",
+    "created_at": 1797611385.669151,
+    "id": "monopoly"
+  },
+  {
+    "subject": "Test three questions separately. Who has discretion under the rules? Who can prevent the outcome in practice? What justifies either power to the affected person? A different actor may answer each question.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:29:45Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Test three questions separately. Who has discretion under the rules? Who can prevent the outcome in practice? What justifies either power to the affected person? A different actor may answer each question.",
+    "created_at": 1797611385.6691618,
+    "id": "distinction"
+  },
+  {
+    "subject": "Osmio Utilities Commission \u2022 Separate the attendance record, the judgment of good cause, the recommendation and the decision to remove. The commission controls the excuse finding. A recommendation based on nonattendance creates a presumption, but removal still requires a two-thirds vote of the Governing Body's membership. This is one commission's rule.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:29:45Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Osmio Utilities Commission \u2022 Separate the attendance record, the judgment of good cause, the recommendation and the decision to remove. The commission controls the excuse finding. A recommendation based on nonattendance creates a presumption, but removal still requires a two-thirds vote of the Governing Body's membership. This is one commission's rule.",
+    "created_at": 1797611385.669171,
+    "id": "utility"
+  },
+  {
+    "subject": "Charter Article V \u00a75.17 B\u2013D. This commission has exceptional appointment rules. Three consecutive missed meetings raise the good-cause question. The commission alone judges the excuse and recommends removal to the Chief Moderator if it rejects the excuse. The Governing Body must presume sufficient cause on a nonattendance recommendation. https://www.osmio.ch/municipal-article-05.html",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:29:45Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Charter Article V \u00a75.17 B\u2013D. This commission has exceptional appointment rules. Three consecutive missed meetings raise the good-cause question. The commission alone judges the excuse and recommends removal to the Chief Moderator if it rejects the excuse. The Governing Body must presume sufficient cause on a nonattendance recommendation. https://www.osmio.ch/municipal-article-05.html",
+    "created_at": 1797611385.669181,
+    "id": "utilitysource"
+  },
+  {
+    "subject": "Hypothetical \u2022 Hold attendance fixed at three consecutive absences. If the commission accepts an emergency explanation, this route to removal stops. If it rejects it and fewer than two thirds support removal, the member stays. If it rejects it and two thirds support removal, the vote threshold is met. No branch establishes whether independent reconsideration is available.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:29:45Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Hypothetical \u2022 Hold attendance fixed at three consecutive absences. If the commission accepts an emergency explanation, this route to removal stops. If it rejects it and fewer than two thirds support removal, the member stays. If it rejects it and two thirds support removal, the vote threshold is met. No branch establishes whether independent reconsideration is available.",
+    "created_at": 1797611385.669191,
+    "id": "groundscheck"
+  },
+  {
+    "subject": "The final vote is a genuine safeguard. The Governing Body can withhold sufficient votes without revisiting the excuse. An independent rehearing could duplicate work and expose private medical details.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:29:45Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "objection",
+    "status": "open",
+    "killed_by": null,
+    "notes": "The final vote is a genuine safeguard. The Governing Body can withhold sufficient votes without revisiting the excuse. An independent rehearing could duplicate work and expose private medical details.",
+    "created_at": 1797611385.6692002,
+    "id": "refusal"
+  },
+  {
+    "subject": "Withholding removal preserves the seat. It does not itself revise an erroneous finding. If that finding has no later consequence and the seat is protected, another review may add little. If the finding carries forward, test whether anyone can correct it without disclosing sensitive details to the full body.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:29:45Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Withholding removal preserves the seat. It does not itself revise an erroneous finding. If that finding has no later consequence and the seat is protected, another review may add little. If the finding carries forward, test whether anyone can correct it without disclosing sensitive details to the full body.",
+    "created_at": 1797611385.669209,
+    "id": "recorderror"
+  },
+  {
+    "subject": "Article IV \u00a74.01 B gives the municipal judge jurisdiction over complaints under ordinances. This does not by itself establish review of a charter-based good-cause finding, an automatic stay or any current court practice. https://www.osmio.ch/municipal-article-04.html",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:29:45Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Article IV \u00a74.01 B gives the municipal judge jurisdiction over complaints under ordinances. This does not by itself establish review of a charter-based good-cause finding, an automatic stay or any current court practice. https://www.osmio.ch/municipal-article-04.html",
+    "created_at": 1797611385.6692185,
+    "id": "courtcheck"
+  },
+  {
+    "subject": "Decisive evidence \u2022 Find an applicable ordinance, procedural rule or anonymized decision showing whether a member may introduce previously unavailable evidence, who can reconsider the finding, and whether removal can be paused. An existing effective route would weaken the case for another review body.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:29:45Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Decisive evidence \u2022 Find an applicable ordinance, procedural rule or anonymized decision showing whether a member may introduce previously unavailable evidence, who can reconsider the finding, and whether removal can be paused. An existing effective route would weaken the case for another review body.",
+    "created_at": 1797611385.669228,
+    "id": "proofrequest"
+  },
+  {
+    "subject": "An attendance log can establish participation under a defined rule while leaving comprehension unresolved. Compare two applicants with equal logs and different answers to an issue question. A comprehension test adds information and shifts power toward whoever writes the questions. Can a reasoned dissent qualify?",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:29:45Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "An attendance log can establish participation under a defined rule while leaving comprehension unresolved. Compare two applicants with equal logs and different answers to an issue question. A comprehension test adds information and shifts power toward whoever writes the questions. Can a reasoned dissent qualify?",
+    "created_at": 1797611385.6692376,
+    "id": "knowledgegap"
+  },
+  {
+    "subject": "Compare Article V opening on signed activity and attendance with QEI Public Authority p. 44 on periodic objective questions and \u00a75.17 C on an examination for Utilities. These describe different measures. Do not assume one universal assessment. https://www.osmio.ch/municipal-article-05.html https://www.osmio.ch/pdf/QEI-2-Public-Authority-component.pdf#page=44",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:29:45Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Compare Article V opening on signed activity and attendance with QEI Public Authority p. 44 on periodic objective questions and \u00a75.17 C on an examination for Utilities. These describe different measures. Do not assume one universal assessment. https://www.osmio.ch/municipal-article-05.html https://www.osmio.ch/pdf/QEI-2-Public-Authority-component.pdf#page=44",
+    "created_at": 1797611385.6692467,
+    "id": "participationsources"
+  },
+  {
+    "subject": "Proposed paired test \u2022 Give two applicants identical evidence. Both identify the applicable rule, accurately explain opposing reasons and predict the same consequences. They recommend opposite policies. Blind the graders to conclusions and then reveal them. A pass that flips solely with the policy preference is evidence that the process rewards agreement.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:29:45Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Proposed paired test \u2022 Give two applicants identical evidence. Both identify the applicable rule, accurately explain opposing reasons and predict the same consequences. They recommend opposite policies. Blind the graders to conclusions and then reveal them. A pass that flips solely with the policy preference is evidence that the process rewards agreement.",
+    "created_at": 1797611385.6692567,
+    "id": "dissenttest"
+  },
+  {
+    "subject": "Epistemic Network design objective \u2022 Minimize the cost of acquiring justified understanding without sacrificing its quality. A reader should be able to explain why a conclusion follows, when it changes, and where the evidence stops. The objective is user-confirmed. The measures below are proposals.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:33:53Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Epistemic Network design objective \u2022 Minimize the cost of acquiring justified understanding without sacrificing its quality. A reader should be able to explain why a conclusion follows, when it changes, and where the evidence stops. The objective is user-confirmed. The measures below are proposals.",
+    "created_at": 1797611633.051286,
+    "id": "transfer"
+  },
+  {
+    "subject": "Against an equally accurate prose brief with the same source access, a navigable explanation will reduce time to independent application without increasing confident errors. This is untested.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:33:53Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Against an equally accurate prose brief with the same source access, a navigable explanation will reduce time to independent application without increasing confident errors. This is untested.",
+    "created_at": 1797611633.0513024,
+    "id": "transfer-hypothesis"
+  },
+  {
+    "subject": "For each conclusion expose the decisive evidence, the inference, one changed fact that reverses the result, one irrelevant change, and one unresolved question. Let readers inspect the original source. Mark synthetic examples explicitly.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:33:53Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "For each conclusion expose the decisive evidence, the inference, one changed fact that reverses the result, one irrelevant change, and one unresolved question. Let readers inspect the original source. Mark synthetic examples explicitly.",
+    "created_at": 1797611633.0513146,
+    "id": "transfer-unit"
+  },
+  {
+    "subject": "Worked example \u2022 Suppose a nine-member Governing Body considers a \u00a75.17 nonattendance removal recommendation. Six attend and four vote for removal. Four is two thirds of attendees but the charter uses the full membership. Six affirmative votes are needed. Assume all seats filled and a valid meeting. Only the vote threshold is assessed.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:33:53Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Worked example \u2022 Suppose a nine-member Governing Body considers a \u00a75.17 nonattendance removal recommendation. Six attend and four vote for removal. Four is two thirds of attendees but the charter uses the full membership. Six affirmative votes are needed. Assume all seats filled and a valid meeting. Only the vote threshold is assessed.",
+    "created_at": 1797611633.051326,
+    "id": "transfer-example"
+  },
+  {
+    "subject": "Unseen hypothetical \u2022 A full twelve-member body has nine attending and seven voting for removal. Does the vote meet the threshold? Change only attendance to twelve. Then change only affirmative votes to eight. Can this vote tell us whether the member has a right to appeal? Cite the controlling words. Record confidence before revealing feedback.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:33:53Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Unseen hypothetical \u2022 A full twelve-member body has nine attending and seven voting for removal. Does the vote meet the threshold? Change only attendance to twelve. Then change only affirmative votes to eight. Can this vote tell us whether the member has a right to appeal? Cite the controlling words. Record confidence before revealing feedback.",
+    "created_at": 1797611633.0513356,
+    "id": "transfer-quiz"
+  },
+  {
+    "subject": "Scoring key \u2022 Seven falls short of eight with either attendance count. Eight meets the threshold. The denominator is membership. The vote alone cannot establish an appeal right. Score application, explanation, sensitivity to the relevant change and recognition of uncertainty separately. Do not score policy agreement.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:33:53Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Scoring key \u2022 Seven falls short of eight with either attendance count. Eight meets the threshold. The denominator is membership. The vote alone cannot establish an appeal right. Score application, explanation, sensitivity to the relevant change and recognition of uncertainty separately. Do not score policy agreement.",
+    "created_at": 1797611633.051345,
+    "id": "transfer-key"
+  },
+  {
+    "subject": "Readers could learn a voting fraction shortcut without understanding how to identify the controlling rule. A faster answer on a near-identical problem is weak evidence of general transfer.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:33:53Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "objection",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Readers could learn a voting fraction shortcut without understanding how to identify the controlling rule. A faster answer on a near-identical problem is weak evidence of general transfer.",
+    "created_at": 1797611633.051355,
+    "id": "transfer-limit"
+  },
+  {
+    "subject": "Different domain, invented rule \u2022 A procurement board requires two thirds of those present and voting. Twelve seats are filled, nine are present, three abstain and four vote yes. Assume the other two vote no and quorum is satisfied. Four of six passes. Applying the previous membership rule fails. Ask the reader to explain why the denominator changed.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:33:53Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Different domain, invented rule \u2022 A procurement board requires two thirds of those present and voting. Twelve seats are filled, nine are present, three abstain and four vote yes. Assume the other two vote no and quorum is satisfied. Four of six passes. Applying the previous membership rule fails. Ask the reader to explain why the denominator changed.",
+    "created_at": 1797611633.0513647,
+    "id": "transfer-far"
+  },
+  {
+    "subject": "Pilot proposal \u2022 Randomly assign readers with similar prior knowledge to an accurate brief or the network with identical facts and practice examples. Hide answer keys. Compare study plus response time, unseen-case accuracy, evidence use, confident errors and one-week retention. Count failures and dropouts. Report authoring and maintenance time separately. Faster performance with worse transfer or retention fails the objective. A small pilot cannot establish equivalence.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:33:53Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Pilot proposal \u2022 Randomly assign readers with similar prior knowledge to an accurate brief or the network with identical facts and practice examples. Hide answer keys. Compare study plus response time, unseen-case accuracy, evidence use, confident errors and one-week retention. Count failures and dropouts. Report authoring and maintenance time separately. Faster performance with worse transfer or retention fails the objective. A small pilot cannot establish equivalence.",
+    "created_at": 1797611633.051375,
+    "id": "transfer-study"
+  },
+  {
+    "subject": "Even if readers learn faster, an editor still chooses which evidence and objections they see. Test whether a reader can discover an omitted exception, submit it and see the corrected conclusion propagate. A learning benefit alone cannot establish reduced dependence on authority.",
+    "predicate": "",
+    "object": "",
+    "confidence": {
+      "level": 0.5,
+      "decomposition": null,
+      "source": {
+        "kind": "imported",
+        "by": "agent:chatgpt",
+        "at": "2026-12-18T16:33:53Z"
+      }
+    },
+    "modality": "empirical",
+    "scope": {
+      "domain": "general",
+      "temporal_bounds": null,
+      "geographic_bounds": null,
+      "population": null
+    },
+    "identity": {
+      "author": "local",
+      "signed": false
+    },
+    "assumes": [],
+    "is_root": false,
+    "previous_version": null,
+    "version_meta": null,
+    "node_type": "claim",
+    "status": "open",
+    "killed_by": null,
+    "notes": "Even if readers learn faster, an editor still chooses which evidence and objections they see. Test whether a reader can discover an omitted exception, submit it and see the corrected conclusion propagate. A learning benefit alone cannot establish reduced dependence on authority.",
+    "created_at": 1797611633.0513842,
+    "id": "transfer-power"
+  }
+]

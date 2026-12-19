@@ -1,0 +1,474 @@
+[
+  {
+    "from_id": "judgment",
+    "rel": "narrows",
+    "to": "root",
+    "notes": "",
+    "created_at": 1797609827.7475538,
+    "id": "cbce26bfdbbb0d98dbfa8a074bc01a23880046e297ab51079c7f4789afadf6f7"
+  },
+  {
+    "from_id": "judgment-test",
+    "rel": "narrows",
+    "to": "judgment",
+    "notes": "",
+    "created_at": 1797609827.747604,
+    "id": "39adf7b07b694c5a01b4e888c2c6f1274ace7eb9164d1630063bd43058ce98b2"
+  },
+  {
+    "from_id": "attribution",
+    "rel": "narrows",
+    "to": "root",
+    "notes": "",
+    "created_at": 1797609827.74762,
+    "id": "ed6fea26bd671db7054d76ff0b4f269af8cd6ff2a523ecd4223354b16c3de4ad"
+  },
+  {
+    "from_id": "attribution-test",
+    "rel": "narrows",
+    "to": "attribution",
+    "notes": "",
+    "created_at": 1797609827.747632,
+    "id": "c6a6335eb9564fe8d0cd4d1fd1aa6f6fa49e70be7bca527d9ce5315259e2e453"
+  },
+  {
+    "from_id": "authority",
+    "rel": "narrows",
+    "to": "root",
+    "notes": "",
+    "created_at": 1797609827.747643,
+    "id": "ccc243e3d7760f621a8917b129094b3abf27b530e7d328237d55f3180edb7318"
+  },
+  {
+    "from_id": "authority-test",
+    "rel": "narrows",
+    "to": "authority",
+    "notes": "",
+    "created_at": 1797609827.747653,
+    "id": "2d6f4b38fd17a1f2d26e8b56a655dc77df0712f0176a69bac908e2591019ff92"
+  },
+  {
+    "from_id": "control",
+    "rel": "narrows",
+    "to": "root",
+    "notes": "",
+    "created_at": 1797609827.7476633,
+    "id": "5d144b47aa66946044916772ed22d9c89f8239228234a6b2e900d1a6b54bfcbc"
+  },
+  {
+    "from_id": "control-test",
+    "rel": "narrows",
+    "to": "control",
+    "notes": "",
+    "created_at": 1797609827.7476733,
+    "id": "4ee76cb00f9bf8fc66945d0f236e5aa92415f2ded2ad57b9782a21026eb58360"
+  },
+  {
+    "from_id": "membership",
+    "rel": "narrows",
+    "to": "root",
+    "notes": "",
+    "created_at": 1797609827.7476833,
+    "id": "d88d908c1b240a5dfda27b6d40a8941ebfcbc889f998a0510df16bd963853701"
+  },
+  {
+    "from_id": "membership-test",
+    "rel": "narrows",
+    "to": "membership",
+    "notes": "",
+    "created_at": 1797609827.747693,
+    "id": "80124ab47e0303472fb0d07cfdaf7a29b2076d20b3fb8d2e29eb20a0a26cd573"
+  },
+  {
+    "from_id": "participation",
+    "rel": "narrows",
+    "to": "root",
+    "notes": "",
+    "created_at": 1797609827.7477026,
+    "id": "459a33e9057e1637f21fc7382c1e8057faaeab62335eebd83b232b7092f1b1c2"
+  },
+  {
+    "from_id": "participation-test",
+    "rel": "narrows",
+    "to": "participation",
+    "notes": "",
+    "created_at": 1797609827.7477126,
+    "id": "ab28d6ce6091ddc7609851dd30a9f590e0a074410134fed25a6ee09669eb3a73"
+  },
+  {
+    "from_id": "adoption",
+    "rel": "narrows",
+    "to": "root",
+    "notes": "",
+    "created_at": 1797609827.7477229,
+    "id": "5df0fffff09c5863bbb1e8cc28979f8fb23744b1e3f28a664c7262a3c84bbdbb"
+  },
+  {
+    "from_id": "adoption-test",
+    "rel": "narrows",
+    "to": "adoption",
+    "notes": "",
+    "created_at": 1797609827.747732,
+    "id": "307378d25d9126035b9b45831f8635667cc4be5a134e617a2abaf5bf31ac7bf1"
+  },
+  {
+    "from_id": "remedy",
+    "rel": "narrows",
+    "to": "root",
+    "notes": "",
+    "created_at": 1797609827.747741,
+    "id": "0e7537684a61f3c77429e5d5dd509e0a241eb7428c9efe96cce16e3983bb7094"
+  },
+  {
+    "from_id": "remedy-test",
+    "rel": "narrows",
+    "to": "remedy",
+    "notes": "",
+    "created_at": 1797609827.7477503,
+    "id": "378de4c7094f5a6a26e99339888dbc566747158440ea541182a7b06f91d65545"
+  },
+  {
+    "from_id": "limit",
+    "rel": "refutes",
+    "to": "root",
+    "notes": "",
+    "created_at": 1797609827.7477598,
+    "id": "1840b6d43e7c39dee7e06e575df17694eb7e6f564381987b28004243ebe0fab8"
+  },
+  {
+    "from_id": "boundary",
+    "rel": "rebuts",
+    "to": "limit",
+    "notes": "",
+    "created_at": 1797609827.747769,
+    "id": "feac3b7d8ca90bdbfd33fd8817149a6e1a6cfaf8c954b0133c3209cb7ad3a121"
+  },
+  {
+    "from_id": "late",
+    "rel": "refutes",
+    "to": "root",
+    "notes": "",
+    "created_at": 1797609827.7477787,
+    "id": "95b5eb44c8ef0cd2c31e88a5825ca2fc70eef48bca68515e39f6636b84dda579"
+  },
+  {
+    "from_id": "case",
+    "rel": "supports",
+    "to": "membership",
+    "notes": "",
+    "created_at": 1797609827.747788,
+    "id": "f2b1729cf07f7654c34d32a231afe97386b331e8ce1e17ae0230f440c6009bc6"
+  },
+  {
+    "from_id": "counter",
+    "rel": "supports",
+    "to": "case",
+    "notes": "",
+    "created_at": 1797609827.7477973,
+    "id": "3273bd45c468ef5092027737ecdcae5d331620b8aa3fbd9175dea67b862ffd71"
+  },
+  {
+    "from_id": "appeal",
+    "rel": "narrows",
+    "to": "case",
+    "notes": "",
+    "created_at": 1797609827.7478065,
+    "id": "a38e8d14c2b5d37d75f1465600925c3837ce0eeae73c5af28437118e0690c91d"
+  },
+  {
+    "from_id": "appeal",
+    "rel": "supports",
+    "to": "remedy",
+    "notes": "",
+    "created_at": 1797609827.747816,
+    "id": "0be537057842347c8920fb20097715ff07622da3ba1956adab6745af1ce65d57"
+  },
+  {
+    "from_id": "case",
+    "rel": "narrows",
+    "to": "participation",
+    "notes": "",
+    "created_at": 1797609827.7478251,
+    "id": "e7c6ed650576f4b83207139e22639d951d01e9be4b80918d2a8c30266b34a13a"
+  },
+  {
+    "from_id": "privacy",
+    "rel": "narrows",
+    "to": "participation",
+    "notes": "",
+    "created_at": 1797609827.7478344,
+    "id": "eba76c44dd04760d721bd8efd9a68fd217476b4533e1e7de60a78304d90c4e16"
+  },
+  {
+    "from_id": "mandate",
+    "rel": "narrows",
+    "to": "authority",
+    "notes": "",
+    "created_at": 1797609827.7478437,
+    "id": "3006b126fd3e329ab6e6cbd9452fe8714cef18002e09ce61bdd4156495bbb714"
+  },
+  {
+    "from_id": "rules",
+    "rel": "grounds",
+    "to": "privacy",
+    "notes": "",
+    "created_at": 1797609827.747853,
+    "id": "4096a87ab617b335e77dcf120c11c5d9a8dc54c53cf920cc679b5e637eee7de5"
+  },
+  {
+    "from_id": "charter",
+    "rel": "grounds",
+    "to": "mandate",
+    "notes": "",
+    "created_at": 1797609827.7478623,
+    "id": "6bfe9ccb40f52c0d35722502357c680c64d4cdf3f514914ce3a506d6dd96b917"
+  },
+  {
+    "from_id": "w3c",
+    "rel": "grounds",
+    "to": "control",
+    "notes": "",
+    "created_at": 1797609827.7478714,
+    "id": "0f9d82f57fbef3fb46cf3677b40e8b8cf55820680b3a718743c85bf3fb9e9ee1"
+  },
+  {
+    "from_id": "nist",
+    "rel": "grounds",
+    "to": "remedy",
+    "notes": "",
+    "created_at": 1797609827.7478805,
+    "id": "ecb91facd2bb9ecd1e63e433e81016a3b1ab37259ce0fc1e38792d6799133b1f"
+  },
+  {
+    "from_id": "icann",
+    "rel": "grounds",
+    "to": "appeal",
+    "notes": "",
+    "created_at": 1797609827.74789,
+    "id": "eb7d2e3804054655b8a76c113bd94a19a905c14d2f98d8184b26532a2f8d4921"
+  },
+  {
+    "from_id": "jurisdiction",
+    "rel": "narrows",
+    "to": "authority",
+    "notes": "",
+    "created_at": 1797611385.6692595,
+    "id": "2dcda257a2d0e1f6481e14f287553d9cd617f18dfbfbacddb0afaf2362e2832f"
+  },
+  {
+    "from_id": "advice",
+    "rel": "supports",
+    "to": "jurisdiction",
+    "notes": "",
+    "created_at": 1797611385.6693203,
+    "id": "9617e5b180044f9f5ce3daf409fa5eaa7d5b31814c70a99d022093cd0f22a116"
+  },
+  {
+    "from_id": "monopoly",
+    "rel": "refutes",
+    "to": "jurisdiction",
+    "notes": "",
+    "created_at": 1797611385.6693428,
+    "id": "5e58706e95c98efb6bb47e47e4be9e36234398f5d595ca00770aa83074652d1a"
+  },
+  {
+    "from_id": "distinction",
+    "rel": "rebuts",
+    "to": "monopoly",
+    "notes": "",
+    "created_at": 1797611385.6693597,
+    "id": "7ca09d84d8a19ea1bb3da32cd9229c73d8d97264022c835fae0708f970017512"
+  },
+  {
+    "from_id": "utility",
+    "rel": "supports",
+    "to": "jurisdiction",
+    "notes": "",
+    "created_at": 1797611385.6693704,
+    "id": "08334f2829fd74834038bb08801e88ff0f6bdc721fd4f5a9a16610873a5c6fde"
+  },
+  {
+    "from_id": "utilitysource",
+    "rel": "grounds",
+    "to": "utility",
+    "notes": "",
+    "created_at": 1797611385.6693802,
+    "id": "3cda978371af2c427d9ce1757d25c50692ff8b76fef3e05a0ef91f88cb9b7d37"
+  },
+  {
+    "from_id": "groundscheck",
+    "rel": "supports",
+    "to": "utility",
+    "notes": "",
+    "created_at": 1797611385.66939,
+    "id": "58d84d70fb8622be1530cbaadbeb5296d5d5f43eb18b207b4da6c4388ffbb40b"
+  },
+  {
+    "from_id": "refusal",
+    "rel": "refutes",
+    "to": "groundscheck",
+    "notes": "",
+    "created_at": 1797611385.6693995,
+    "id": "39470460ab4d42a796e8d1ac5aa982368fda03dcc5033b14b0b1589ece3f9e5b"
+  },
+  {
+    "from_id": "recorderror",
+    "rel": "rebuts",
+    "to": "refusal",
+    "notes": "",
+    "created_at": 1797611385.6694093,
+    "id": "24ecd2c09ae6ee59e930e7c5eca21c100c251a2e832feb97d857b8b81feefcf5"
+  },
+  {
+    "from_id": "recorderror",
+    "rel": "narrows",
+    "to": "remedy",
+    "notes": "",
+    "created_at": 1797611385.6694188,
+    "id": "675e2818c5e92d44fe0af4f0e3ce04ec46e928451dfe537b4af10d7c0bd83a7a"
+  },
+  {
+    "from_id": "courtcheck",
+    "rel": "grounds",
+    "to": "recorderror",
+    "notes": "",
+    "created_at": 1797611385.6694279,
+    "id": "59cfa760784c9d895ed8ba067e1768c90f17f492a1c2da38622051daa14c56ec"
+  },
+  {
+    "from_id": "proofrequest",
+    "rel": "narrows",
+    "to": "recorderror",
+    "notes": "",
+    "created_at": 1797611385.6694372,
+    "id": "808fac87b9066981be011d62341b67489ad40ffbe4e9ba97e4d1cd2c0ea2b88d"
+  },
+  {
+    "from_id": "knowledgegap",
+    "rel": "narrows",
+    "to": "judgment",
+    "notes": "",
+    "created_at": 1797611385.6694472,
+    "id": "bdd90ffb77fc477e532f8d595f97b5575432e1900d3f780a0cf2381e89ae1da8"
+  },
+  {
+    "from_id": "participationsources",
+    "rel": "grounds",
+    "to": "knowledgegap",
+    "notes": "",
+    "created_at": 1797611385.6694562,
+    "id": "39bde726adf75748735645caa826ab5508027c21b6723377163355ec4b5c5cf0"
+  },
+  {
+    "from_id": "knowledgegap",
+    "rel": "narrows",
+    "to": "participation",
+    "notes": "",
+    "created_at": 1797611385.6694658,
+    "id": "c0d41cfed907c9a4dc0a91ab47561767c52f5f2f313037020075d640fc6bed57"
+  },
+  {
+    "from_id": "dissenttest",
+    "rel": "narrows",
+    "to": "knowledgegap",
+    "notes": "",
+    "created_at": 1797611385.6694748,
+    "id": "56a5bcaa473981a437e216b9a2efb0650134eba5a1e4b6d88e047d17044a122b"
+  },
+  {
+    "from_id": "transfer",
+    "rel": "narrows",
+    "to": "judgment",
+    "notes": "",
+    "created_at": 1797611633.0513873,
+    "id": "118488aa258e0bf08bff661ccb4b7cca3444f19f4f688be133f0b5e7d043976e"
+  },
+  {
+    "from_id": "transfer-hypothesis",
+    "rel": "narrows",
+    "to": "transfer",
+    "notes": "",
+    "created_at": 1797611633.0514312,
+    "id": "b088eb01d52fdf12967382b8a2820d0b9c63dba814851ec4083c1a83c8cfa706"
+  },
+  {
+    "from_id": "transfer-unit",
+    "rel": "narrows",
+    "to": "transfer-hypothesis",
+    "notes": "",
+    "created_at": 1797611633.0514462,
+    "id": "0e56fc433f9206cd0fc6618530ab2a3326b5ec8d4d4a8ae056815f930043e6c7"
+  },
+  {
+    "from_id": "transfer-example",
+    "rel": "narrows",
+    "to": "transfer-unit",
+    "notes": "",
+    "created_at": 1797611633.0514581,
+    "id": "5474f1b3260790cbb712d099eaffdbdf0cf384e0d9ecf1a9c82c6d72a4ace848"
+  },
+  {
+    "from_id": "utilitysource",
+    "rel": "grounds",
+    "to": "transfer-example",
+    "notes": "",
+    "created_at": 1797611633.0514684,
+    "id": "0bdb738b7eae1ddca63d931482d5c6a3f063ff6fcb91d155f3299bce6639f2c4"
+  },
+  {
+    "from_id": "transfer-quiz",
+    "rel": "narrows",
+    "to": "transfer-example",
+    "notes": "",
+    "created_at": 1797611633.0514784,
+    "id": "ca4e0355580eea31784a19187649e43304325ba7fa02eeec0e024612e0619895"
+  },
+  {
+    "from_id": "transfer-key",
+    "rel": "narrows",
+    "to": "transfer-quiz",
+    "notes": "",
+    "created_at": 1797611633.0514877,
+    "id": "565baaa4eba499915dc2ef525631badf49a00a4544976fbb4d60a7f6b43e9523"
+  },
+  {
+    "from_id": "transfer-limit",
+    "rel": "refutes",
+    "to": "transfer-hypothesis",
+    "notes": "",
+    "created_at": 1797611633.051497,
+    "id": "935953255af3c12e86aa7ef7023e0b801d31b44cffefb9c4ac18bdc222521056"
+  },
+  {
+    "from_id": "transfer-far",
+    "rel": "rebuts",
+    "to": "transfer-limit",
+    "notes": "",
+    "created_at": 1797611633.0515063,
+    "id": "31b3648364f6daf4a91a428c70ea6501ca6d6c3769b6d246d7279e6ec5e777d8"
+  },
+  {
+    "from_id": "transfer-study",
+    "rel": "narrows",
+    "to": "transfer-hypothesis",
+    "notes": "",
+    "created_at": 1797611633.0515153,
+    "id": "5da49f6b16103148c0b648acbb4b75c747eee336b633f5fc49eaf1f25da431cd"
+  },
+  {
+    "from_id": "transfer-power",
+    "rel": "narrows",
+    "to": "transfer",
+    "notes": "",
+    "created_at": 1797611633.0515256,
+    "id": "046e7796e9614f88b5f497b17c2d12c3eeb567a4d5770810bbbbf365218f307f"
+  },
+  {
+    "from_id": "transfer-power",
+    "rel": "narrows",
+    "to": "jurisdiction",
+    "notes": "",
+    "created_at": 1797611633.0515354,
+    "id": "fd5e1c2f48e91dd9364469f18a12caedbfc9cf9a243051cfd05d7788d812860a"
+  }
+]
